@@ -215,7 +215,6 @@
   "tip:2026-11-29"
  ],
  "titles": [
-  "barack bigger election mississippi obama race reflect scholar senate",
   "fed goolsbee higher inflation job market stable target way",
   "bought deal federal grew house nvidia palantir september spacex ties trump white",
   "$3682.10 1.46% comex gold lower settl",
@@ -414,7 +413,8 @@
   "attorney democratic general justice may reshape system wave",
   "congres holiday list messag politic pre thanksgiv trump week",
   "abraham claim deny hormuz iran lincoln strike toll u.s uss",
-  "dollar earthquake floor lost lot shatter shop thousand wine"
+  "dollar earthquake floor lost lot shatter shop thousand wine",
+  "contentiou election far right rise see spaniard vote"
  ],
  "daily": {},
  "news_count": {
@@ -427,7 +427,7 @@
   "2026-11-26": 16,
   "2026-11-27": 24,
   "2026-11-28": 2,
-  "2026-11-29": 1
+  "2026-11-29": 2
  },
  "day_news": {
   "2026-11-25": [
@@ -714,6 +714,10 @@
    {
     "ar": "\"لقد فقدنا الكثير\": تحطمت آلاف الدولارات من النبيذ على أرضية المتجر في زلزال لوس أنجلوس",
     "score": 1
+   },
+   {
+    "ar": "الإسبان يدلون بأصواتهم في انتخابات مثيرة للجدل قد تشهد مكاسب لليمين المتطرف",
+    "score": 3
    }
   ]
  },
