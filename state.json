@@ -215,7 +215,6 @@
   "tip:2026-11-29"
  ],
  "titles": [
-  "arch course days golf hold judg matter only put trump",
   "canada cbc deal end interim report seek tariff u.s year",
   "bank central chipmaker crisi leadership nvidia peterson role test",
   "end flat futur near oil session volatile",
@@ -414,7 +413,8 @@
   "bond everyth gold now toothpaste trade",
   "check coping earning give how salesforce software statu stock turmoil",
   "backed coalition group hit houthi iran key led port saudi strik target vows",
-  "bottom card fed form market remain stock wild"
+  "bottom card fed form market remain stock wild",
+  "against demand deny forc iran musk post report retraction spacex starlink u.s used"
  ],
  "daily": {},
  "news_count": {
@@ -427,7 +427,7 @@
   "2026-11-26": 16,
   "2026-11-27": 24,
   "2026-11-28": 2,
-  "2026-11-29": 6
+  "2026-11-29": 7
  },
  "day_news": {
   "2026-11-25": [
@@ -733,6 +733,10 @@
    },
    {
     "ar": "من الممكن أن تتشكل قاع سوق الأسهم - لكن بنك الاحتياطي الفيدرالي يظل بمثابة بطاقة جامحة",
+    "score": 1
+   },
+   {
+    "ar": "تنفي شركة سبيس إكس التابعة لماسك تقرير صحيفة واشنطن بوست بأن إيران استخدمت ستارلينك ضد القوات الأمريكية، وتطالب بسحب التقرير",
     "score": 1
    }
   ]
