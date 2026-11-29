@@ -215,7 +215,6 @@
   "tip:2026-11-29"
  ],
  "titles": [
-  "fed goolsbee higher inflation job market stable target way",
   "bought deal federal grew house nvidia palantir september spacex ties trump white",
   "$3682.10 1.46% comex gold lower settl",
   "another hormuz iran mount oversea return risk shipp strike trip trump washington weigh",
@@ -414,7 +413,8 @@
   "congres holiday list messag politic pre thanksgiv trump week",
   "abraham claim deny hormuz iran lincoln strike toll u.s uss",
   "dollar earthquake floor lost lot shatter shop thousand wine",
-  "contentiou election far right rise see spaniard vote"
+  "contentiou election far right rise see spaniard vote",
+  "bond everyth gold now toothpaste trade"
  ],
  "daily": {},
  "news_count": {
@@ -427,7 +427,7 @@
   "2026-11-26": 16,
   "2026-11-27": 24,
   "2026-11-28": 2,
-  "2026-11-29": 2
+  "2026-11-29": 3
  },
  "day_news": {
   "2026-11-25": [
@@ -718,6 +718,10 @@
    {
     "ar": "الإسبان يدلون بأصواتهم في انتخابات مثيرة للجدل قد تشهد مكاسب لليمين المتطرف",
     "score": 3
+   },
+   {
+    "ar": "الذهب والسندات ومعجون الأسنان - كل شيء أصبح الآن تجارة الذكاء الاصطناعي",
+    "score": 1
    }
   ]
  },
@@ -738,6 +742,7 @@
   "Goldman Sachs": "",
   "Kevin Warsh": "رئيس الاحتياطي الفيدرالي منذ عام 2026",
   "Governing Council": "",
-  "Abraham Lincoln": "رئيس الولايات المتحدة من 1861 إلى 1865"
+  "Abraham Lincoln": "رئيس الولايات المتحدة من 1861 إلى 1865",
+  "Everything Is": ""
  }
 }
