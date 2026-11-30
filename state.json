@@ -224,8 +224,6 @@
   "now:2026-11-29T20:05:00-05:00|JPY|BOJ Gov Ueda Speaks"
  ],
  "titles": [
-  "end flat futur near oil session volatile",
-  "anthropic appetite fail fall risk sustain treasury yield",
   "chance congres game gett member office prime",
   "call dec done dropp fed j.p morgan now raise sees straight three",
   "625 behind buyer five forc four gold haven off quit reason sell",
@@ -423,7 +421,9 @@
   "bottom card fed form market remain stock wild",
   "against demand deny forc iran musk post report retraction spacex starlink u.s used",
   "2027 bank core exceed flag inflation japan monthly",
-  "chip gain japan jgb rise sharply stock yield"
+  "chip gain japan jgb rise sharply stock yield",
+  "back bring busines ceo complicated helped making nvidia trump washington",
+  "china invitation jong kim korea media north report state visit"
  ],
  "daily": {},
  "news_count": {
@@ -436,7 +436,7 @@
   "2026-11-27": 24,
   "2026-11-28": 2,
   "2026-11-29": 7,
-  "2026-11-30": 2
+  "2026-11-30": 4
  },
  "day_news": {
   "2026-11-26": [
@@ -651,6 +651,14 @@
    {
     "ar": "ارتفاع عائدات سندات الحكومة اليابانية مع ارتفاع أسهم الرقائق اليابانية بشكل حاد",
     "score": 1
+   },
+   {
+    "ar": "ساعد ترامب في إعادة الرئيس التنفيذي لشركة إنفيديا. لكن واشنطن تجعل أعمالها أكثر تعقيدًا",
+    "score": 1
+   },
+   {
+    "ar": "وسائل الإعلام الرسمية تفيد بأن كيم جونغ أون زعيم كوريا الشمالية سيزور الصين بناءً على دعوة من شي جين بينغ",
+    "score": 1
    }
   ]
  },
@@ -672,6 +680,7 @@
   "Kevin Warsh": "رئيس الاحتياطي الفيدرالي منذ عام 2026",
   "Governing Council": "",
   "Abraham Lincoln": "رئيس الولايات المتحدة من 1861 إلى 1865",
-  "Everything Is": ""
+  "Everything Is": "",
+  "Kim Jong Un": "زعيم كوريا الشمالية منذ عام 2011"
  }
 }
