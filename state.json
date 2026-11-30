@@ -244,8 +244,6 @@
   "top3:2026-11-30"
  ],
  "titles": [
-  "chart explain normal oil pric seven",
-  "concern demand disruption focu next oil pressure pric remain shift supply what",
   "cairncros cyber director house outag replac sean tech white widespread",
   "brainer grabb inflation now protection",
   "aim army azide block delay dems detonation fund iowa iran lead war",
@@ -443,7 +441,9 @@
   "1.5% 2.2% annualized canada expect gdp",
   "approach appropriate decision ecb lagarde measured policy remain",
   "iran netanyahu talk trump",
-  "against beat day duty firm law liberation proposed suit tariff trump weigh"
+  "against beat day duty firm law liberation proposed suit tariff trump weigh",
+  "curve narrow nov treasury yield",
+  "congres history identical making one other replac these twin"
  ],
  "daily": {},
  "news_count": {
@@ -456,7 +456,7 @@
   "2026-11-27": 24,
   "2026-11-28": 2,
   "2026-11-29": 7,
-  "2026-11-30": 21
+  "2026-11-30": 23
  },
  "day_news": {
   "2026-11-26": [
@@ -746,6 +746,14 @@
    },
    {
     "ar": "شركة المحاماة التي هزمت رسوم \"يوم التحرير\" التي فرضها ترامب تدرس رفع دعوى ضد الرسوم الجديدة المقترحة",
+    "score": 2
+   },
+   {
+    "ar": "انحسار منحنى عائد سندات الخزانة في نوفمبر",
+    "score": 2
+   },
+   {
+    "ar": "هذان التوأمان المتطابقان يصنعان التاريخ، حيث يحل أحدهما محل الآخر في الكونغرس",
     "score": 2
    }
   ]
