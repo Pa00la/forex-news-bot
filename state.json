@@ -224,7 +224,6 @@
   "now:2026-11-29T20:05:00-05:00|JPY|BOJ Gov Ueda Speaks"
  ],
  "titles": [
-  "bank central chipmaker crisi leadership nvidia peterson role test",
   "end flat futur near oil session volatile",
   "anthropic appetite fail fall risk sustain treasury yield",
   "chance congres game gett member office prime",
@@ -423,7 +422,8 @@
   "backed coalition group hit houthi iran key led port saudi strik target vows",
   "bottom card fed form market remain stock wild",
   "against demand deny forc iran musk post report retraction spacex starlink u.s used",
-  "2027 bank core exceed flag inflation japan monthly"
+  "2027 bank core exceed flag inflation japan monthly",
+  "chip gain japan jgb rise sharply stock yield"
  ],
  "daily": {},
  "news_count": {
@@ -436,7 +436,7 @@
   "2026-11-27": 24,
   "2026-11-28": 2,
   "2026-11-29": 7,
-  "2026-11-30": 1
+  "2026-11-30": 2
  },
  "day_news": {
   "2026-11-26": [
@@ -646,6 +646,10 @@
   "2026-11-30": [
    {
     "ar": "بنك اليابان يشير إلى أن التضخم الأساسي الشهري قد يتجاوز 3% في عام 2027",
+    "score": 1
+   },
+   {
+    "ar": "ارتفاع عائدات سندات الحكومة اليابانية مع ارتفاع أسهم الرقائق اليابانية بشكل حاد",
     "score": 1
    }
   ]
