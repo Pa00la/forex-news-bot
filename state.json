@@ -268,7 +268,6 @@
   "close:us:2026-12-01"
  ],
  "titles": [
-  "agency attack east hit hormuz iran maritime mine near oman report tanker two vessel",
   "asia best hail history one politic return trip trump week",
   "database fbi hack latest positive spin there trump",
   "chat congres control democrat lawmaker only politic step week",
@@ -467,7 +466,8 @@
   "congressional expert here his how huang jensen prepare testimony",
   "alleged beforer china deny giving huang information jensen sensitive spy testimony",
   "7.450m 7.739m estimate expect higher job jolt opening",
-  "baaja bill crucial desk house permitt speed toward trump vote"
+  "baaja bill crucial desk house permitt speed toward trump vote",
+  "actually economy good news oil pric signal surg time treasury why yield"
  ],
  "daily": {},
  "news_count": {
@@ -480,7 +480,7 @@
   "2026-11-29": 7,
   "2026-11-30": 23,
   "2026-12-01": 20,
-  "2026-12-02": 1
+  "2026-12-02": 2
  },
  "day_news": {
   "2026-11-28": [
@@ -703,6 +703,10 @@
    {
     "ar": "يسمح BAAJA بسرعات مشروع القانون نحو مكتب ترامب بعد تصويت حاسم في مجلس النواب",
     "score": 2
+   },
+   {
+    "ar": "ترتفع عوائد سندات الخزانة وأسعار النفط: لماذا يمكن أن تكون هذه المرة إشارة إلى أخبار جيدة للاقتصاد؟",
+    "score": 3
    }
   ]
  },
