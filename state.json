@@ -258,7 +258,6 @@
   "snap:2026-12-01:12"
  ],
  "titles": [
-  "conference latest pres trump",
   "anthropic caps ipo street trillion turmoil wall wipeout",
   "china control maker opinion want why yacht",
   "ancient flight ground safe stop system trump",
@@ -457,7 +456,8 @@
   "$218 buys china deal majority million stake tech veolia",
   "500 caught fed may put rally stall stock trap why",
   "chip matter now oil",
-  "2027 500 ban bank bear driv expect fall human include market one outrageou resignation trump"
+  "2027 500 ban bank bear driv expect fall human include market one outrageou resignation trump",
+  "decent fed spoil stock surprisingly year"
  ],
  "daily": {},
  "news_count": {
@@ -470,7 +470,7 @@
   "2026-11-28": 2,
   "2026-11-29": 7,
   "2026-11-30": 23,
-  "2026-12-01": 18
+  "2026-12-01": 19
  },
  "day_news": {
   "2026-11-27": [
@@ -777,6 +777,10 @@
    {
     "ar": "تشمل رهانات أحد البنوك \"الفاحشة\" لعام 2027 استقالة ترامب، وسقوط مؤشر ستاندرد آند بورز 500 في سوق هابطة، وحظر القيادة البشرية.",
     "score": 1
+   },
+   {
+    "ar": "بنك الاحتياطي الفيدرالي يمكن أن يفسد سنة جيدة بشكل مدهش للأسهم",
+    "score": 2
    }
   ]
  },
