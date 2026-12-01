@@ -254,11 +254,10 @@
   "pre60:2026-12-01T03:15:00-05:00|AUD|RBA Gov Bullock Speaks",
   "pre5:2026-12-01T03:15:00-05:00|AUD|RBA Gov Bullock Speaks",
   "pre1:2026-12-01T03:15:00-05:00|AUD|RBA Gov Bullock Speaks",
-  "now:2026-12-01T03:15:00-05:00|AUD|RBA Gov Bullock Speaks"
+  "now:2026-12-01T03:15:00-05:00|AUD|RBA Gov Bullock Speaks",
+  "snap:2026-12-01:12"
  ],
  "titles": [
-  "401 auto grand instead nvidia peek play spooked theft turmoil your",
-  "away can one stock taco tech trade trump wreck",
   "expect fall gold interest low month nearly rate",
   "iran military renewed strain strik trump warn weigh",
   "announc challenge college fed federal reserve winner",
@@ -456,7 +455,9 @@
   "below disgrace inflation pay public sector union",
   "company dollar extraordinary multi nvidia rise start trillion",
   "advisor bernie democratic leadership sander sen senate senior upcom vote",
-  "between democrat hollen leader majority pick schumer senate their van"
+  "between democrat hollen leader majority pick schumer senate their van",
+  "ceo congres futur hold nvidia ready rise stock",
+  "ease euro high inflation loom raise rate still three year zone"
  ],
  "daily": {},
  "news_count": {
@@ -469,7 +470,7 @@
   "2026-11-28": 2,
   "2026-11-29": 7,
   "2026-11-30": 23,
-  "2026-12-01": 12
+  "2026-12-01": 14
  },
  "day_news": {
   "2026-11-27": [
@@ -752,6 +753,14 @@
    {
     "ar": "الديمقراطيون في مجلس الشيوخ يختارون بين شومر (زعيم الديمقراطيين في مجلس الشيوخ) وفان هولن لمنصب زعيم الأغلبية",
     "score": 3
+   },
+   {
+    "ar": "العقود الآجلة للأسهم تحافظ على مكاسبها بينما يستعد الرئيس التنفيذي لشركة إنفيديا للكونغرس",
+    "score": 2
+   },
+   {
+    "ar": "تراجع التضخم في منطقة اليورو من أعلى مستوى له منذ ثلاث سنوات — لكن رفع أسعار الفائدة لا يزال يلوح في الأفق",
+    "score": 2
    }
   ]
  },
