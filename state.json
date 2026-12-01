@@ -257,7 +257,10 @@
   "now:2026-12-01T03:15:00-05:00|AUD|RBA Gov Bullock Speaks",
   "snap:2026-12-01:12",
   "open5:الأمريكي:2026-12-01",
-  "usidx:2026-12-01"
+  "usidx:2026-12-01",
+  "snap:2026-12-01:17",
+  "asset:GC=F:2026-12-01",
+  "asset:CL=F:2026-12-01"
  ],
  "titles": [
   "ancient flight ground safe stop system trump",
