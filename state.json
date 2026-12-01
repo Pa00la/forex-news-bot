@@ -257,8 +257,6 @@
   "now:2026-12-01T03:15:00-05:00|AUD|RBA Gov Bullock Speaks"
  ],
  "titles": [
-  "abroad build center company data stop tax threaten tremendou trump u.s vows",
-  "arch block court judge saying second succeed trump unlikely",
   "confidence lutnick still trump",
   "busy fed fight inflation market rescue stock too",
   "401 auto grand instead nvidia peek play spooked theft turmoil your",
@@ -456,7 +454,9 @@
   "curve even flatten invert possibly treasury two u.s year",
   "dollar rally rebound sharp steady",
   "dollar extend limited rally scope",
-  "2027 bullock cuts expect governor growth market rate rba sees significant slowdown two"
+  "2027 bullock cuts expect governor growth market rate rba sees significant slowdown two",
+  "below disgrace inflation pay public sector union",
+  "company dollar extraordinary multi nvidia rise start trillion"
  ],
  "daily": {},
  "news_count": {
@@ -469,7 +469,7 @@
   "2026-11-28": 2,
   "2026-11-29": 7,
   "2026-11-30": 23,
-  "2026-12-01": 8
+  "2026-12-01": 10
  },
  "day_news": {
   "2026-11-27": [
@@ -735,6 +735,14 @@
    },
    {
     "ar": "يرى محافظ بنك الاحتياطي الأسترالي بولوك تباطؤًا كبيرًا في النمو حيث تتوقع الأسواق تخفيضين في أسعار الفائدة في عام 2027",
+    "score": 1
+   },
+   {
+    "ar": "تقول النقابة إن الأجور في القطاع العام التي تقل عن معدل التضخم ستكون \"مخزية\"",
+    "score": 1
+   },
+   {
+    "ar": "النهوض الاستثنائي لشركة إنفيديا من شركة ناشئة إلى شركة تبلغ قيمتها عدة تريليونات من الدولارات",
     "score": 1
    }
   ]
