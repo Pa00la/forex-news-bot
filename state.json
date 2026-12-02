@@ -275,10 +275,15 @@
   "pre5:2026-12-01T19:30:00-05:00|AUD|GDP q/q",
   "pre1:2026-12-01T19:30:00-05:00|AUD|GDP q/q",
   "now:2026-12-01T19:30:00-05:00|AUD|GDP q/q",
-  "pre60:2026-12-02T02:30:00-05:00|CHF|CPI m/m"
+  "pre60:2026-12-02T02:30:00-05:00|CHF|CPI m/m",
+  "pre60:2026-12-02T02:30:00-05:00|CHF|CPI m/m",
+  "pre5:2026-12-02T02:30:00-05:00|CHF|CPI m/m",
+  "pre60:2026-12-02T02:30:00-05:00|CHF|CPI m/m",
+  "pre5:2026-12-02T02:30:00-05:00|CHF|CPI m/m",
+  "pre1:2026-12-02T02:30:00-05:00|CHF|CPI m/m",
+  "now:2026-12-02T02:30:00-05:00|CHF|CPI m/m"
  ],
  "titles": [
-  "bounce fall futur gold jump kospi nearly relief rise stock",
   "ackman dec fall fed goal inflation raise recession risk urge warn",
   "becom currency dollar growth ocbc rout shock strong take",
   "attack claim houthi next oil refinery saudi strik trump warn year yemen",
@@ -477,7 +482,8 @@
   "asian climb equity optimism persist",
   "2027 600 average expect gold ubs",
   "asia investinglive pacific put recovery rising session street test wall wrap yield",
-  "blockade curb democrat fall fund iran move oil past senate u.s war"
+  "blockade curb democrat fall fund iran move oil past senate u.s war",
+  "2027 dollar expect first peak quarter strong"
  ],
  "daily": {},
  "news_count": {
@@ -490,7 +496,7 @@
   "2026-11-29": 7,
   "2026-11-30": 23,
   "2026-12-01": 20,
-  "2026-12-02": 9
+  "2026-12-02": 10
  },
  "day_news": {
   "2026-11-28": [
@@ -745,6 +751,10 @@
    {
     "ar": "يتحرك الديمقراطيون في مجلس الشيوخ للحد من أموال الحرب الإيرانية مع تراجع النفط عبر الحصار الأمريكي",
     "score": 6
+   },
+   {
+    "ar": "من المتوقع أن تصل قوة الدولار إلى ذروتها في الربع الأول من عام 2027",
+    "score": 1
    }
   ]
  },
