@@ -270,7 +270,11 @@
   "pre60:2026-12-01T19:30:00-05:00|AUD|GDP q/q",
   "open5:طوكيو:2026-12-02",
   "pre60:2026-12-01T19:30:00-05:00|AUD|GDP q/q",
-  "pre5:2026-12-01T19:30:00-05:00|AUD|GDP q/q"
+  "pre5:2026-12-01T19:30:00-05:00|AUD|GDP q/q",
+  "pre60:2026-12-01T19:30:00-05:00|AUD|GDP q/q",
+  "pre5:2026-12-01T19:30:00-05:00|AUD|GDP q/q",
+  "pre1:2026-12-01T19:30:00-05:00|AUD|GDP q/q",
+  "now:2026-12-01T19:30:00-05:00|AUD|GDP q/q"
  ],
  "titles": [
   "chat congres control democrat lawmaker only politic step week",
