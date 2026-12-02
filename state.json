@@ -287,7 +287,6 @@
   "tip:2026-12-02"
  ],
  "titles": [
-  "becom currency dollar growth ocbc rout shock strong take",
   "attack claim houthi next oil refinery saudi strik trump warn year yemen",
   "asian calm driven effort market regulator step turmoil",
   "data euro fall french pare pmi rise weak yield",
@@ -486,7 +485,8 @@
   "asia investinglive pacific put recovery rising session street test wall wrap yield",
   "blockade curb democrat fall fund iran move oil past senate u.s war",
   "2027 dollar expect first peak quarter strong",
-  "dollar ease high month multi"
+  "dollar ease high month multi",
+  "christine europe financial future lagarde literacy matter why"
  ],
  "daily": {},
  "news_count": {
@@ -499,7 +499,7 @@
   "2026-11-29": 7,
   "2026-11-30": 23,
   "2026-12-01": 20,
-  "2026-12-02": 10
+  "2026-12-02": 11
  },
  "day_news": {
   "2026-11-28": [
@@ -758,6 +758,10 @@
    {
     "ar": "من المتوقع أن تصل قوة الدولار إلى ذروتها في الربع الأول من عام 2027",
     "score": 1
+   },
+   {
+    "ar": "كريستين لاغارد: ما أهمية الثقافة المالية لمستقبل أوروبا؟",
+    "score": 1
    }
   ]
  },
@@ -784,6 +788,7 @@
   "Governor Bullock": "",
   "Bernie Sanders": "سياسي وناشط أمريكي",
   "Democratic Senate": "",
-  "Van Hollen": ""
+  "Van Hollen": "",
+  "Christine Lagarde": "رئيس البنك المركزي الأوروبي منذ عام 2019"
  }
 }
