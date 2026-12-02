@@ -295,10 +295,10 @@
   "poll:2026-12-02",
   "snap:2026-12-02:21",
   "top3:2026-12-02",
-  "close:us:2026-12-02"
+  "close:us:2026-12-02",
+  "open5:سيدني:2026-12-03"
  ],
  "titles": [
-  "back bring character congres decision failure huang nvidia outrageou shred",
   "bank capp card credit holiday interest open rate shopper shouldn trump yet",
   "back china given haven hawk huang jensen may probably",
   "addres fed higher indicat inflation interest john likely rate time william",
@@ -497,7 +497,8 @@
   "act epstein expanded pass senate send transparency trump unanimously",
   "cos ecb forceful incom need president response sees stage",
   "decision field likely next oil pushed rosebank year",
-  "assault bans court rifl state style supreme weigh"
+  "assault bans court rifl state style supreme weigh",
+  "hear hide lutnick noth public senate signal"
  ],
  "daily": {},
  "news_count": {
@@ -510,7 +511,7 @@
   "2026-11-30": 23,
   "2026-12-01": 20,
   "2026-12-02": 21,
-  "2026-12-03": 1
+  "2026-12-03": 2
  },
  "day_news": {
   "2026-11-29": [
@@ -809,6 +810,10 @@
    {
     "ar": "من المرجح تأجيل القرار بشأن حقل روزبانك النفطي إلى العام المقبل",
     "score": 1
+   },
+   {
+    "ar": "لوتنيك (وزير التجارة الأمريكي) يشير إلى أنه لا يمانع في جلسة استماع علنية في مجلس الشيوخ: \"ليس لدي ما أخفيه\"",
+    "score": 3
    }
   ]
  },
