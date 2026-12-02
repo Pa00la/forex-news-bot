@@ -288,7 +288,6 @@
   "snap:2026-12-02:12"
  ],
  "titles": [
-  "debate loss midterm next party republican what",
   "acceptance asset based collateral dlt ecb eligible eurosystem expand",
   "drone exemplary libyan operation port prais russian sank warship zelenskyy",
   "administration bounc huang jensen nvidia push rehir stock trump",
@@ -487,7 +486,8 @@
   "china foreign historic korea make meet north policy priority ties top vows",
   "aims cut desk energy house legislation project red send tape trump",
   "dollar high multimonth rise",
-  "account bank briton case cyber open second shutdown told"
+  "account bank briton case cyber open second shutdown told",
+  "2027 catch curve food inflation inversion investor shock sticky surprise what yield"
  ],
  "daily": {},
  "news_count": {
@@ -500,7 +500,7 @@
   "2026-11-29": 7,
   "2026-11-30": 23,
   "2026-12-01": 20,
-  "2026-12-02": 16
+  "2026-12-02": 17
  },
  "day_news": {
   "2026-11-28": [
@@ -783,6 +783,10 @@
    {
     "ar": "قال البريطانيون: افتحوا حسابًا مصرفيًا ثانيًا في حالة الإغلاق السيبراني",
     "score": 1
+   },
+   {
+    "ar": "التضخم الثابت وصدمة الغذاء النينيو وانعكاس منحنى العائد (الفرق بين عوائد السندات قصيرة وطويلة الأجل): ما الذي يمكن أن يفاجئ المستثمرين في عام 2027",
+    "score": 2
    }
   ]
  },
