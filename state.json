@@ -277,7 +277,6 @@
   "now:2026-12-01T19:30:00-05:00|AUD|GDP q/q"
  ],
  "titles": [
-  "gold likely rebound rise technical",
   "150 2027 cold european gas goldman halv push sees winter",
   "bounce fall futur gold jump kospi nearly relief rise stock",
   "ackman dec fall fed goal inflation raise recession risk urge warn",
@@ -476,7 +475,8 @@
   "australia becom disappoint gdp growth increasingly uneven",
   "500 again chart day eye gold rebound seller start unravel",
   "asian climb equity optimism persist",
-  "2027 600 average expect gold ubs"
+  "2027 600 average expect gold ubs",
+  "asia investinglive pacific put recovery rising session street test wall wrap yield"
  ],
  "daily": {},
  "news_count": {
@@ -489,7 +489,7 @@
   "2026-11-29": 7,
   "2026-11-30": 23,
   "2026-12-01": 20,
-  "2026-12-02": 7
+  "2026-12-02": 8
  },
  "day_news": {
   "2026-11-28": [
@@ -735,6 +735,10 @@
    },
    {
     "ar": "من المتوقع أن يبلغ متوسط ​​الذهب 4600 دولار في عام 2027، حسبما يقول UBS",
+    "score": 1
+   },
+   {
+    "ar": "ختام جلسة الاستثمار في منطقة آسيا والمحيط الهادئ: ارتفاع العائدات يضع تعافي وول ستريت على المحك",
     "score": 1
    }
   ]
