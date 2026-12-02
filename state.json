@@ -298,8 +298,6 @@
   "close:us:2026-12-02"
  ],
  "titles": [
-  "dollar futur kickstart mixed morn stock surge trad u.s",
-  "ceo climb huang jensen nvidia reinstat treasury u.s yield",
   "back bring character congres decision failure huang nvidia outrageou shred",
   "bank capp card credit holiday interest open rate shopper shouldn trump yet",
   "back china given haven hawk huang jensen may probably",
@@ -497,7 +495,9 @@
   "bank commerce dec interview lutnick sec senate sit transcribed",
   "account committee heap nazi pressure senate ubs",
   "act epstein expanded pass senate send transparency trump unanimously",
-  "cos ecb forceful incom need president response sees stage"
+  "cos ecb forceful incom need president response sees stage",
+  "decision field likely next oil pushed rosebank year",
+  "assault bans court rifl state style supreme weigh"
  ],
  "daily": {},
  "news_count": {
@@ -510,19 +510,9 @@
   "2026-11-30": 23,
   "2026-12-01": 20,
   "2026-12-02": 21,
-  "2026-12-03": 0
+  "2026-12-03": 1
  },
  "day_news": {
-  "2026-11-28": [
-   {
-    "ar": "الأسبوع في السياسة: رسائل ترامب بمناسبة عيد الشكر؛ قائمة مهام الكونغرس قبل العطلة",
-    "score": 3
-   },
-   {
-    "ar": "تنفي الولايات المتحدة مزاعم إيران بشأن الضربة التي شنتها المدمرة الأمريكية يو إس إس أبراهام لينكولن وضحايا هرمز",
-    "score": 1
-   }
-  ],
   "2026-11-29": [
    {
     "ar": "\"لقد فقدنا الكثير\": تحطمت آلاف الدولارات من النبيذ على أرضية المتجر في زلزال لوس أنجلوس",
@@ -813,6 +803,12 @@
    {
     "ar": "مجلس الشيوخ يقر بالإجماع قانون إبشتاين الموسع للشفافية، ويرسله إلى ترامب",
     "score": 4
+   }
+  ],
+  "2026-12-03": [
+   {
+    "ar": "من المرجح تأجيل القرار بشأن حقل روزبانك النفطي إلى العام المقبل",
+    "score": 1
    }
   ]
  },
