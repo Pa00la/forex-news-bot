@@ -294,8 +294,6 @@
   "close:eu:2026-12-02"
  ],
  "titles": [
-  "ackman bill enter fed fund hedge manager may rais rate recession u.s",
-  "attack fall further oil persist shipp",
   "decline gold march rebound sharpest since weekly",
   "dollar poised recover rise stock",
   "dollar futur kickstart mixed morn stock surge trad u.s",
@@ -493,7 +491,9 @@
   "2027 catch curve food inflation inversion investor shock sticky surprise what yield",
   "business china heightened investment risk u.s warned",
   "cpi european eurozone expect investinglive match news rise swis unemployment wrap",
-  "democratic evasivenes frustrated grill huang jensen lawmaker lawyer now nvidia republican they top"
+  "democratic evasivenes frustrated grill huang jensen lawmaker lawyer now nvidia republican they top",
+  "bank commerce dec interview lutnick sec senate sit transcribed",
+  "account committee heap nazi pressure senate ubs"
  ],
  "daily": {},
  "news_count": {
@@ -506,7 +506,7 @@
   "2026-11-29": 7,
   "2026-11-30": 23,
   "2026-12-01": 20,
-  "2026-12-02": 19
+  "2026-12-02": 20
  },
  "day_news": {
   "2026-11-28": [
@@ -801,6 +801,10 @@
    {
     "ar": "الأخبار الأوروبية: مؤشر أسعار المستهلك السويسري يتوافق مع التوقعات، وارتفاع معدلات البطالة في منطقة اليورو",
     "score": 2
+   },
+   {
+    "ar": "لجنة مجلس الشيوخ تضغط على بنك يو بي إس بشأن الحسابات النازية",
+    "score": 3
    }
   ]
  },
