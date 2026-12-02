@@ -288,7 +288,6 @@
   "snap:2026-12-02:12"
  ],
  "titles": [
-  "acceptance asset based collateral dlt ecb eligible eurosystem expand",
   "drone exemplary libyan operation port prais russian sank warship zelenskyy",
   "administration bounc huang jensen nvidia push rehir stock trump",
   "ackman bill enter fed fund hedge manager may rais rate recession u.s",
@@ -487,7 +486,8 @@
   "aims cut desk energy house legislation project red send tape trump",
   "dollar high multimonth rise",
   "account bank briton case cyber open second shutdown told",
-  "2027 catch curve food inflation inversion investor shock sticky surprise what yield"
+  "2027 catch curve food inflation inversion investor shock sticky surprise what yield",
+  "business china heightened investment risk u.s warned"
  ],
  "daily": {},
  "news_count": {
@@ -500,7 +500,7 @@
   "2026-11-29": 7,
   "2026-11-30": 23,
   "2026-12-01": 20,
-  "2026-12-02": 17
+  "2026-12-02": 18
  },
  "day_news": {
   "2026-11-28": [
@@ -786,6 +786,10 @@
    },
    {
     "ar": "التضخم الثابت وصدمة الغذاء النينيو وانعكاس منحنى العائد (الفرق بين عوائد السندات قصيرة وطويلة الأجل): ما الذي يمكن أن يفاجئ المستثمرين في عام 2027",
+    "score": 2
+   },
+   {
+    "ar": "حذرت الشركات الأمريكية من المخاطر المتزايدة للاستثمارات الصينية",
     "score": 2
    }
   ]
