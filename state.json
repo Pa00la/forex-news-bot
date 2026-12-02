@@ -281,10 +281,12 @@
   "pre60:2026-12-02T02:30:00-05:00|CHF|CPI m/m",
   "pre5:2026-12-02T02:30:00-05:00|CHF|CPI m/m",
   "pre1:2026-12-02T02:30:00-05:00|CHF|CPI m/m",
-  "now:2026-12-02T02:30:00-05:00|CHF|CPI m/m"
+  "now:2026-12-02T02:30:00-05:00|CHF|CPI m/m",
+  "open5:لندن:2026-12-02",
+  "morning:2026-12-02",
+  "tip:2026-12-02"
  ],
  "titles": [
-  "ackman dec fall fed goal inflation raise recession risk urge warn",
   "becom currency dollar growth ocbc rout shock strong take",
   "attack claim houthi next oil refinery saudi strik trump warn year yemen",
   "asian calm driven effort market regulator step turmoil",
@@ -483,7 +485,8 @@
   "2027 600 average expect gold ubs",
   "asia investinglive pacific put recovery rising session street test wall wrap yield",
   "blockade curb democrat fall fund iran move oil past senate u.s war",
-  "2027 dollar expect first peak quarter strong"
+  "2027 dollar expect first peak quarter strong",
+  "dollar ease high month multi"
  ],
  "daily": {},
  "news_count": {
