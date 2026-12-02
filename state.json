@@ -291,7 +291,8 @@
   "snap:2026-12-02:17",
   "asset:GC=F:2026-12-02",
   "asset:CL=F:2026-12-02",
-  "close:eu:2026-12-02"
+  "close:eu:2026-12-02",
+  "poll:2026-12-02"
  ],
  "titles": [
   "decline gold march rebound sharpest since weekly",
