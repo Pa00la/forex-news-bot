@@ -274,7 +274,8 @@
   "pre60:2026-12-01T19:30:00-05:00|AUD|GDP q/q",
   "pre5:2026-12-01T19:30:00-05:00|AUD|GDP q/q",
   "pre1:2026-12-01T19:30:00-05:00|AUD|GDP q/q",
-  "now:2026-12-01T19:30:00-05:00|AUD|GDP q/q"
+  "now:2026-12-01T19:30:00-05:00|AUD|GDP q/q",
+  "pre60:2026-12-02T02:30:00-05:00|CHF|CPI m/m"
  ],
  "titles": [
   "150 2027 cold european gas goldman halv push sees winter",
