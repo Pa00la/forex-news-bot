@@ -277,7 +277,6 @@
   "now:2026-12-01T19:30:00-05:00|AUD|GDP q/q"
  ],
  "titles": [
-  "call expect fed gold haven margin override raise role sink week",
   "gold likely rebound rise technical",
   "150 2027 cold european gas goldman halv push sees winter",
   "bounce fall futur gold jump kospi nearly relief rise stock",
@@ -476,7 +475,8 @@
   "back bank chair compel lutnick nvidia prepared senate testify",
   "australia becom disappoint gdp growth increasingly uneven",
   "500 again chart day eye gold rebound seller start unravel",
-  "asian climb equity optimism persist"
+  "asian climb equity optimism persist",
+  "2027 600 average expect gold ubs"
  ],
  "daily": {},
  "news_count": {
@@ -489,7 +489,7 @@
   "2026-11-29": 7,
   "2026-11-30": 23,
   "2026-12-01": 20,
-  "2026-12-02": 6
+  "2026-12-02": 7
  },
  "day_news": {
   "2026-11-28": [
@@ -731,6 +731,10 @@
    },
    {
     "ar": "الرسم البياني للذهب لهذا اليوم: يبدأ الارتداد في التراجع مع تركيز البائعين على مستوى 3500 دولار مرة أخرى",
+    "score": 1
+   },
+   {
+    "ar": "من المتوقع أن يبلغ متوسط ​​الذهب 4600 دولار في عام 2027، حسبما يقول UBS",
     "score": 1
    }
   ]
