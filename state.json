@@ -303,7 +303,6 @@
   "tip:2026-12-03"
  ],
  "titles": [
-  "acros gold market rise risk sentiment",
   "blackrock energy fade fed market overprice raise sees shock three two",
   "000 back bank bet big fed four gold pace recovery road sets",
   "detonate explosiv iowa military now order toxic trump",
@@ -502,7 +501,8 @@
   "bessent call eye katayama market possible tread water yen",
   "administration definition food lunch propos rule school trump ultraprocessed",
   "energy hit iran regionwide retaliate site threaten",
-  "$1.30 below continu dollar fall rally sterl"
+  "$1.30 below continu dollar fall rally sterl",
+  "bill epstein file force goes jeffrey related release trump"
  ],
  "daily": {},
  "news_count": {
@@ -515,7 +515,7 @@
   "2026-11-30": 23,
   "2026-12-01": 20,
   "2026-12-02": 21,
-  "2026-12-03": 12
+  "2026-12-03": 13
  },
  "day_news": {
   "2026-11-29": [
@@ -858,6 +858,10 @@
    {
     "ar": "الجنيه الإسترليني ينخفض إلى ما دون 1.30 دولار مع استمرار ارتفاع الدولار",
     "score": 1
+   },
+   {
+    "ar": "مشروع قانون لإجبار الإفراج عن المزيد من الملفات المتعلقة بجيفري إبشتاين يصل إلى ترامب",
+    "score": 1
    }
   ]
  },
@@ -886,6 +890,7 @@
   "Democratic Senate": "",
   "Van Hollen": "",
   "Christine Lagarde": "رئيس البنك المركزي الأوروبي منذ عام 2019",
-  "John Wayne": ""
+  "John Wayne": "",
+  "Jeffrey Epstein": ""
  }
 }
