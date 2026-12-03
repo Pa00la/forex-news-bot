@@ -314,7 +314,6 @@
   "close:us:2026-12-03"
  ],
  "titles": [
-  "103.3 92.5 confidence consumer expect nov",
   "corporate fall fresh market meddl pivot stock tariff trump",
   "confidence consumer democrat inflation midterm persist shoot though victory worry",
   "american anyway don doubl like soon tariff trump week",
@@ -513,7 +512,8 @@
   "await call fed meet phone received trump warsh",
   "big expect friday here jobs nov released report what",
   "buy call chip goldman micron now sach sector stock",
-  "ceo country hear nvidia senate six sold takeaway you your"
+  "ceo country hear nvidia senate six sold takeaway you your",
+  "block congres congressional doctor investigation navy report"
  ],
  "daily": {},
  "news_count": {
@@ -526,7 +526,7 @@
   "2026-12-01": 20,
   "2026-12-02": 21,
   "2026-12-03": 20,
-  "2026-12-04": 3
+  "2026-12-04": 4
  },
  "day_news": {
   "2026-11-30": [
@@ -905,6 +905,14 @@
     "src": "CNBC Politics",
     "result": false,
     "en": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing"
+   },
+   {
+    "ar": "تقرير: الكونجرس يمنع التحقيقات البحرية مع أطباء الكونجرس",
+    "score": 2,
+    "t": "2026-12-03T17:12:26-05:00",
+    "src": "NPR Politics",
+    "result": false,
+    "en": "Report: Congress blocks Navy investigations into congressional doctors"
    }
   ]
  },
