@@ -300,8 +300,6 @@
   "open5:طوكيو:2026-12-03"
  ],
  "titles": [
-  "ceo cnbc deal exclusive how huang made nvidia reinstate see transcript trump",
-  "advisor back ceo house huang national nvidia security weigh white",
   "2027 2028 anz cut cuts early first forward june pull rate rba sees three",
   "edge futur higher likely oil recovery technical",
   "economic goldman next prov technology test",
@@ -499,7 +497,9 @@
   "bessent dollar intervention jpy katayama set talk today watch",
   "another busines confidence hit hits japan low month pmi servic six take",
   "dollar firm gold higher oil pressure stay",
-  "face hurdle jobs just market one report"
+  "face hurdle jobs just market one report",
+  "airport california condemn decision john name strip trump wayne",
+  "bessent call eye katayama market possible tread water yen"
  ],
  "daily": {},
  "news_count": {
@@ -512,7 +512,7 @@
   "2026-11-30": 23,
   "2026-12-01": 20,
   "2026-12-02": 21,
-  "2026-12-03": 7
+  "2026-12-03": 9
  },
  "day_news": {
   "2026-11-29": [
@@ -835,6 +835,14 @@
    {
     "ar": "هناك عقبة واحدة فقط قبل أن تواجه الأسواق تقرير الوظائف الأمريكي",
     "score": 1
+   },
+   {
+    "ar": "ترامب يدين قرار إزالة اسم جون واين من مطار كاليفورنيا",
+    "score": 1
+   },
+   {
+    "ar": "الين يتحرك في الماء بينما تتطلع الأسواق إلى دعوة كاتاياما-بيسنت (وزير الخزانة الأمريكي) المحتملة",
+    "score": 1
    }
   ]
  },
@@ -862,6 +870,7 @@
   "Bernie Sanders": "سياسي وناشط أمريكي",
   "Democratic Senate": "",
   "Van Hollen": "",
-  "Christine Lagarde": "رئيس البنك المركزي الأوروبي منذ عام 2019"
+  "Christine Lagarde": "رئيس البنك المركزي الأوروبي منذ عام 2019",
+  "John Wayne": ""
  }
 }
