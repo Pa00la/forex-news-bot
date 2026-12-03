@@ -314,9 +314,6 @@
   "close:us:2026-12-03"
  ],
  "titles": [
-  "can comfortable ecb german get hint ifo nov recovery still survey too",
-  "condition consolidat hormuz iran key management met oil support tighten until urge",
-  "2.6 2.7% caseshiller city expect house index price september",
   "103.3 92.5 confidence consumer expect nov",
   "corporate fall fresh market meddl pivot stock tariff trump",
   "confidence consumer democrat inflation midterm persist shoot though victory worry",
@@ -513,11 +510,13 @@
   "chip control hear huang jensen live senate testify updat",
   "54.5 55.8 expect ism nov pmi servic",
   "chair criticism fed inflation renew spoke trump warsh yips",
-  "await call fed meet phone received trump warsh"
+  "await call fed meet phone received trump warsh",
+  "big expect friday here jobs nov released report what",
+  "buy call chip goldman micron now sach sector stock",
+  "ceo country hear nvidia senate six sold takeaway you your"
  ],
  "daily": {},
  "news_count": {
-  "2026-11-24": 21,
   "2026-11-25": 26,
   "2026-11-26": 16,
   "2026-11-27": 24,
@@ -526,39 +525,10 @@
   "2026-11-30": 23,
   "2026-12-01": 20,
   "2026-12-02": 21,
-  "2026-12-03": 20
+  "2026-12-03": 20,
+  "2026-12-04": 3
  },
  "day_news": {
-  "2026-11-29": [
-   {
-    "ar": "\"لقد فقدنا الكثير\": تحطمت آلاف الدولارات من النبيذ على أرضية المتجر في زلزال لوس أنجلوس",
-    "score": 1
-   },
-   {
-    "ar": "الإسبان يدلون بأصواتهم في انتخابات مثيرة للجدل قد تشهد مكاسب لليمين المتطرف",
-    "score": 3
-   },
-   {
-    "ar": "الذهب والسندات ومعجون الأسنان - كل شيء أصبح الآن تجارة الذكاء الاصطناعي",
-    "score": 1
-   },
-   {
-    "ar": "ستوفر أرباح Salesforce فحصًا للحالة حول كيفية تعامل أسهم البرامج مع اضطرابات الذكاء الاصطناعي",
-    "score": 2
-   },
-   {
-    "ar": "التحالف الذي تقوده السعودية يضرب أهدافاً للحوثيين في الوقت الذي تتعهد فيه الجماعة المدعومة من إيران بضرب الموانئ الرئيسية",
-    "score": 1
-   },
-   {
-    "ar": "من الممكن أن تتشكل قاع سوق الأسهم - لكن بنك الاحتياطي الفيدرالي يظل بمثابة بطاقة جامحة",
-    "score": 1
-   },
-   {
-    "ar": "تنفي شركة سبيس إكس التابعة لماسك تقرير صحيفة واشنطن بوست بأن إيران استخدمت ستارلينك ضد القوات الأمريكية، وتطالب بسحب التقرير",
-    "score": 1
-   }
-  ],
   "2026-11-30": [
    {
     "ar": "بنك اليابان يشير إلى أن التضخم الأساسي الشهري قد يتجاوز 3% في عام 2027",
@@ -909,6 +879,32 @@
     "src": "investingLive",
     "result": true,
     "en": "ISM US November services PMI 55.8 vs 54.5 expected"
+   }
+  ],
+  "2026-12-04": [
+   {
+    "ar": "سيصدر تقرير الوظائف الكبير لشهر نوفمبر يوم الجمعة. إليك ما يمكن توقعه",
+    "score": 1,
+    "t": "2026-12-03T21:28:10+00:00",
+    "src": "CNBC Economy",
+    "result": false,
+    "en": "The big November jobs report will be released Friday. Here's what to expect"
+   },
+   {
+    "ar": "أصبح سهم مايكرون الآن \"للشراء\" — والمزيد من التوصيات الجديدة من جولدمان ساكس بشأن قطاع الرقائق",
+    "score": 1,
+    "t": "2026-12-03T21:33:00+00:00",
+    "src": "MarketWatch",
+    "result": false,
+    "en": "Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector"
+   },
+   {
+    "ar": "\"لقد قمت ببيع بلدك\": ستة وجبات سريعة من جلسة استماع مجلس الشيوخ للرئيس التنفيذي لشركة Nvidia",
+    "score": 3,
+    "t": "2026-12-03T22:06:54+00:00",
+    "src": "CNBC Politics",
+    "result": false,
+    "en": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing"
    }
   ]
  },
