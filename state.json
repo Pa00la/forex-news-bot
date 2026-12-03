@@ -300,7 +300,6 @@
   "open5:طوكيو:2026-12-03"
  ],
  "titles": [
-  "2027 bring factor fed inflation lower pins sees unusual william",
   "ceo cnbc deal exclusive how huang made nvidia reinstate see transcript trump",
   "advisor back ceo house huang national nvidia security weigh white",
   "2027 2028 anz cut cuts early first forward june pull rate rba sees three",
@@ -499,7 +498,8 @@
   "2027 500 agricole cheaper credit entry eyes gold recommend wait",
   "bessent dollar intervention jpy katayama set talk today watch",
   "another busines confidence hit hits japan low month pmi servic six take",
-  "dollar firm gold higher oil pressure stay"
+  "dollar firm gold higher oil pressure stay",
+  "face hurdle jobs just market one report"
  ],
  "daily": {},
  "news_count": {
@@ -512,7 +512,7 @@
   "2026-11-30": 23,
   "2026-12-01": 20,
   "2026-12-02": 21,
-  "2026-12-03": 6
+  "2026-12-03": 7
  },
  "day_news": {
   "2026-11-29": [
@@ -831,6 +831,10 @@
    {
     "ar": "يبقى الذهب تحت ضغط الدولار القوي وارتفاع النفط",
     "score": 3
+   },
+   {
+    "ar": "هناك عقبة واحدة فقط قبل أن تواجه الأسواق تقرير الوظائف الأمريكي",
+    "score": 1
    }
   ]
  },
