@@ -1030,7 +1030,7 @@ def run_news(state, now, out, fast=False):
         if extra is None:
             extra = ("img", lambda a=ar, t=title, sr=src, u=urgent, qq=q: (lambda b: C().add_quote(b, qq["name"], qq["price"], qq["pct"], qq["dec"]) if qq else b)(C().card_news(a, t, sr, urgent=u)))
         out.append((None, text, extra))
-        state.setdefault("day_news", {}).setdefault(day, []).append({"ar": ar, "score": news_score(title)})
+        state.setdefault("day_news", {}).setdefault(day, []).append({"ar": ar, "score": news_score(title), "t": dt.isoformat(), "src": src, "result": bool(res)})  # t/src/result: read by the BoTech site news page
         state["titles"].append(" ".join(sorted(norm(title))))
         used += 1
     state["news_count"][day] = count + used
