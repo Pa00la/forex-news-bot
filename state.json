@@ -304,7 +304,6 @@
   "snap:2026-12-03:12"
  ],
  "titles": [
-  "detonate explosiv iowa military now order toxic trump",
   "billion buying china etf halt icymi off record rescue sell state struggl yuan",
   "hit iran low mine month near oil sits supply tanker three wins yet",
   "changed china india panel rise still tactic thwart u.s",
@@ -503,7 +502,8 @@
   "$1.30 below continu dollar fall rally sterl",
   "bill epstein file force goes jeffrey related release trump",
   "administration advocat immigration law obscure sue trump try turn",
-  "china clearly did geopolitical huang nvidia risk see senate tell"
+  "china clearly did geopolitical huang nvidia risk see senate tell",
+  "back fight hormuz intensify iran oil pull remain strait supported"
  ],
  "daily": {},
  "news_count": {
@@ -516,7 +516,7 @@
   "2026-11-30": 23,
   "2026-12-01": 20,
   "2026-12-02": 21,
-  "2026-12-03": 15
+  "2026-12-03": 16
  },
  "day_news": {
   "2026-11-29": [
@@ -871,6 +871,10 @@
    {
     "ar": "هوانغ من إنفيديا سيخبر مجلس الشيوخ أنه \"لم ير بوضوح\" المخاطر الجيوسياسية للصين",
     "score": 4
+   },
+   {
+    "ar": "النفط الخام يتراجع ولكنه لا يزال مدعومًا مع تصاعد المواجهة بين الولايات المتحدة وإيران في مضيق هرمز (ممر شحن النفط الرئيسي في الخليج)",
+    "score": 2
    }
   ]
  },
