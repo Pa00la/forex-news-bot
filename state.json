@@ -327,10 +327,10 @@
   "pre1:2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change",
   "now:2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change",
   "react:2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change",
-  "open5:الأمريكي:2026-12-04"
+  "open5:الأمريكي:2026-12-04",
+  "usidx:2026-12-04"
  ],
  "titles": [
-  "1990 democrat early house largest majority secure since tennessee win",
   "attack complain oil promis putin refinery retaliation russia stop tell ukraine",
   "boe governor lawmaker present sterl struggle",
   "australian break can catch dollar even hot inflation macro pulse runn",
@@ -529,7 +529,8 @@
   "gold loss nonfarm payroll recoup some u.s",
   "90k expect farm non nov payroll",
   "20.0k 23.9k canada change employment estimate expect nov strong",
-  "bond european extend fall miss payroll treasury u.s yield"
+  "bond european extend fall miss payroll treasury u.s yield",
+  "000 await decision fall fed jobs nov rate surprise"
  ],
  "daily": {},
  "news_count": {
