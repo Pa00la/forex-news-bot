@@ -329,9 +329,6 @@
   "react:2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change"
  ],
  "titles": [
-  "asian doubt jitter lower mostly stock tariff",
-  "among children coast crash dead mississippi off plane six two",
-  "500 await close data fall gold inflation market ounce troy",
   "2025 eras fade gold level move nvidia optimism restore rise tariff",
   "1990 democrat early house largest majority secure since tennessee win",
   "attack complain oil promis putin refinery retaliation russia stop tell ukraine",
@@ -528,7 +525,10 @@
   "back dollar fed further raise rise signal",
   "2008 america bank bond bust crash estate flash japan preceded real strategist warn yield",
   "ceo china cozy cramer huang jensen kevin nvidia sen too",
-  "000 brak fell jobs labor market nov slam unemployment"
+  "000 brak fell jobs labor market nov slam unemployment",
+  "gold loss nonfarm payroll recoup some u.s",
+  "90k expect farm non nov payroll",
+  "20.0k 23.9k canada change employment estimate expect nov strong"
  ],
  "daily": {},
  "news_count": {
@@ -541,7 +541,7 @@
   "2026-12-01": 20,
   "2026-12-02": 21,
   "2026-12-03": 20,
-  "2026-12-04": 20
+  "2026-12-04": 21
  },
  "day_news": {
   "2026-11-30": [
@@ -1056,6 +1056,14 @@
     "src": "CNBC Economy",
     "result": false,
     "en": "Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4%"
+   },
+   {
+    "ar": "الذهب يسترد بعض خسائره بعد تقرير الوظائف غير الزراعية في الولايات المتحدة",
+    "score": 2,
+    "t": "2026-12-04T13:57:00+00:00",
+    "src": "WSJ Markets",
+    "result": false,
+    "en": "Gold Recoups Some Losses After U.S. Nonfarm Payrolls"
    }
   ]
  },
@@ -1086,6 +1094,7 @@
   "Christine Lagarde": "رئيس البنك المركزي الأوروبي منذ عام 2019",
   "John Wayne": "",
   "Jeffrey Epstein": "",
-  "Kevin Cramer": "سياسي أمريكي"
+  "Kevin Cramer": "سياسي أمريكي",
+  "Nonfarm Payrolls": ""
  }
 }
