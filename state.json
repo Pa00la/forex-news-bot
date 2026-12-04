@@ -316,7 +316,6 @@
   "open5:طوكيو:2026-12-04"
  ],
  "titles": [
-  "auction demand note show slightly soft treasury u.s year",
   "await data gdp inflation mixed treasury u.s yield",
   "$237 billion debt eye load popp reveal venezuela",
   "become choice florida may midterm moving republican some",
@@ -515,7 +514,8 @@
   "block congres congressional doctor investigation navy report",
   "dollar month strongest",
   "fall gold headwind interest rate",
-  "162 163 danger dollar per seen yen zone"
+  "162 163 danger dollar per seen yen zone",
+  "between boj decision face fed intervention risk yen"
  ],
  "daily": {},
  "news_count": {
@@ -528,7 +528,7 @@
   "2026-12-01": 20,
   "2026-12-02": 21,
   "2026-12-03": 20,
-  "2026-12-04": 5
+  "2026-12-04": 6
  },
  "day_news": {
   "2026-11-30": [
@@ -923,6 +923,14 @@
     "src": "WSJ Markets",
     "result": false,
     "en": "Yen’s Danger Zone Seen at 162-163 Per Dollar"
+   },
+   {
+    "ar": "يواجه الين مخاطر التدخل بين قرارات بنك الاحتياطي الفيدرالي وبنك اليابان",
+    "score": 2,
+    "t": "2026-12-04T01:32:00+00:00",
+    "src": "WSJ Markets",
+    "result": false,
+    "en": "Yen Faces Intervention Risk Between Fed and BOJ Decisions"
    }
   ]
  },
