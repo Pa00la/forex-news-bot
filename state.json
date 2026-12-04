@@ -326,10 +326,10 @@
   "pre5:2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change",
   "pre1:2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change",
   "now:2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change",
-  "react:2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change"
+  "react:2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change",
+  "open5:الأمريكي:2026-12-04"
  ],
  "titles": [
-  "2025 eras fade gold level move nvidia optimism restore rise tariff",
   "1990 democrat early house largest majority secure since tennessee win",
   "attack complain oil promis putin refinery retaliation russia stop tell ukraine",
   "boe governor lawmaker present sterl struggle",
@@ -528,7 +528,8 @@
   "000 brak fell jobs labor market nov slam unemployment",
   "gold loss nonfarm payroll recoup some u.s",
   "90k expect farm non nov payroll",
-  "20.0k 23.9k canada change employment estimate expect nov strong"
+  "20.0k 23.9k canada change employment estimate expect nov strong",
+  "bond european extend fall miss payroll treasury u.s yield"
  ],
  "daily": {},
  "news_count": {
@@ -541,7 +542,7 @@
   "2026-12-01": 20,
   "2026-12-02": 21,
   "2026-12-03": 20,
-  "2026-12-04": 21
+  "2026-12-04": 22
  },
  "day_news": {
   "2026-11-30": [
@@ -1064,6 +1065,14 @@
     "src": "WSJ Markets",
     "result": false,
     "en": "Gold Recoups Some Losses After U.S. Nonfarm Payrolls"
+   },
+   {
+    "ar": "سندات الخزانة الأمريكية والسندات الأوروبية تواصل انخفاضها بعد فشل الرواتب",
+    "score": 3,
+    "t": "2026-12-04T14:14:00+00:00",
+    "src": "WSJ Markets",
+    "result": false,
+    "en": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss"
    }
   ]
  },
