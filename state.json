@@ -317,10 +317,10 @@
   "friday:2026-12-04",
   "open5:لندن:2026-12-04",
   "morning:2026-12-04",
-  "tip:2026-12-04"
+  "tip:2026-12-04",
+  "snap:2026-12-04:12"
  ],
  "titles": [
-  "arabia barrel buys japan oil refill reserv saudi storage tokyo tripl",
   "global partner prepar tariff trad unveil",
   "4.2% boj case firm japan jump oct pric producer raise servic",
   "3.6% 3.8% aud australia cpi expect mean oct prior rise trimmed",
@@ -519,7 +519,8 @@
   "account army deadly dispute drone finding iranian kuwait reportedly soldier strike u.s",
   "awaited data decline employment jittery market remain stock treasury u.s yield",
   "area bori ecb euro opportunity vuj",
-  "1960 application fall level lowest number since unemployment"
+  "1960 application fall level lowest number since unemployment",
+  "decline downside escalation extend keep limited minor oil persistent risk signal"
  ],
  "daily": {},
  "news_count": {
@@ -532,7 +533,7 @@
   "2026-12-01": 20,
   "2026-12-02": 21,
   "2026-12-03": 20,
-  "2026-12-04": 12
+  "2026-12-04": 13
  },
  "day_news": {
   "2026-11-30": [
@@ -983,6 +984,14 @@
     "src": "NPR Politics",
     "result": false,
     "en": "Number of new unemployment applications falls to lowest level since the 1960s"
+   },
+   {
+    "ar": "يستمر انخفاض النفط الخام بسبب إشارات التهدئة الطفيفة، ولكن المخاطر المستمرة قد تبقي الانخفاض محدودًا",
+    "score": 1,
+    "t": "2026-12-04T09:47:34+00:00",
+    "src": "investingLive",
+    "result": false,
+    "en": "Crude oil extends decline on minor de-escalation signals, but persistent risks could keep downside limited"
    }
   ]
  },
