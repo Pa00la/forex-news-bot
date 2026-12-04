@@ -321,7 +321,11 @@
   "snap:2026-12-04:12",
   "pre60:2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change",
   "pre60:2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change",
-  "pre5:2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change"
+  "pre5:2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change",
+  "pre60:2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change",
+  "pre5:2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change",
+  "pre1:2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change",
+  "now:2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change"
  ],
  "titles": [
   "comeback gold may wait",
