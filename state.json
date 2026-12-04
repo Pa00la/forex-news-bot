@@ -321,7 +321,6 @@
   "snap:2026-12-04:12"
  ],
  "titles": [
-  "global partner prepar tariff trad unveil",
   "4.2% boj case firm japan jump oct pric producer raise servic",
   "3.6% 3.8% aud australia cpi expect mean oct prior rise trimmed",
   "boom fortun his intervention nvidia political ties trump",
@@ -520,7 +519,8 @@
   "awaited data decline employment jittery market remain stock treasury u.s yield",
   "area bori ecb euro opportunity vuj",
   "1960 application fall level lowest number since unemployment",
-  "decline downside escalation extend keep limited minor oil persistent risk signal"
+  "decline downside escalation extend keep limited minor oil persistent risk signal",
+  "growth inflation outlook remain risk upgrade"
  ],
  "daily": {},
  "news_count": {
@@ -533,7 +533,7 @@
   "2026-12-01": 20,
   "2026-12-02": 21,
   "2026-12-03": 20,
-  "2026-12-04": 13
+  "2026-12-04": 14
  },
  "day_news": {
   "2026-11-30": [
@@ -992,6 +992,14 @@
     "src": "investingLive",
     "result": false,
     "en": "Crude oil extends decline on minor de-escalation signals, but persistent risks could keep downside limited"
+   },
+   {
+    "ar": "قم بالترقية إلى توقعات النمو في المملكة المتحدة ولكن مخاطر التضخم لا تزال قائمة",
+    "score": 1,
+    "t": "2026-12-04T10:18:39+00:00",
+    "src": "BBC Business",
+    "result": false,
+    "en": "Upgrade to UK growth outlook but inflation risks remain"
    }
   ]
  },
