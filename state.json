@@ -340,7 +340,6 @@
   "close:us:2026-12-04"
  ],
  "titles": [
-  "3.8% accelerated fed gauge inflation likely oct preferred raise rate seal",
   "0.2% 0.6% durable expect good oct order",
   "2nd 3.5 3rd 4.3% estimate gdp quarter",
   "already better even gdp great look looked now quarter third",
@@ -539,7 +538,8 @@
   "attacker court execution fort hood stop supreme",
   "billie holiday jazz legend pardon posthumously trump",
   "adviser bolton classified jailed john material mishandl trump",
-  "arch block build giant judge plan second trump"
+  "arch block build giant judge plan second trump",
+  "house michael name pres secretary trump waltz white"
  ],
  "daily": {},
  "news_count": {
@@ -552,7 +552,7 @@
   "2026-12-02": 21,
   "2026-12-03": 20,
   "2026-12-04": 24,
-  "2026-12-05": 3
+  "2026-12-05": 4
  },
  "day_news": {
   "2026-12-01": [
@@ -1031,6 +1031,14 @@
     "src": "BBC US & Canada",
     "result": false,
     "en": "Second US judge blocks Trump's plan to build giant arch"
+   },
+   {
+    "ar": "ترامب يعيّن مايكل والتز سكرتيرًا صحفيًا للبيت الأبيض",
+    "score": 1,
+    "t": "2026-12-05T06:23:33+00:00",
+    "src": "CNBC Politics",
+    "result": false,
+    "en": "Trump names Michael Waltz as White House press secretary"
    }
   ]
  },
@@ -1064,6 +1072,7 @@
   "Kevin Cramer": "سياسي أمريكي",
   "Nonfarm Payrolls": "",
   "Billie Holiday": "",
-  "John Bolton": "محامي ودبلوماسي أمريكي"
+  "John Bolton": "محامي ودبلوماسي أمريكي",
+  "Michael Waltz": ""
  }
 }
