@@ -341,7 +341,6 @@
   "tip:2026-12-05"
  ],
  "titles": [
-  "425 despite edge gold lower sitt support yield",
   "4.708% billion high note sell treasury yield",
   "add democrat freshman group leadership push senate",
   "blam election here selloff trump watch what",
@@ -540,7 +539,8 @@
   "condition downed fighter good iran military near pilot u.s",
   "administration alexander america avi examin historian latin policy trump",
   "arabia backed ballistic destroyed houthi iran launched missile region riyadh saudi toward",
-  "business customer energy just law mean project signed speed trump what"
+  "business customer energy just law mean project signed speed trump what",
+  "answer because his huang jensen performance reveal senate"
  ],
  "daily": {},
  "news_count": {
@@ -553,7 +553,7 @@
   "2026-12-02": 21,
   "2026-12-03": 20,
   "2026-12-04": 24,
-  "2026-12-05": 8
+  "2026-12-05": 9
  },
  "day_news": {
   "2026-12-01": [
@@ -1072,6 +1072,14 @@
     "src": "CNBC Finance",
     "result": false,
     "en": "Trump just signed a law to speed up energy projects. What it means for customers and businesses"
+   },
+   {
+    "ar": "كان أداء جنسن هوانغ (رئيس شركة إنفيديا) في مجلس الشيوخ كاشفاً، ولكن ليس بسبب إجاباته",
+    "score": 3,
+    "t": "2026-12-05T18:01:00+00:00",
+    "src": "MarketWatch",
+    "result": false,
+    "en": "Jensen Huang’s Senate performance was revealing — but not because of his answers"
    }
   ]
  },
