@@ -341,8 +341,6 @@
   "tip:2026-12-05"
  ],
  "titles": [
-  "already better even gdp great look looked now quarter third",
-  "bailey boe energy inflation lower peak pric sees stay they where",
   "425 despite edge gold lower sitt support yield",
   "4.708% billion high note sell treasury yield",
   "add democrat freshman group leadership push senate",
@@ -540,7 +538,9 @@
   "arch block build giant judge plan second trump",
   "house michael name pres secretary trump waltz white",
   "condition downed fighter good iran military near pilot u.s",
-  "administration alexander america avi examin historian latin policy trump"
+  "administration alexander america avi examin historian latin policy trump",
+  "arabia backed ballistic destroyed houthi iran launched missile region riyadh saudi toward",
+  "business customer energy just law mean project signed speed trump what"
  ],
  "daily": {},
  "news_count": {
@@ -553,7 +553,7 @@
   "2026-12-02": 21,
   "2026-12-03": 20,
   "2026-12-04": 24,
-  "2026-12-05": 6
+  "2026-12-05": 8
  },
  "day_news": {
   "2026-12-01": [
@@ -1056,6 +1056,22 @@
     "src": "NPR Politics",
     "result": false,
     "en": "Historian Alexander Aviña examines Trump administration policies in Latin America"
+   },
+   {
+    "ar": "أعلنت السعودية أنها دمرت صاروخا باليستيا أطلقه الحوثيون المدعومون من إيران باتجاه منطقة الرياض",
+    "score": 2,
+    "t": "2026-12-05T14:09:31+00:00",
+    "src": "CNBC Politics",
+    "result": false,
+    "en": "Saudi Arabia says it destroyed ballistic missile launched by Iran-backed Houthis towards Riyadh region"
+   },
+   {
+    "ar": "وقع ترامب للتو على قانون لتسريع مشاريع الطاقة. ماذا يعني بالنسبة للعملاء والشركات",
+    "score": 1,
+    "t": "2026-12-05T13:54:33+00:00",
+    "src": "CNBC Finance",
+    "result": false,
+    "en": "Trump just signed a law to speed up energy projects. What it means for customers and businesses"
    }
   ]
  },
