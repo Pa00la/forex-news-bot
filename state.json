@@ -340,7 +340,6 @@
   "close:us:2026-12-04"
  ],
  "titles": [
-  "china doubl favorite fresh his other propos tariff trade trump u.s weapon",
   "3.8% accelerated fed gauge inflation likely oct preferred raise rate seal",
   "0.2% 0.6% durable expect good oct order",
   "2nd 3.5 3rd 4.3% estimate gdp quarter",
@@ -539,7 +538,8 @@
   "blame don fall friday jobs report treasury ugly yield",
   "attacker court execution fort hood stop supreme",
   "billie holiday jazz legend pardon posthumously trump",
-  "adviser bolton classified jailed john material mishandl trump"
+  "adviser bolton classified jailed john material mishandl trump",
+  "arch block build giant judge plan second trump"
  ],
  "daily": {},
  "news_count": {
@@ -552,7 +552,7 @@
   "2026-12-02": 21,
   "2026-12-03": 20,
   "2026-12-04": 24,
-  "2026-12-05": 2
+  "2026-12-05": 3
  },
  "day_news": {
   "2026-12-01": [
@@ -1023,6 +1023,14 @@
     "src": "BBC US & Canada",
     "result": false,
     "en": "Ex-Trump adviser John Bolton jailed for mishandling classified material"
+   },
+   {
+    "ar": "قاضٍ أمريكي ثانٍ يوقف خطة ترامب لبناء قوس ضخم",
+    "score": 1,
+    "t": "2026-12-05T01:32:05+00:00",
+    "src": "BBC US & Canada",
+    "result": false,
+    "en": "Second US judge blocks Trump's plan to build giant arch"
    }
   ]
  },
