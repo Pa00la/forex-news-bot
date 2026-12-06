@@ -342,7 +342,6 @@
   "tip:2026-12-06"
  ],
  "titles": [
-  "blam election here selloff trump watch what",
   "any await better dec fed gotten hasn inflation key raise rate vote",
   "data dollar fall muted reaction u.s",
   "$17.8 account billion donate elon musk roughly spacex trump",
@@ -541,7 +540,8 @@
   "business customer energy just law mean project signed speed trump what",
   "answer because his huang jensen performance reveal senate",
   "diabolical due going heat oil people price without",
-  "2028 bid chuck democratic him leader oust reelection schumer seek senate"
+  "2028 bid chuck democratic him leader oust reelection schumer seek senate",
+  "dollar face fed inflation key loom major rally report test u.s"
  ],
  "daily": {},
  "news_count": {
@@ -554,7 +554,7 @@
   "2026-12-03": 20,
   "2026-12-04": 24,
   "2026-12-05": 9,
-  "2026-12-06": 2
+  "2026-12-06": 3
  },
  "day_news": {
   "2026-12-02": [
@@ -1017,6 +1017,14 @@
     "src": "CNBC Politics",
     "result": false,
     "en": "Chuck Schumer will not seek reelection in 2028 after bid to oust him as Senate Democratic leader"
+   },
+   {
+    "ar": "يواجه ارتفاع الدولار الأمريكي اختبارًا كبيرًا مع اقتراب بنك الاحتياطي الفيدرالي وتقرير التضخم الرئيسي",
+    "score": 3,
+    "t": "2026-12-06T13:00:00+00:00",
+    "src": "MarketWatch",
+    "result": false,
+    "en": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom"
    }
   ]
  },
