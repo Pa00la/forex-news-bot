@@ -339,10 +339,10 @@
   "top3:2026-12-04",
   "close:us:2026-12-04",
   "tip:2026-12-05",
-  "tip:2026-12-06"
+  "tip:2026-12-06",
+  "open5:سيدني:2026-12-07"
  ],
  "titles": [
-  "$17.8 account billion donate elon musk roughly spacex trump",
   "bet greenspan liesman need productivity raise warsh why",
   "africa bank becom binge bond central debt market problem south warn",
   "attack dubai explod gulf mile mount nautical near off projectile shipp tanker",
@@ -541,7 +541,8 @@
   "2028 bid chuck democratic him leader oust reelection schumer seek senate",
   "dollar face fed inflation key loom major rally report test u.s",
   "big decision doubt face fed fresh headach interest next rate stock two",
-  "arabia asia cuts how month official oil pric saudi third work"
+  "arabia asia cuts how month official oil pric saudi third work",
+  "all chief cia first income iran lose oil ratcliffe time year"
  ],
  "daily": {},
  "news_count": {
@@ -554,7 +555,7 @@
   "2026-12-04": 24,
   "2026-12-05": 9,
   "2026-12-06": 4,
-  "2026-12-07": 1
+  "2026-12-07": 2
  },
  "day_news": {
   "2026-12-03": [
@@ -957,6 +958,14 @@
     "src": "investingLive",
     "result": false,
     "en": "Saudi Arabia cuts Asia oil prices for a third month: how its official pricing works"
+   },
+   {
+    "ar": "يقول رئيس وكالة المخابرات المركزية راتكليف إن إيران ستخسر كل دخلها النفطي لأول مرة منذ 47 عامًا",
+    "score": 2,
+    "t": "2026-12-06T22:26:30+00:00",
+    "src": "investingLive",
+    "result": false,
+    "en": "Iran to lose all oil income for the first time in 47 years, says CIA chief Ratcliffe"
    }
   ]
  },
