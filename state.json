@@ -342,7 +342,6 @@
   "tip:2026-12-06"
  ],
  "titles": [
-  "add democrat freshman group leadership push senate",
   "blam election here selloff trump watch what",
   "any await better dec fed gotten hasn inflation key raise rate vote",
   "data dollar fall muted reaction u.s",
@@ -541,7 +540,8 @@
   "arabia backed ballistic destroyed houthi iran launched missile region riyadh saudi toward",
   "business customer energy just law mean project signed speed trump what",
   "answer because his huang jensen performance reveal senate",
-  "diabolical due going heat oil people price without"
+  "diabolical due going heat oil people price without",
+  "2028 bid chuck democratic him leader oust reelection schumer seek senate"
  ],
  "daily": {},
  "news_count": {
@@ -554,7 +554,7 @@
   "2026-12-03": 20,
   "2026-12-04": 24,
   "2026-12-05": 9,
-  "2026-12-06": 1
+  "2026-12-06": 2
  },
  "day_news": {
   "2026-12-02": [
@@ -1009,6 +1009,14 @@
     "src": "BBC Business",
     "result": false,
     "en": "People going without heating due to 'diabolical' price of oil"
+   },
+   {
+    "ar": "لن يسعى تشاك شومر (زعيم الديمقراطيين في مجلس الشيوخ) لإعادة انتخابه في عام 2028 بعد محاولته الإطاحة به من منصب زعيم الديمقراطيين في مجلس الشيوخ",
+    "score": 6,
+    "t": "2026-12-06T11:35:11+00:00",
+    "src": "CNBC Politics",
+    "result": false,
+    "en": "Chuck Schumer will not seek reelection in 2028 after bid to oust him as Senate Democratic leader"
    }
   ]
  },
