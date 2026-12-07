@@ -362,10 +362,10 @@
   "poll:2026-12-07",
   "snap:2026-12-07:21",
   "top3:2026-12-07",
-  "close:us:2026-12-07"
+  "close:us:2026-12-07",
+  "open5:سيدني:2026-12-08"
  ],
  "titles": [
-  "20.1% china growth high industrial month oct profit rise",
   "development inventory market mideast mixed oil track u.s",
   "against appear dollar limited risk weaken yen",
   "confirm count edge election higher hung kiwi official parliament",
@@ -564,7 +564,8 @@
   "$300m fund house project settlement trump uses white",
   "already arctic back canada criticism defence push stepp",
   "arch call critic fund his illegal money settlement tiktok trump want",
-  "again fall nasdaq stock u.s"
+  "again fall nasdaq stock u.s",
+  "buys china count france gold italy month pass slump through"
  ],
  "daily": {},
  "news_count": {
@@ -577,7 +578,7 @@
   "2026-12-05": 9,
   "2026-12-06": 4,
   "2026-12-07": 21,
-  "2026-12-08": 2
+  "2026-12-08": 3
  },
  "day_news": {
   "2026-12-04": [
@@ -1036,6 +1037,10 @@
    {
     "ar": "انخفاض مؤشر ناسداك مرة أخرى مع تراجع الأسهم الأمريكية",
     "score": 1
+   },
+   {
+    "ar": "25 شهرًا وما زال العد مستمرًا: الصين تشتري الذهب خلال فترة الانكماش لتتجاوز فرنسا وإيطاليا",
+    "score": 2
    }
   ]
  },
