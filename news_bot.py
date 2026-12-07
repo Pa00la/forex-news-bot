@@ -53,7 +53,8 @@ KEYWORDS = ["gold", "xau", "fed ", "fomc", "powell", "trump", "nfp", "payroll", 
             "oil", "opec", "tariff", "sanction", "iran", "israel", "ceasefire", "retail sales", "pmi", "ism",
             "china", "safe haven", "central bank",
             "election", "midterm", "senate", "congress", "ballot", "democrat", "republican", "white house", "treasury secretary",
-            "bessent", "warsh", "waller", "shutdown", "debt ceiling", "supreme court", "zelensky", "putin", "xi jinping", "netanyahu"]
+            "bessent", "warsh", "waller", "shutdown", "debt ceiling", "supreme court", "zelensky", "putin", "xi jinping", "netanyahu",
+            "nasdaq", "nyse", "stock exchange", "trading hours", "23-hour", "24-hour trading", "24/5"]
 SKIP = ["should i ", "moneyist", "my husband", "my wife", "my mother", "my father", "my parents", "my daughter", "my son", "bitcoin", "crypto", "ethereum", "xrp", "dogecoin", "stock picks", "sponsored", "earnings call", "podcast",
         "singapore", "sgd", "malaysia", "ringgit", "thai ", "baht", "indonesia", "rupiah", "philippine", "taiwan", "korean won", "south korea", "vietnam", "rupee", "turkish lira", "south african rand", "brazilian real", "mexican peso", "hong kong dollar"]
 RESULT_WORDS = ["nfp", "payroll", "cpi", "ppi", "pce", "gdp", "retail sales", "unemployment rate", "jobless claims",
@@ -936,7 +937,8 @@ NORMAL_PER_DAY = 12   # non-urgent news per day at most: the channel favours str
 IMPORTANT_WORDS = ["dollar", "yield", "treasury", "iran", "israel", "sanction", "china", "putin", "zelensky", "pmi", "retail sales",
                    "unemployment", "bessent", "warsh", "lagarde", "bailey", "ueda", "shutdown", "debt ceiling", "senate", "election",
                    "fed ", "powell", "trump", "cpi", "nfp", "payroll", "rate cut", "rate hike", "interest rate", "inflation",
-                   "gold", "tariff", "opec", "oil", "ecb", "boj", "bank of england", "war", "ceasefire", "recession", "gdp", "jobs"]
+                   "gold", "tariff", "opec", "oil", "ecb", "boj", "bank of england", "war", "ceasefire", "recession", "gdp", "jobs",
+                   "nasdaq", "nyse", "stock exchange", "trading hours", "23-hour", "24-hour trading", "24/5"]
 
 ELECTION_WORDS = ["election", "midterm", "senate", "congress"]  # focus topic: counts double, so it earns the red "عاجل" label
 
@@ -1030,7 +1032,7 @@ def run_news(state, now, out, fast=False):
         if extra is None:
             extra = ("img", lambda a=ar, t=title, sr=src, u=urgent, qq=q: (lambda b: C().add_quote(b, qq["name"], qq["price"], qq["pct"], qq["dec"]) if qq else b)(C().card_news(a, t, sr, urgent=u)))
         out.append((None, text, extra))
-        state.setdefault("day_news", {}).setdefault(day, []).append({"ar": ar, "score": news_score(title), "t": dt.isoformat(), "src": src, "result": bool(res), "en": title})  # t/src/result: read by the BoTech site news page
+        state.setdefault("day_news", {}).setdefault(day, []).append({"ar": ar, "score": news_score(title)})
         state["titles"].append(" ".join(sorted(norm(title))))
         used += 1
     state["news_count"][day] = count + used
