@@ -344,7 +344,6 @@
   "open5:طوكيو:2026-12-07"
  ],
  "titles": [
-  "africa bank becom binge bond central debt market problem south warn",
   "attack dubai explod gulf mile mount nautical near off projectile shipp tanker",
   "east middle oil ongo rise tension",
   "china company executive linked nvidia other romance",
@@ -543,7 +542,8 @@
   "big decision doubt face fed fresh headach interest next rate stock two",
   "arabia asia cuts how month official oil pric saudi third work",
   "all chief cia first income iran lose oil ratcliffe time year",
-  "bofa bubbl explained know pops rate real thing tips yield"
+  "bofa bubbl explained know pops rate real thing tips yield",
+  "flat likely off oil risk sentiment tone weigh"
  ],
  "daily": {},
  "news_count": {
@@ -556,7 +556,7 @@
   "2026-12-04": 24,
   "2026-12-05": 9,
   "2026-12-06": 4,
-  "2026-12-07": 3
+  "2026-12-07": 4
  },
  "day_news": {
   "2026-12-03": [
@@ -975,6 +975,14 @@
     "src": "investingLive",
     "result": false,
     "en": "Real yields explained: 5 things to know about TIPS and the rate BofA says pops bubbles"
+   },
+   {
+    "ar": "النفط مستقر؛ من المرجح أن يؤثر اتجاه تجنب المخاطر (ميل المستثمرين للأصول الآمنة) على المعنويات",
+    "score": 1,
+    "t": "2026-12-07T00:55:00+00:00",
+    "src": "WSJ Markets",
+    "result": false,
+    "en": "Oil Flat; Risk-Off Tone Likely Weighing on Sentiment"
    }
   ]
  },
