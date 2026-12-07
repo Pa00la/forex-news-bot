@@ -366,7 +366,6 @@
   "open5:سيدني:2026-12-08"
  ],
  "titles": [
-  "development inventory market mideast mixed oil track u.s",
   "against appear dollar limited risk weaken yen",
   "confirm count edge election higher hung kiwi official parliament",
   "already because cba dollar done downside gold limited look work",
@@ -565,7 +564,8 @@
   "already arctic back canada criticism defence push stepp",
   "arch call critic fund his illegal money settlement tiktok trump want",
   "again fall nasdaq stock u.s",
-  "buys china count france gold italy month pass slump through"
+  "buys china count france gold italy month pass slump through",
+  "$3758.40 0.05% comex gold higher settl"
  ],
  "daily": {},
  "news_count": {
@@ -578,7 +578,7 @@
   "2026-12-05": 9,
   "2026-12-06": 4,
   "2026-12-07": 21,
-  "2026-12-08": 3
+  "2026-12-08": 4
  },
  "day_news": {
   "2026-12-04": [
@@ -1041,6 +1041,10 @@
    {
     "ar": "25 شهرًا وما زال العد مستمرًا: الصين تشتري الذهب خلال فترة الانكماش لتتجاوز فرنسا وإيطاليا",
     "score": 2
+   },
+   {
+    "ar": "تسوية سعر الذهب في بورصة كومكس بارتفاع بنسبة 0.05% عند 3758.40 دولارًا",
+    "score": 1
    }
   ]
  },
