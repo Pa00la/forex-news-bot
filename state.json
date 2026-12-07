@@ -344,8 +344,6 @@
   "open5:طوكيو:2026-12-07"
  ],
  "titles": [
-  "china company executive linked nvidia other romance",
-  "etf fund goldman hedge jump pile point post short weekly",
   "15% bullion call dalio feet find gold ray resurfac trie",
   "abc fcc free judge please right rule speech trump u.s violated",
   "beware correlation credit fund high higher manager nab u.s yield",
@@ -543,7 +541,9 @@
   "bofa bubbl explained know pops rate real thing tips yield",
   "flat likely off oil risk sentiment tone weigh",
   "beij china common plann prosperity succession test trillion",
-  "asses fall gold investor monetary outlook policy u.s"
+  "asses fall gold investor monetary outlook policy u.s",
+  "blockade disabled hormuz iran run stall talk tanker trying u.s",
+  "asian currency digest jobs mixed report trader u.s"
  ],
  "daily": {},
  "news_count": {
@@ -556,7 +556,7 @@
   "2026-12-04": 24,
   "2026-12-05": 9,
   "2026-12-06": 4,
-  "2026-12-07": 6
+  "2026-12-07": 8
  },
  "day_news": {
   "2026-12-03": [
@@ -999,6 +999,22 @@
     "src": "WSJ Markets",
     "result": false,
     "en": "Gold Falls as Investors Assess Outlook for U.S. Monetary Policy"
+   },
+   {
+    "ar": "الولايات المتحدة تقول إنها أوقفت ناقلة نفط كانت تحاول اختراق الحصار الإيراني مع توقف محادثات هرمز",
+    "score": 1,
+    "t": "2026-12-07T02:47:29+00:00",
+    "src": "CNBC Politics",
+    "result": false,
+    "en": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall"
+   },
+   {
+    "ar": "عملات آسيوية مختلطة حيث يستوعب المتداولون تقرير الوظائف الأمريكي",
+    "score": 1,
+    "t": "2026-12-07T03:22:00+00:00",
+    "src": "WSJ Markets",
+    "result": false,
+    "en": "Asian Currencies Mixed as Traders Digest U.S. Jobs Report"
    }
   ]
  },
