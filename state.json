@@ -344,7 +344,6 @@
   "open5:طوكيو:2026-12-07"
  ],
  "titles": [
-  "attack dubai explod gulf mile mount nautical near off projectile shipp tanker",
   "east middle oil ongo rise tension",
   "china company executive linked nvidia other romance",
   "etf fund goldman hedge jump pile point post short weekly",
@@ -543,7 +542,8 @@
   "arabia asia cuts how month official oil pric saudi third work",
   "all chief cia first income iran lose oil ratcliffe time year",
   "bofa bubbl explained know pops rate real thing tips yield",
-  "flat likely off oil risk sentiment tone weigh"
+  "flat likely off oil risk sentiment tone weigh",
+  "beij china common plann prosperity succession test trillion"
  ],
  "daily": {},
  "news_count": {
@@ -556,7 +556,7 @@
   "2026-12-04": 24,
   "2026-12-05": 9,
   "2026-12-06": 4,
-  "2026-12-07": 4
+  "2026-12-07": 5
  },
  "day_news": {
   "2026-12-03": [
@@ -983,6 +983,14 @@
     "src": "WSJ Markets",
     "result": false,
     "en": "Oil Flat; Risk-Off Tone Likely Weighing on Sentiment"
+   },
+   {
+    "ar": "اختبار تخطيط التعاقب بقيمة 3 تريليونات دولار في الصين من أجل \"الازدهار المشترك\" في بكين",
+    "score": 1,
+    "t": "2026-12-07T00:52:54+00:00",
+    "src": "CNBC Economy",
+    "result": false,
+    "en": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’"
    }
   ]
  },
