@@ -344,7 +344,6 @@
   "open5:طوكيو:2026-12-07"
  ],
  "titles": [
-  "15% bullion call dalio feet find gold ray resurfac trie",
   "abc fcc free judge please right rule speech trump u.s violated",
   "beware correlation credit fund high higher manager nab u.s yield",
   "bond eurozone quiet rise thanksgiv trade yield",
@@ -543,7 +542,8 @@
   "beij china common plann prosperity succession test trillion",
   "asses fall gold investor monetary outlook policy u.s",
   "blockade disabled hormuz iran run stall talk tanker trying u.s",
-  "asian currency digest jobs mixed report trader u.s"
+  "asian currency digest jobs mixed report trader u.s",
+  "fujairah gulf hits hub iran oil struck tanker transfer workaround"
  ],
  "daily": {},
  "news_count": {
@@ -556,7 +556,7 @@
   "2026-12-04": 24,
   "2026-12-05": 9,
   "2026-12-06": 4,
-  "2026-12-07": 8
+  "2026-12-07": 9
  },
  "day_news": {
   "2026-12-03": [
@@ -1015,6 +1015,14 @@
     "src": "WSJ Markets",
     "result": false,
     "en": "Asian Currencies Mixed as Traders Digest U.S. Jobs Report"
+   },
+   {
+    "ar": "إيران تضرب الحل البديل لنقل النفط في الخليج مع تعرض الناقلات للهجوم في مركز نقل الفجيرة",
+    "score": 2,
+    "t": "2026-12-07T03:37:31+00:00",
+    "src": "investingLive",
+    "result": false,
+    "en": "Iran hits the Gulf's oil workaround as tankers are struck at Fujairah transfer hub"
    }
   ]
  },
