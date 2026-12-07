@@ -348,7 +348,6 @@
   "snap:2026-12-07:12"
  ],
  "titles": [
-  "data demand error gdp gets higher massive probe quarter record revision sett third trump",
   "100 break confidence consumer cool fall fear fuel inflation pric",
   "china chip five huang nvidia question return settled trail",
   "attack dei democrat ease hope midterm some wins",
@@ -547,7 +546,8 @@
   "alaska decad democratic first governor sworn two",
   "await broadly eurozone fed meet mixed stable treasury yield",
   "dollar fall index provide some stabiliz support treasury yield",
-  "2027 cheer ecb eurozone gdp going hold little"
+  "2027 cheer ecb eurozone gdp going hold little",
+  "day hour kick off street trad wall"
  ],
  "daily": {},
  "news_count": {
@@ -560,7 +560,7 @@
   "2026-12-04": 24,
   "2026-12-05": 9,
   "2026-12-06": 4,
-  "2026-12-07": 16
+  "2026-12-07": 17
  },
  "day_news": {
   "2026-12-03": [
@@ -1079,6 +1079,10 @@
    {
     "ar": "الناتج المحلي الإجمالي لمنطقة اليورو في الربع الثالث يرتفع ولكن لدى البنك المركزي الأوروبي القليل مما يدعو إلى التفاؤل مع دخول عام 2027",
     "score": 2
+   },
+   {
+    "ar": "بدء تداول وول ستريت الجديد 23 ساعة في اليوم",
+    "score": 1
    }
   ]
  },
