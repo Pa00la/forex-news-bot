@@ -355,7 +355,6 @@
   "now:2026-12-07T08:30:00-05:00|EUR|ECB President-Designate Hernandez de Cos Speaks"
  ],
  "titles": [
-  "attack dei democrat ease hope midterm some wins",
   "2.9% 3.0% core cpi expect just nov rise shy tokyo",
   "15% can earn easily face goldman hyperscaler neocloud trap utilisation",
   "fortun gold near stock term tied",
@@ -554,7 +553,8 @@
   "2027 cheer ecb eurozone gdp going hold little",
   "day hour kick off street trad wall",
   "fed global influenc likely main meet rate risk sterl tone u.s",
-  "asset based blockchain boe plan regulat set u.k watchdog"
+  "asset based blockchain boe plan regulat set u.k watchdog",
+  "anthropic cut different kickstart morn rate slow time trump want"
  ],
  "daily": {},
  "news_count": {
@@ -567,7 +567,7 @@
   "2026-12-04": 24,
   "2026-12-05": 9,
   "2026-12-06": 4,
-  "2026-12-07": 18
+  "2026-12-07": 19
  },
  "day_news": {
   "2026-12-03": [
@@ -1094,6 +1094,10 @@
    {
     "ar": "من المرجح أن تكون التأثيرات الرئيسية على الجنيه الإسترليني هي اجتماع بنك الاحتياطي الفيدرالي الأمريكي بشأن أسعار الفائدة، ومؤشر المخاطر العالمية",
     "score": 1
+   },
+   {
+    "ar": "مورنينغ كيكستارت | \"إنه زمن مختلف...\" ترامب يريد خفض أسعار الفائدة، وأنثروبيك تريد إبطاء الذكاء الاصطناعي",
+    "score": 2
    }
   ]
  },
