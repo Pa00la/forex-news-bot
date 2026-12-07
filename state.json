@@ -360,7 +360,6 @@
   "asset:CL=F:2026-12-07"
  ],
  "titles": [
-  "2.9% 3.0% core cpi expect just nov rise shy tokyo",
   "15% can earn easily face goldman hyperscaler neocloud trap utilisation",
   "fortun gold near stock term tied",
   "face fragile gold recovery stabiliz",
@@ -559,7 +558,8 @@
   "day hour kick off street trad wall",
   "fed global influenc likely main meet rate risk sterl tone u.s",
   "asset based blockchain boe plan regulat set u.k watchdog",
-  "anthropic cut different kickstart morn rate slow time trump want"
+  "anthropic cut different kickstart morn rate slow time trump want",
+  "800 above fed focu gold meet ounce remain"
  ],
  "daily": {},
  "news_count": {
@@ -572,7 +572,7 @@
   "2026-12-04": 24,
   "2026-12-05": 9,
   "2026-12-06": 4,
-  "2026-12-07": 19
+  "2026-12-07": 20
  },
  "day_news": {
   "2026-12-03": [
@@ -1102,6 +1102,10 @@
    },
    {
     "ar": "مورنينغ كيكستارت | \"إنه زمن مختلف...\" ترامب يريد خفض أسعار الفائدة، وأنثروبيك تريد إبطاء الذكاء الاصطناعي",
+    "score": 2
+   },
+   {
+    "ar": "الذهب يظل أعلى من 3800 دولار للأونصة، مع تركيز الاهتمام على اجتماع بنك الاحتياطي الفيدرالي",
     "score": 2
    }
   ]
