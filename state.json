@@ -344,7 +344,6 @@
   "open5:طوكيو:2026-12-07"
  ],
  "titles": [
-  "beware correlation credit fund high higher manager nab u.s yield",
   "bond eurozone quiet rise thanksgiv trade yield",
   "deal partner pile pressure raise sign tariff threat trade u.s",
   "concern gilt inflation linger rise yield",
@@ -543,7 +542,8 @@
   "blockade disabled hormuz iran run stall talk tanker trying u.s",
   "asian currency digest jobs mixed report trader u.s",
   "fujairah gulf hits hub iran oil struck tanker transfer workaround",
-  "$300 d.c makeover million nyt reportedly settlement tiktok trump used"
+  "$300 d.c makeover million nyt reportedly settlement tiktok trump used",
+  "attack concern east fresh middle oil pric rebound renew supply"
  ],
  "daily": {},
  "news_count": {
@@ -556,7 +556,7 @@
   "2026-12-04": 24,
   "2026-12-05": 9,
   "2026-12-06": 4,
-  "2026-12-07": 10
+  "2026-12-07": 11
  },
  "day_news": {
   "2026-12-03": [
@@ -1031,6 +1031,14 @@
     "src": "CNBC Politics",
     "result": false,
     "en": "TikTok's $300 million settlement reportedly used for Trump's D.C. makeover, NYT says"
+   },
+   {
+    "ar": "ارتفاع أسعار النفط مع تجدد المخاوف بشأن الإمدادات من الشرق الأوسط بسبب الهجمات الجديدة",
+    "score": 1,
+    "t": "2026-12-07T06:51:00+00:00",
+    "src": "WSJ Markets",
+    "result": false,
+    "en": "Oil Prices Rebound as Fresh Attacks Renew Middle East Supply Concerns"
    }
   ]
  },
