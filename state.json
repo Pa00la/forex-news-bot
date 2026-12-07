@@ -344,7 +344,6 @@
   "open5:طوكيو:2026-12-07"
  ],
  "titles": [
-  "abc fcc free judge please right rule speech trump u.s violated",
   "beware correlation credit fund high higher manager nab u.s yield",
   "bond eurozone quiet rise thanksgiv trade yield",
   "deal partner pile pressure raise sign tariff threat trade u.s",
@@ -543,7 +542,8 @@
   "asses fall gold investor monetary outlook policy u.s",
   "blockade disabled hormuz iran run stall talk tanker trying u.s",
   "asian currency digest jobs mixed report trader u.s",
-  "fujairah gulf hits hub iran oil struck tanker transfer workaround"
+  "fujairah gulf hits hub iran oil struck tanker transfer workaround",
+  "$300 d.c makeover million nyt reportedly settlement tiktok trump used"
  ],
  "daily": {},
  "news_count": {
@@ -556,7 +556,7 @@
   "2026-12-04": 24,
   "2026-12-05": 9,
   "2026-12-06": 4,
-  "2026-12-07": 9
+  "2026-12-07": 10
  },
  "day_news": {
   "2026-12-03": [
@@ -1023,6 +1023,14 @@
     "src": "investingLive",
     "result": false,
     "en": "Iran hits the Gulf's oil workaround as tankers are struck at Fujairah transfer hub"
+   },
+   {
+    "ar": "وفقًا لصحيفة نيويورك تايمز، يُقال إن تسوية تيك توك البالغة 300 مليون دولار تُستخدم لتجديد واشنطن العاصمة في عهد ترامب",
+    "score": 1,
+    "t": "2026-12-07T05:49:05+00:00",
+    "src": "CNBC Politics",
+    "result": false,
+    "en": "TikTok's $300 million settlement reportedly used for Trump's D.C. makeover, NYT says"
    }
   ]
  },
