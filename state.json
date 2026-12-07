@@ -348,7 +348,6 @@
   "snap:2026-12-07:12"
  ],
  "titles": [
-  "bank central cos european hern lead ndez pablo set spain",
   "data demand error gdp gets higher massive probe quarter record revision sett third trump",
   "100 break confidence consumer cool fall fear fuel inflation pric",
   "china chip five huang nvidia question return settled trail",
@@ -547,7 +546,8 @@
   "chief cia end putin rethink u.s ukraine unlikely urge war winter zelenskyy",
   "alaska decad democratic first governor sworn two",
   "await broadly eurozone fed meet mixed stable treasury yield",
-  "dollar fall index provide some stabiliz support treasury yield"
+  "dollar fall index provide some stabiliz support treasury yield",
+  "2027 cheer ecb eurozone gdp going hold little"
  ],
  "daily": {},
  "news_count": {
@@ -560,7 +560,7 @@
   "2026-12-04": 24,
   "2026-12-05": 9,
   "2026-12-06": 4,
-  "2026-12-07": 15
+  "2026-12-07": 16
  },
  "day_news": {
   "2026-12-03": [
@@ -1075,6 +1075,10 @@
     "src": "WSJ Markets",
     "result": false,
     "en": "Dollar Index Declines But Stabilizing Treasury Yields Provide Some Support"
+   },
+   {
+    "ar": "الناتج المحلي الإجمالي لمنطقة اليورو في الربع الثالث يرتفع ولكن لدى البنك المركزي الأوروبي القليل مما يدعو إلى التفاؤل مع دخول عام 2027",
+    "score": 2
    }
   ]
  },
