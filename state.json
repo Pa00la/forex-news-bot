@@ -396,7 +396,6 @@
   "open5:سيدني:2026-12-09"
  ],
  "titles": [
-  "election euro follow spain stay subdued",
   "bank england international plc sepah statement",
   "ceo congres embattled face huang jensen ride rough week",
   "avoid congres conservative election party shutdown spain week wins",
@@ -595,7 +594,8 @@
   "charg china chip company doj none nvidia people smuggl them work",
   "administration agency document head internal post respond trump usaid",
   "aid government halt loom pentagon ready shutdown signal ukraine",
-  "0.09% 99.43 dollar index rise wsj"
+  "0.09% 99.43 dollar index rise wsj",
+  "bigger china hide huang jensen race shift spotlight tech u.s"
  ],
  "daily": {},
  "news_count": {
@@ -608,7 +608,7 @@
   "2026-12-06": 4,
   "2026-12-07": 21,
   "2026-12-08": 29,
-  "2026-12-09": 7
+  "2026-12-09": 8
  },
  "day_news": {
   "2026-12-05": [
@@ -1010,6 +1010,10 @@
    },
    {
     "ar": "ارتفاع مؤشر وول ستريت جورنال للدولار بنسبة 0.09% إلى 99.43",
+    "score": 1
+   },
+   {
+    "ar": "الضوء المسلط على جنسن هوانغ (رئيس شركة إنفيديا) يخفي تحولًا أكبر في السباق التكنولوجي بين الولايات المتحدة والصين",
     "score": 1
    }
   ]
