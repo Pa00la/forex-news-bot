@@ -395,7 +395,6 @@
   "close:us:2026-12-08"
  ],
  "titles": [
-  "bank climb conservative election spanish stock victory",
   "cuts dollar euro fall france outlook right rise shift spain",
   "asses decision oil opec outlook pric rise supply trader",
   "energy european higher improv oil rise sentiment stock tick",
@@ -594,7 +593,8 @@
   "ceo charged china chinese conspiracy divert nvidia tech",
   "0.5% china cpi factory hot inflation keep oil preview pric seen slipp toward",
   "await decision fed lead rebound rise software stock tech",
-  "anxiou await chart decision federal interest investor rate reserve show these why"
+  "anxiou await chart decision federal interest investor rate reserve show these why",
+  "charg china chip company doj none nvidia people smuggl them work"
  ],
  "daily": {},
  "news_count": {
@@ -607,7 +607,7 @@
   "2026-12-06": 4,
   "2026-12-07": 21,
   "2026-12-08": 29,
-  "2026-12-09": 3
+  "2026-12-09": 4
  },
  "day_news": {
   "2026-12-05": [
@@ -994,6 +994,10 @@
    {
     "ar": "نظرة عامة على التضخم في الصين: من المتوقع أن ينخفض مؤشر أسعار المستهلكين إلى 0.5% مع استمرار ارتفاع أسعار المصانع بسبب النفط",
     "score": 5
+   },
+   {
+    "ar": "وزارة العدل الأمريكية توجه اتهامات إلى 3 أشخاص بتهريب رقاقات نفيديا إلى الصين. لا يعمل أي منهم لدى الشركة.",
+    "score": 1
    }
   ]
  },
