@@ -385,9 +385,6 @@
   "snap:2026-12-08:12"
  ],
  "titles": [
-  "bottom card fed form market remain stock wild",
-  "against demand deny forc iran musk post report retraction spacex starlink u.s used",
-  "2027 bank core exceed flag inflation japan monthly",
   "chip gain japan jgb rise sharply stock yield",
   "back bring busines ceo complicated helped making nvidia trump washington",
   "china invitation jong kim korea media north report state visit",
@@ -584,7 +581,10 @@
   "chairman fed less saying strategy warsh",
   "canada carney election flip liberal lose one seat special two",
   "another dec fed inflation one point raise spring survey worry",
-  "beat china energy enough greater historic just russia security step took toward u.s"
+  "beat china energy enough greater historic just russia security step took toward u.s",
+  "119.4b 120.3b balance expect oct trade",
+  "2018 bill congres eyes farm first passage since",
+  "2028 alexandria cortez ocasio run senate"
  ],
  "daily": {},
  "news_count": {
@@ -597,7 +597,7 @@
   "2026-12-05": 9,
   "2026-12-06": 4,
   "2026-12-07": 21,
-  "2026-12-08": 23
+  "2026-12-08": 25
  },
  "day_news": {
   "2026-12-04": [
@@ -1140,6 +1140,14 @@
    {
     "ar": "لقد اتخذت الولايات المتحدة للتو خطوة تاريخية نحو تحقيق قدر أعظم من أمن الطاقة، ولكنها ليست كافية للتغلب على روسيا والصين",
     "score": 2
+   },
+   {
+    "ar": "يتطلع الكونجرس إلى إقرار أول مشروع قانون زراعي منذ عام 2018",
+    "score": 2
+   },
+   {
+    "ar": "ألكساندريا أوكازيو كورتيز تترشح لعضوية مجلس الشيوخ عام 2028",
+    "score": 3
    }
   ]
  },
