@@ -385,7 +385,6 @@
   "snap:2026-12-08:12"
  ],
  "titles": [
-  "backed coalition group hit houthi iran key led port saudi strik target vows",
   "bottom card fed form market remain stock wild",
   "against demand deny forc iran musk post report retraction spacex starlink u.s used",
   "2027 bank core exceed flag inflation japan monthly",
@@ -584,7 +583,8 @@
   "agreed china congres deal firm lawyer non nvidia public told",
   "chairman fed less saying strategy warsh",
   "canada carney election flip liberal lose one seat special two",
-  "another dec fed inflation one point raise spring survey worry"
+  "another dec fed inflation one point raise spring survey worry",
+  "beat china energy enough greater historic just russia security step took toward u.s"
  ],
  "daily": {},
  "news_count": {
@@ -597,7 +597,7 @@
   "2026-12-05": 9,
   "2026-12-06": 4,
   "2026-12-07": 21,
-  "2026-12-08": 22
+  "2026-12-08": 23
  },
  "day_news": {
   "2026-12-04": [
@@ -1135,6 +1135,10 @@
    },
    {
     "ar": "استطلاع بنك الاحتياطي الفيدرالي: بعد رفع الفائدة في ديسمبر، تشير مخاوف التضخم إلى رفع آخر بحلول الربيع",
+    "score": 2
+   },
+   {
+    "ar": "لقد اتخذت الولايات المتحدة للتو خطوة تاريخية نحو تحقيق قدر أعظم من أمن الطاقة، ولكنها ليست كافية للتغلب على روسيا والصين",
     "score": 2
    }
   ]
