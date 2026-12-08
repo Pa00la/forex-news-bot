@@ -385,7 +385,6 @@
   "snap:2026-12-08:12"
  ],
  "titles": [
-  "bond everyth gold now toothpaste trade",
   "check coping earning give how salesforce software statu stock turmoil",
   "backed coalition group hit houthi iran key led port saudi strik target vows",
   "bottom card fed form market remain stock wild",
@@ -584,7 +583,8 @@
   "futur nasdaq rise steady trade",
   "behind closed debate door fed kevin open peterson want warsh",
   "agreed china congres deal firm lawyer non nvidia public told",
-  "chairman fed less saying strategy warsh"
+  "chairman fed less saying strategy warsh",
+  "canada carney election flip liberal lose one seat special two"
  ],
  "daily": {},
  "news_count": {
@@ -597,7 +597,7 @@
   "2026-12-05": 9,
   "2026-12-06": 4,
   "2026-12-07": 21,
-  "2026-12-08": 20
+  "2026-12-08": 21
  },
  "day_news": {
   "2026-12-04": [
@@ -1127,6 +1127,10 @@
    },
    {
     "ar": "أخبر محامي الشركة الكونغرس أن إنفيديا وافقت على صفقة \"غير علنية\" مع الصين",
+    "score": 3
+   },
+   {
+    "ar": "حزب كارني الليبرالي يفوز بمقعدين ولكنه يخسر مقعدًا واحدًا في الانتخابات الفرعية الكندية",
     "score": 3
    }
   ]
