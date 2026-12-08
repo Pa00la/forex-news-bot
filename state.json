@@ -384,7 +384,6 @@
   "tip:2026-12-08"
  ],
  "titles": [
-  "attorney democratic general justice may reshape system wave",
   "congres holiday list messag politic pre thanksgiv trump week",
   "abraham claim deny hormuz iran lincoln strike toll u.s uss",
   "dollar earthquake floor lost lot shatter shop thousand wine",
@@ -583,7 +582,8 @@
   "against dollar euro keep track weaken",
   "aircraft among began carrier deployed iran member navy report service since suicid u.s war",
   "another china headed may patch relation sticky trade",
-  "acros celebrat center honor kennedy moved town trump"
+  "acros celebrat center honor kennedy moved town trump",
+  "case discuss election expert law registration scotu voter"
  ],
  "daily": {},
  "news_count": {
@@ -596,7 +596,7 @@
   "2026-12-05": 9,
   "2026-12-06": 4,
   "2026-12-07": 21,
-  "2026-12-08": 17
+  "2026-12-08": 18
  },
  "day_news": {
   "2026-12-04": [
@@ -1115,6 +1115,10 @@
    {
     "ar": "ترامب يحتفل بجوائز مركز كينيدي التي نُقلت إلى الجانب الآخر من المدينة",
     "score": 1
+   },
+   {
+    "ar": "خبير في قانون الانتخابات يناقش قضية تسجيل الناخبين في المحكمة العليا للولايات المتحدة",
+    "score": 3
    }
   ]
  },
