@@ -395,11 +395,6 @@
   "close:us:2026-12-08"
  ],
  "titles": [
-  "appear congres facing huang jensen nvidia question three",
-  "0.5% 1.5% expect germany oct retail sale",
-  "call capital dollar korean market multibillion stabilize stock surge",
-  "dollar expect rate rise supported u.s",
-  "0.1% 0.2% expect gdp switzerland",
   "bank climb conservative election spanish stock victory",
   "cuts dollar euro fall france outlook right rise shift spain",
   "asses decision oil opec outlook pric rise supply trader",
@@ -594,11 +589,15 @@
   "ban congressional democrat pass power race republican stock take trad",
   "ambition aoc bet hold house puts run safer senate white",
   "cheung communication director house step steven white",
-  "avoid away congres days government loom scrambl shutdown"
+  "avoid away congres days government loom scrambl shutdown",
+  "decision fed loom market waver",
+  "ceo charged china chinese conspiracy divert nvidia tech",
+  "0.5% china cpi factory hot inflation keep oil preview pric seen slipp toward",
+  "await decision fed lead rebound rise software stock tech",
+  "anxiou await chart decision federal interest investor rate reserve show these why"
  ],
  "daily": {},
  "news_count": {
-  "2026-11-29": 7,
   "2026-11-30": 23,
   "2026-12-01": 20,
   "2026-12-02": 21,
@@ -607,203 +606,10 @@
   "2026-12-05": 9,
   "2026-12-06": 4,
   "2026-12-07": 21,
-  "2026-12-08": 29
+  "2026-12-08": 29,
+  "2026-12-09": 3
  },
  "day_news": {
-  "2026-12-04": [
-   {
-    "ar": "سيصدر تقرير الوظائف الكبير لشهر نوفمبر يوم الجمعة. إليك ما يمكن توقعه",
-    "score": 1,
-    "t": "2026-12-03T21:28:10+00:00",
-    "src": "CNBC Economy",
-    "result": false,
-    "en": "The big November jobs report will be released Friday. Here's what to expect"
-   },
-   {
-    "ar": "أصبح سهم مايكرون الآن \"للشراء\" — والمزيد من التوصيات الجديدة من جولدمان ساكس بشأن قطاع الرقائق",
-    "score": 1,
-    "t": "2026-12-03T21:33:00+00:00",
-    "src": "MarketWatch",
-    "result": false,
-    "en": "Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector"
-   },
-   {
-    "ar": "\"لقد قمت ببيع بلدك\": ستة وجبات سريعة من جلسة استماع مجلس الشيوخ للرئيس التنفيذي لشركة Nvidia",
-    "score": 3,
-    "t": "2026-12-03T22:06:54+00:00",
-    "src": "CNBC Politics",
-    "result": false,
-    "en": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing"
-   },
-   {
-    "ar": "تقرير: الكونجرس يمنع التحقيقات البحرية مع أطباء الكونجرس",
-    "score": 2,
-    "t": "2026-12-03T17:12:26-05:00",
-    "src": "NPR Politics",
-    "result": false,
-    "en": "Report: Congress blocks Navy investigations into congressional doctors"
-   },
-   {
-    "ar": "منطقة الخطر للين الياباني عند مستوى 162-163 مقابل الدولار",
-    "score": 1,
-    "t": "2026-12-04T00:56:00+00:00",
-    "src": "WSJ Markets",
-    "result": false,
-    "en": "Yen’s Danger Zone Seen at 162-163 Per Dollar"
-   },
-   {
-    "ar": "يواجه الين مخاطر التدخل بين قرارات بنك الاحتياطي الفيدرالي وبنك اليابان",
-    "score": 2,
-    "t": "2026-12-04T01:32:00+00:00",
-    "src": "WSJ Markets",
-    "result": false,
-    "en": "Yen Faces Intervention Risk Between Fed and BOJ Decisions"
-   },
-   {
-    "ar": "النفط خافت مع تنافس إشارات العرض الإيجابية مع مخاطر الحرب",
-    "score": 2,
-    "t": "2026-12-04T02:02:00+00:00",
-    "src": "WSJ Markets",
-    "result": false,
-    "en": "Oil Muted as Positive Supply Signs Vie With War Risks"
-   },
-   {
-    "ar": "البنك المركزي الهندي يرفع أسعار الفائدة بمقدار 50 نقطة أساس بشكل أسرع من المتوقع مع ارتفاع معدلات التضخم",
-    "score": 1,
-    "t": "2026-12-04T04:39:32+00:00",
-    "src": "CNBC Economy",
-    "result": false,
-    "en": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation bites"
-   },
-   {
-    "ar": "ورد أن روايات الجنود الأمريكيين تتناقض مع نتائج الجيش بشأن هجوم الطائرة بدون طيار الإيرانية المميت في الكويت",
-    "score": 1,
-    "t": "2026-12-04T06:57:20+00:00",
-    "src": "CNBC Politics",
-    "result": false,
-    "en": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait"
-   },
-   {
-    "ar": "انخفاض عائدات سندات الخزانة الأمريكية مع استمرار تقلب أسواق الأسهم؛ في انتظار بيانات التوظيف",
-    "score": 2,
-    "t": "2026-12-04T07:10:00+00:00",
-    "src": "WSJ Markets",
-    "result": false,
-    "en": "U.S. Treasury Yields Decline as Stock Markets Remain Jittery; Employment Data Awaited"
-   },
-   {
-    "ar": "بوريس فويتشيتش: فرصة الذكاء الاصطناعي لمنطقة اليورو والبنك المركزي الأوروبي",
-    "score": 1,
-    "t": "2026-12-04T09:15:00+01:00",
-    "src": "ECB",
-    "result": false,
-    "en": "Boris Vujčić: The AI opportunity for the euro area and the ECB"
-   },
-   {
-    "ar": "انخفاض عدد طلبات البطالة الجديدة إلى أدنى مستوى منذ الستينيات",
-    "score": 1,
-    "t": "2026-12-04T04:43:48-05:00",
-    "src": "NPR Politics",
-    "result": false,
-    "en": "Number of new unemployment applications falls to lowest level since the 1960s"
-   },
-   {
-    "ar": "يستمر انخفاض النفط الخام بسبب إشارات التهدئة الطفيفة، ولكن المخاطر المستمرة قد تبقي الانخفاض محدودًا",
-    "score": 1,
-    "t": "2026-12-04T09:47:34+00:00",
-    "src": "investingLive",
-    "result": false,
-    "en": "Crude oil extends decline on minor de-escalation signals, but persistent risks could keep downside limited"
-   },
-   {
-    "ar": "قم بالترقية إلى توقعات النمو في المملكة المتحدة ولكن مخاطر التضخم لا تزال قائمة",
-    "score": 1,
-    "t": "2026-12-04T10:18:39+00:00",
-    "src": "BBC Business",
-    "result": false,
-    "en": "Upgrade to UK growth outlook but inflation risks remain"
-   },
-   {
-    "ar": "يتزايد عدد الآباء الذين يستخدمون إجازة الأبوة لتوفير آلاف الدولارات لعائلاتهم — لكن لا يزال عليهم الفوز بـ \"يانصيب المدير\"",
-    "score": 1,
-    "t": "2026-12-04T12:06:00+00:00",
-    "src": "MarketWatch",
-    "result": false,
-    "en": "More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’"
-   },
-   {
-    "ar": "كان جنسن هوانغ (رئيس شركة إنفيديا) في موقف حرج. لماذا قد يتسبب تقرير الوظائف القوي في إثارة قلق وول ستريت.",
-    "score": 1,
-    "t": "2026-12-04T12:10:00+00:00",
-    "src": "MarketWatch",
-    "result": false,
-    "en": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat."
-   },
-   {
-    "ar": "الدولار قد يرتفع أكثر إذا أشارت بنك الاحتياطي الفيدرالي إلى رفع الفائدة المتتالي",
-    "score": 2,
-    "t": "2026-12-04T12:19:00+00:00",
-    "src": "WSJ Markets",
-    "result": false,
-    "en": "Dollar Could Rise Further if Fed Signals Back-To-Back Hikes"
-   },
-   {
-    "ar": "يقول محلل استراتيجي في بنك أوف أمريكا إن عوائد السندات تومض بتحذير سبق الانهيار الذي حدث في عام 2008 وانهيار سوق العقارات في اليابان.",
-    "score": 2,
-    "t": "2026-12-04T13:31:00+00:00",
-    "src": "MarketWatch",
-    "result": false,
-    "en": "Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist"
-   },
-   {
-    "ar": "يقول السناتور كيفن كرامر إن الرئيس التنفيذي لشركة إنفيديا جنسن هوانغ (رئيس شركة إنفيديا) \"مريح للغاية\" مع الصين",
-    "score": 1,
-    "t": "2026-12-04T13:39:52+00:00",
-    "src": "CNBC Politics",
-    "result": false,
-    "en": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China"
-   },
-   {
-    "ar": "سوق العمل يتباطأ مع انخفاض عدد الوظائف بمقدار 6000 وظيفة في نوفمبر؛ ومعدل البطالة عند 4%",
-    "score": 2,
-    "t": "2026-12-04T13:45:25+00:00",
-    "src": "CNBC Economy",
-    "result": false,
-    "en": "Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4%"
-   },
-   {
-    "ar": "الذهب يسترد بعض خسائره بعد تقرير الوظائف غير الزراعية في الولايات المتحدة",
-    "score": 2,
-    "t": "2026-12-04T13:57:00+00:00",
-    "src": "WSJ Markets",
-    "result": false,
-    "en": "Gold Recoups Some Losses After U.S. Nonfarm Payrolls"
-   },
-   {
-    "ar": "سندات الخزانة الأمريكية والسندات الأوروبية تواصل انخفاضها بعد فشل الرواتب",
-    "score": 3,
-    "t": "2026-12-04T14:14:00+00:00",
-    "src": "WSJ Markets",
-    "result": false,
-    "en": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss"
-   },
-   {
-    "ar": "\"غبي للغاية\": كشفت وثائق لجنة الانتخابات الفيدرالية أن تبرعات إيلون ماسك (مالك تسلا وإكس) للانتخابات لعام 2026 تجاوزت 500 مليون دولار",
-    "score": 3,
-    "t": "2026-12-04T15:18:57+00:00",
-    "src": "CNBC Politics",
-    "result": false,
-    "en": "'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal"
-   },
-   {
-    "ar": "عائدات سندات الخزانة تنخفض يوم الجمعة، ولكن لا تلوموا تقرير الوظائف السيئ",
-    "score": 3,
-    "t": "2026-12-04T16:16:00+00:00",
-    "src": "MarketWatch",
-    "result": false,
-    "en": "Treasury yields are falling Friday, but don’t blame the ugly jobs report"
-   }
-  ],
   "2026-12-05": [
    {
     "ar": "ترامب يعفو عن أسطورة الجاز بيلي هوليداي بعد وفاتها",
@@ -1174,6 +980,20 @@
    {
     "ar": "يسعى الكونجرس جاهداً لتجنب إغلاق الحكومة الذي يلوح في الأفق بعد أيام",
     "score": 3
+   }
+  ],
+  "2026-12-09": [
+   {
+    "ar": "الأسواق تتردد مع اقتراب قرار بنك الاحتياطي الفيدرالي",
+    "score": 1
+   },
+   {
+    "ar": "اتهام الرئيس التنفيذي الصيني بالتآمر لتحويل تقنية إنفيديا إلى الصين",
+    "score": 1
+   },
+   {
+    "ar": "نظرة عامة على التضخم في الصين: من المتوقع أن ينخفض مؤشر أسعار المستهلكين إلى 0.5% مع استمرار ارتفاع أسعار المصانع بسبب النفط",
+    "score": 5
    }
   ]
  },
