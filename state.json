@@ -390,7 +390,6 @@
   "asset:CL=F:2026-12-08"
  ],
  "titles": [
-  "chip gain japan jgb rise sharply stock yield",
   "back bring busines ceo complicated helped making nvidia trump washington",
   "china invitation jong kim korea media north report state visit",
   "big call dead economy fan indian last minister modi prais prime trump year",
@@ -589,7 +588,8 @@
   "beat china energy enough greater historic just russia security step took toward u.s",
   "119.4b 120.3b balance expect oct trade",
   "2018 bill congres eyes farm first passage since",
-  "2028 alexandria cortez ocasio run senate"
+  "2028 alexandria cortez ocasio run senate",
+  "bessent depression economic iran pressure ratchet u.s"
  ],
  "daily": {},
  "news_count": {
@@ -602,7 +602,7 @@
   "2026-12-05": 9,
   "2026-12-06": 4,
   "2026-12-07": 21,
-  "2026-12-08": 25
+  "2026-12-08": 26
  },
  "day_news": {
   "2026-12-04": [
@@ -1153,6 +1153,10 @@
    {
     "ar": "ألكساندريا أوكازيو كورتيز تترشح لعضوية مجلس الشيوخ عام 2028",
     "score": 3
+   },
+   {
+    "ar": "بيسنت (وزير الخزانة الأمريكي) يقول \"إيران في حالة كساد\" مع تصعيد الولايات المتحدة للضغط الاقتصادي",
+    "score": 2
    }
   ]
  },
