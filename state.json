@@ -363,10 +363,10 @@
   "snap:2026-12-07:21",
   "top3:2026-12-07",
   "close:us:2026-12-07",
-  "open5:سيدني:2026-12-08"
+  "open5:سيدني:2026-12-08",
+  "open5:طوكيو:2026-12-08"
  ],
  "titles": [
-  "against appear dollar limited risk weaken yen",
   "confirm count edge election higher hung kiwi official parliament",
   "already because cba dollar done downside gold limited look work",
   "another bring buys gold home month rbi six tonn",
@@ -565,7 +565,8 @@
   "arch call critic fund his illegal money settlement tiktok trump want",
   "again fall nasdaq stock u.s",
   "buys china count france gold italy month pass slump through",
-  "$3758.40 0.05% comex gold higher settl"
+  "$3758.40 0.05% comex gold higher settl",
+  "0.9% boj growth inflation japan low month pick real slow wage"
  ],
  "daily": {},
  "news_count": {
@@ -578,7 +579,7 @@
   "2026-12-05": 9,
   "2026-12-06": 4,
   "2026-12-07": 21,
-  "2026-12-08": 4
+  "2026-12-08": 5
  },
  "day_news": {
   "2026-12-04": [
@@ -1045,6 +1046,10 @@
    {
     "ar": "تسوية سعر الذهب في بورصة كومكس بارتفاع بنسبة 0.05% عند 3758.40 دولارًا",
     "score": 1
+   },
+   {
+    "ar": "تباطأ نمو الأجور الحقيقية في اليابان إلى أدنى مستوى له في 9 أشهر عند 0.9% مع ارتفاع التضخم قبل اجتماع بنك اليابان",
+    "score": 2
    }
   ]
  },
