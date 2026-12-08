@@ -378,10 +378,12 @@
   "pre60:2026-12-07T23:30:00-05:00|AUD|RBA Press Conference",
   "pre5:2026-12-07T23:30:00-05:00|AUD|RBA Press Conference",
   "pre1:2026-12-07T23:30:00-05:00|AUD|RBA Press Conference",
-  "now:2026-12-07T23:30:00-05:00|AUD|RBA Press Conference"
+  "now:2026-12-07T23:30:00-05:00|AUD|RBA Press Conference",
+  "open5:لندن:2026-12-08",
+  "morning:2026-12-08",
+  "tip:2026-12-08"
  ],
  "titles": [
-  "addition council decision ecb govern interest rate sett taken",
   "await futur lower meet oil opec policy settle",
   "attorney democratic general justice may reshape system wave",
   "congres holiday list messag politic pre thanksgiv trump week",
@@ -580,7 +582,8 @@
   "fall likely market oil remain vulnerable",
   "2027 august bring busines condition cut first forward goldman rba slump",
   "against dollar euro keep track weaken",
-  "aircraft among began carrier deployed iran member navy report service since suicid u.s war"
+  "aircraft among began carrier deployed iran member navy report service since suicid u.s war",
+  "another china headed may patch relation sticky trade"
  ],
  "daily": {},
  "news_count": {
@@ -593,7 +596,7 @@
   "2026-12-05": 9,
   "2026-12-06": 4,
   "2026-12-07": 21,
-  "2026-12-08": 15
+  "2026-12-08": 16
  },
  "day_news": {
   "2026-12-04": [
@@ -1104,6 +1107,10 @@
    {
     "ar": "أبلغت البحرية الأمريكية عن 14 حالة انتحار بين أفراد الخدمة المنتشرين مع حاملات الطائرات منذ بدء الحرب على إيران",
     "score": 2
+   },
+   {
+    "ar": "قد تتجه العلاقات التجارية بين الاتحاد الأوروبي والصين نحو مرحلة صعبة أخرى",
+    "score": 1
    }
   ]
  },
