@@ -365,7 +365,9 @@
   "close:us:2026-12-07",
   "open5:سيدني:2026-12-08",
   "open5:طوكيو:2026-12-08",
-  "pre60:2026-12-07T22:30:00-05:00|AUD|RBA Rate Statement"
+  "pre60:2026-12-07T22:30:00-05:00|AUD|RBA Rate Statement",
+  "pre60:2026-12-07T22:30:00-05:00|AUD|RBA Rate Statement",
+  "pre5:2026-12-07T22:30:00-05:00|AUD|RBA Rate Statement"
  ],
  "titles": [
   "closer election madrid pull spain trump washington",
