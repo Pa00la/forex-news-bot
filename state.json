@@ -381,8 +381,6 @@
   "now:2026-12-07T23:30:00-05:00|AUD|RBA Press Conference"
  ],
  "titles": [
-  "kevin liesman market nvidia push read signal test warsh whiplash",
-  "can constituency election influence national now political renter",
   "addition council decision ecb govern interest rate sett taken",
   "await futur lower meet oil opec policy settle",
   "attorney democratic general justice may reshape system wave",
@@ -580,7 +578,9 @@
   "bars citi client cyber gold jpmorgan outag paper push",
   "110 bottom dollar garner gold index silver strategist tops until won",
   "fall likely market oil remain vulnerable",
-  "2027 august bring busines condition cut first forward goldman rba slump"
+  "2027 august bring busines condition cut first forward goldman rba slump",
+  "against dollar euro keep track weaken",
+  "aircraft among began carrier deployed iran member navy report service since suicid u.s war"
  ],
  "daily": {},
  "news_count": {
@@ -593,7 +593,7 @@
   "2026-12-05": 9,
   "2026-12-06": 4,
   "2026-12-07": 21,
-  "2026-12-08": 13
+  "2026-12-08": 15
  },
  "day_news": {
   "2026-12-04": [
@@ -1096,6 +1096,14 @@
    {
     "ar": "جولدمان يؤجل أول خفض للبنك الاحتياطي الأسترالي إلى أغسطس 2027 مع تراجع ظروف الأعمال",
     "score": 2
+   },
+   {
+    "ar": "اليورو في طريقه لمواصلة الضعف مقابل الدولار",
+    "score": 1
+   },
+   {
+    "ar": "أبلغت البحرية الأمريكية عن 14 حالة انتحار بين أفراد الخدمة المنتشرين مع حاملات الطائرات منذ بدء الحرب على إيران",
+    "score": 2
    }
   ]
  },
@@ -1133,6 +1141,7 @@
   "Michael Waltz": "",
   "Latin America": "",
   "Monetary Policy": "",
-  "The Moon": ""
+  "The Moon": "",
+  "The Dollar": ""
  }
 }
