@@ -395,7 +395,6 @@
   "close:us:2026-12-08"
  ],
  "titles": [
-  "anyth aren boj comment dec governor his intended meet signal today ueda",
   "appear congres facing huang jensen nvidia question three",
   "0.5% 1.5% expect germany oct retail sale",
   "call capital dollar korean market multibillion stabilize stock surge",
@@ -594,7 +593,8 @@
   "bessent depression economic iran pressure ratchet u.s",
   "ban congressional democrat pass power race republican stock take trad",
   "ambition aoc bet hold house puts run safer senate white",
-  "cheung communication director house step steven white"
+  "cheung communication director house step steven white",
+  "avoid away congres days government loom scrambl shutdown"
  ],
  "daily": {},
  "news_count": {
@@ -607,7 +607,7 @@
   "2026-12-05": 9,
   "2026-12-06": 4,
   "2026-12-07": 21,
-  "2026-12-08": 28
+  "2026-12-08": 29
  },
  "day_news": {
   "2026-12-04": [
@@ -1169,6 +1169,10 @@
    },
    {
     "ar": "AOC توقف طموحات البيت الأبيض برهان أكثر أمانًا على الترشح لمجلس الشيوخ",
+    "score": 3
+   },
+   {
+    "ar": "يسعى الكونجرس جاهداً لتجنب إغلاق الحكومة الذي يلوح في الأفق بعد أيام",
     "score": 3
    }
   ]
