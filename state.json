@@ -372,7 +372,9 @@
   "pre5:2026-12-07T22:30:00-05:00|AUD|RBA Rate Statement",
   "pre1:2026-12-07T22:30:00-05:00|AUD|RBA Rate Statement",
   "now:2026-12-07T22:30:00-05:00|AUD|RBA Rate Statement",
-  "pre60:2026-12-07T23:30:00-05:00|AUD|RBA Press Conference"
+  "pre60:2026-12-07T23:30:00-05:00|AUD|RBA Press Conference",
+  "pre60:2026-12-07T23:30:00-05:00|AUD|RBA Press Conference",
+  "pre5:2026-12-07T23:30:00-05:00|AUD|RBA Press Conference"
  ],
  "titles": [
   "kevin liesman market nvidia push read signal test warsh whiplash",
