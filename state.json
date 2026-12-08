@@ -385,7 +385,6 @@
   "snap:2026-12-08:12"
  ],
  "titles": [
-  "check coping earning give how salesforce software statu stock turmoil",
   "backed coalition group hit houthi iran key led port saudi strik target vows",
   "bottom card fed form market remain stock wild",
   "against demand deny forc iran musk post report retraction spacex starlink u.s used",
@@ -584,7 +583,8 @@
   "behind closed debate door fed kevin open peterson want warsh",
   "agreed china congres deal firm lawyer non nvidia public told",
   "chairman fed less saying strategy warsh",
-  "canada carney election flip liberal lose one seat special two"
+  "canada carney election flip liberal lose one seat special two",
+  "another dec fed inflation one point raise spring survey worry"
  ],
  "daily": {},
  "news_count": {
@@ -597,7 +597,7 @@
   "2026-12-05": 9,
   "2026-12-06": 4,
   "2026-12-07": 21,
-  "2026-12-08": 21
+  "2026-12-08": 22
  },
  "day_news": {
   "2026-12-04": [
@@ -1132,6 +1132,10 @@
    {
     "ar": "حزب كارني الليبرالي يفوز بمقعدين ولكنه يخسر مقعدًا واحدًا في الانتخابات الفرعية الكندية",
     "score": 3
+   },
+   {
+    "ar": "استطلاع بنك الاحتياطي الفيدرالي: بعد رفع الفائدة في ديسمبر، تشير مخاوف التضخم إلى رفع آخر بحلول الربيع",
+    "score": 2
    }
   ]
  },
