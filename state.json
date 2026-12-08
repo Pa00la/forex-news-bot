@@ -367,7 +367,6 @@
   "open5:طوكيو:2026-12-08"
  ],
  "titles": [
-  "already because cba dollar done downside gold limited look work",
   "another bring buys gold home month rbi six tonn",
   "attack drone ends iran italian killed kuwait trump two want war whenever",
   "4.9% aussie capped hits jobles near ocbc peak rate rba upside",
@@ -566,7 +565,8 @@
   "buys china count france gold italy month pass slump through",
   "$3758.40 0.05% comex gold higher settl",
   "0.9% boj growth inflation japan low month pick real slow wage",
-  "0.8% annualised boj drag export gdp japan raise revised stay track"
+  "0.8% annualised boj drag export gdp japan raise revised stay track",
+  "astronaut china diplomacy expand first foreign mission moon next orbit space"
  ],
  "daily": {},
  "news_count": {
@@ -579,7 +579,7 @@
   "2026-12-05": 9,
   "2026-12-06": 4,
   "2026-12-07": 21,
-  "2026-12-08": 6
+  "2026-12-08": 7
  },
  "day_news": {
   "2026-12-04": [
@@ -1054,6 +1054,10 @@
    {
     "ar": "تم تعديل الناتج المحلي الإجمالي لليابان في الربع الثالث إلى -0.8% على أساس سنوي بسبب تراجع الصادرات، لكن رفع بنك اليابان للفائدة لا يزال على المسار الصحيح",
     "score": 2
+   },
+   {
+    "ar": "الصين توسع دبلوماسيتها الفضائية بإرسال أول مهمة فضاء أجنبية إلى المدار القمر يمكن أن يكون التالي",
+    "score": 1
    }
   ]
  },
@@ -1090,6 +1094,7 @@
   "John Bolton": "محامي ودبلوماسي أمريكي",
   "Michael Waltz": "",
   "Latin America": "",
-  "Monetary Policy": ""
+  "Monetary Policy": "",
+  "The Moon": ""
  }
 }
