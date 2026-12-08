@@ -392,10 +392,10 @@
   "poll:2026-12-08",
   "snap:2026-12-08:21",
   "top3:2026-12-08",
-  "close:us:2026-12-08"
+  "close:us:2026-12-08",
+  "open5:سيدني:2026-12-09"
  ],
  "titles": [
-  "energy european higher improv oil rise sentiment stock tick",
   "election euro follow spain stay subdued",
   "bank england international plc sepah statement",
   "ceo congres embattled face huang jensen ride rough week",
@@ -594,7 +594,8 @@
   "anxiou await chart decision federal interest investor rate reserve show these why",
   "charg china chip company doj none nvidia people smuggl them work",
   "administration agency document head internal post respond trump usaid",
-  "aid government halt loom pentagon ready shutdown signal ukraine"
+  "aid government halt loom pentagon ready shutdown signal ukraine",
+  "0.09% 99.43 dollar index rise wsj"
  ],
  "daily": {},
  "news_count": {
@@ -607,7 +608,7 @@
   "2026-12-06": 4,
   "2026-12-07": 21,
   "2026-12-08": 29,
-  "2026-12-09": 6
+  "2026-12-09": 7
  },
  "day_news": {
   "2026-12-05": [
@@ -1005,6 +1006,10 @@
    },
    {
     "ar": "البنتاغون يشير إلى أنه مستعد لوقف المساعدات لأوكرانيا مع اقتراب إغلاق الحكومة",
+    "score": 1
+   },
+   {
+    "ar": "ارتفاع مؤشر وول ستريت جورنال للدولار بنسبة 0.09% إلى 99.43",
     "score": 1
    }
   ]
