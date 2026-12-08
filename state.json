@@ -367,8 +367,6 @@
   "open5:طوكيو:2026-12-08"
  ],
  "titles": [
-  "4.9% aussie capped hits jobles near ocbc peak rate rba upside",
-  "dollar euro oil pric rising versu weigh",
   "$100 automated billion friday goldman jump poised right sach sell stock warn wave",
   "closer election madrid pull spain trump washington",
   "kevin liesman market nvidia push read signal test warsh whiplash",
@@ -566,7 +564,9 @@
   "0.8% annualised boj drag export gdp japan raise revised stay track",
   "astronaut china diplomacy expand first foreign mission moon next orbit space",
   "aussie dollar loom rba",
-  "australian data dollar economy fall show slowed"
+  "australian data dollar economy fall show slowed",
+  "bars citi client cyber gold jpmorgan outag paper push",
+  "110 bottom dollar garner gold index silver strategist tops until won"
  ],
  "daily": {},
  "news_count": {
@@ -579,7 +579,7 @@
   "2026-12-05": 9,
   "2026-12-06": 4,
   "2026-12-07": 21,
-  "2026-12-08": 9
+  "2026-12-08": 11
  },
  "day_news": {
   "2026-12-04": [
@@ -1066,6 +1066,14 @@
    {
     "ar": "الدولار الأسترالي ينخفض بسبب البيانات التي تُظهر تباطؤ الاقتصاد",
     "score": 1
+   },
+   {
+    "ar": "تعطلات الإنترنت تدفع عملاء سيتي وجي بي مورغان إلى الحانات، وليس الذهب الورقي",
+    "score": 1
+   },
+   {
+    "ar": "يقول الخبير الاستراتيجي غارنر إن الذهب والفضة لن يبلغا أدنى مستوياتهما حتى يتجاوز مؤشر الدولار 110 نقاط",
+    "score": 2
    }
   ]
  },
