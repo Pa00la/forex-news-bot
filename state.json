@@ -384,7 +384,6 @@
   "tip:2026-12-08"
  ],
  "titles": [
-  "await futur lower meet oil opec policy settle",
   "attorney democratic general justice may reshape system wave",
   "congres holiday list messag politic pre thanksgiv trump week",
   "abraham claim deny hormuz iran lincoln strike toll u.s uss",
@@ -583,7 +582,8 @@
   "2027 august bring busines condition cut first forward goldman rba slump",
   "against dollar euro keep track weaken",
   "aircraft among began carrier deployed iran member navy report service since suicid u.s war",
-  "another china headed may patch relation sticky trade"
+  "another china headed may patch relation sticky trade",
+  "acros celebrat center honor kennedy moved town trump"
  ],
  "daily": {},
  "news_count": {
@@ -596,7 +596,7 @@
   "2026-12-05": 9,
   "2026-12-06": 4,
   "2026-12-07": 21,
-  "2026-12-08": 16
+  "2026-12-08": 17
  },
  "day_news": {
   "2026-12-04": [
@@ -1111,6 +1111,10 @@
    {
     "ar": "قد تتجه العلاقات التجارية بين الاتحاد الأوروبي والصين نحو مرحلة صعبة أخرى",
     "score": 1
+   },
+   {
+    "ar": "ترامب يحتفل بجوائز مركز كينيدي التي نُقلت إلى الجانب الآخر من المدينة",
+    "score": 1
    }
   ]
  },
@@ -1149,6 +1153,7 @@
   "Latin America": "",
   "Monetary Policy": "",
   "The Moon": "",
-  "The Dollar": ""
+  "The Dollar": "",
+  "Kennedy Center Honors": ""
  }
 }
