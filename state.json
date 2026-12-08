@@ -385,7 +385,6 @@
   "snap:2026-12-08:12"
  ],
  "titles": [
-  "dollar earthquake floor lost lot shatter shop thousand wine",
   "contentiou election far right rise see spaniard vote",
   "bond everyth gold now toothpaste trade",
   "check coping earning give how salesforce software statu stock turmoil",
@@ -584,7 +583,8 @@
   "acros celebrat center honor kennedy moved town trump",
   "case discuss election expert law registration scotu voter",
   "futur nasdaq rise steady trade",
-  "behind closed debate door fed kevin open peterson want warsh"
+  "behind closed debate door fed kevin open peterson want warsh",
+  "agreed china congres deal firm lawyer non nvidia public told"
  ],
  "daily": {},
  "news_count": {
@@ -597,7 +597,7 @@
   "2026-12-05": 9,
   "2026-12-06": 4,
   "2026-12-07": 21,
-  "2026-12-08": 19
+  "2026-12-08": 20
  },
  "day_news": {
   "2026-12-04": [
@@ -1124,6 +1124,10 @@
    {
     "ar": "ارتفاع العقود الآجلة لناسداك مع استقرار تداول الذكاء الاصطناعي",
     "score": 1
+   },
+   {
+    "ar": "أخبر محامي الشركة الكونغرس أن إنفيديا وافقت على صفقة \"غير علنية\" مع الصين",
+    "score": 3
    }
   ]
  },
