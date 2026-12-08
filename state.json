@@ -381,10 +381,10 @@
   "now:2026-12-07T23:30:00-05:00|AUD|RBA Press Conference",
   "open5:لندن:2026-12-08",
   "morning:2026-12-08",
-  "tip:2026-12-08"
+  "tip:2026-12-08",
+  "snap:2026-12-08:12"
  ],
  "titles": [
-  "congres holiday list messag politic pre thanksgiv trump week",
   "abraham claim deny hormuz iran lincoln strike toll u.s uss",
   "dollar earthquake floor lost lot shatter shop thousand wine",
   "contentiou election far right rise see spaniard vote",
@@ -583,7 +583,8 @@
   "aircraft among began carrier deployed iran member navy report service since suicid u.s war",
   "another china headed may patch relation sticky trade",
   "acros celebrat center honor kennedy moved town trump",
-  "case discuss election expert law registration scotu voter"
+  "case discuss election expert law registration scotu voter",
+  "futur nasdaq rise steady trade"
  ],
  "daily": {},
  "news_count": {
@@ -596,7 +597,7 @@
   "2026-12-05": 9,
   "2026-12-06": 4,
   "2026-12-07": 21,
-  "2026-12-08": 18
+  "2026-12-08": 19
  },
  "day_news": {
   "2026-12-04": [
@@ -1119,6 +1120,10 @@
    {
     "ar": "خبير في قانون الانتخابات يناقش قضية تسجيل الناخبين في المحكمة العليا للولايات المتحدة",
     "score": 3
+   },
+   {
+    "ar": "ارتفاع العقود الآجلة لناسداك مع استقرار تداول الذكاء الاصطناعي",
+    "score": 1
    }
   ]
  },
