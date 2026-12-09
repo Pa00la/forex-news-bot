@@ -436,8 +436,6 @@
   "poll:2026-12-09"
  ],
  "titles": [
-  "below disgrace inflation pay public sector union",
-  "company dollar extraordinary multi nvidia rise start trillion",
   "advisor bernie democratic leadership sander sen senate senior upcom vote",
   "between democrat hollen leader majority pick schumer senate their van",
   "ceo congres futur hold nvidia ready rise stock",
@@ -635,7 +633,9 @@
   "3.49m 3.65m exist expect home nov sale",
   "0.9% 1.0% 1.1% 2.4% estimate inventory sale wholesale",
   "call cuts dollar impact limited rate trump",
-  "extend higher oil trend"
+  "extend higher oil trend",
+  "1.6% 3.1% atlanta fall fed fourth gdpnow quarter",
+  "2027 fed here inflation interest key know number raise rate these what"
  ],
  "daily": {},
  "news_count": {
@@ -648,7 +648,7 @@
   "2026-12-06": 4,
   "2026-12-07": 21,
   "2026-12-08": 29,
-  "2026-12-09": 21
+  "2026-12-09": 23
  },
  "day_news": {
   "2026-12-05": [
@@ -1107,6 +1107,14 @@
    {
     "ar": "قد يكون لدعوات ترامب لخفض أسعار الفائدة تأثير محدود على الدولار",
     "score": 3
+   },
+   {
+    "ar": "انخفض الناتج المحلي الإجمالي لبنك الاحتياطي الفيدرالي في أتلانتا إلى 1.6٪ من 3.1٪ في الربع الرابع",
+    "score": 2
+   },
+   {
+    "ar": "ستكون أرقام التضخم هذه أساسية لرفع أسعار الفائدة من قبل بنك الاحتياطي الفيدرالي في عام 2027. وإليك ما يجب معرفته.",
+    "score": 2
    }
   ]
  },
