@@ -455,7 +455,6 @@
   "close:us:2026-12-09"
  ],
  "titles": [
-  "alaska beer carry court fine justic plane seem split supreme",
   "again bull dollar fate gather intervention jpy risk tempt",
   "back bank chair compel lutnick nvidia prepared senate testify",
   "australia becom disappoint gdp growth increasingly uneven",
@@ -654,7 +653,8 @@
   "first leave make mcconnell medical mitch senate since speech",
   "2026 below canadian car democrat far period pre remain trip trump u.s",
   "fed flat hint increas raise rate stock u.s",
-  "america dec fall fed investinglive late news raise recover stock wrap yield"
+  "america dec fall fed investinglive late news raise recover stock wrap yield",
+  "bans congressional gop house stock support trad vote"
  ],
  "daily": {},
  "news_count": {
@@ -667,7 +667,7 @@
   "2026-12-07": 21,
   "2026-12-08": 29,
   "2026-12-09": 29,
-  "2026-12-10": 3
+  "2026-12-10": 4
  },
  "day_news": {
   "2026-12-06": [
@@ -1097,6 +1097,10 @@
    },
    {
     "ar": "ملخص أخبار InvestingLive Americas FX 9 ديسمبر: ارتفاع أسعار الفائدة من قبل بنك الاحتياطي الفيدرالي، وانخفاض العائدات، وانتعاش الأسهم في وقت متأخر",
+    "score": 2
+   },
+   {
+    "ar": "حظر تداول الأسهم في الكونجرس مع دعم الحزب الجمهوري لأصوات مجلس النواب",
     "score": 2
    }
   ]
