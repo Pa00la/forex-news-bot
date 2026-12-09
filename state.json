@@ -422,13 +422,12 @@
   "pre60:2026-12-09T09:45:00-05:00|CAD|BOC Rate Statement",
   "pre5:2026-12-09T09:45:00-05:00|CAD|BOC Rate Statement",
   "pre1:2026-12-09T09:45:00-05:00|CAD|BOC Rate Statement",
-  "now:2026-12-09T09:45:00-05:00|CAD|BOC Rate Statement"
+  "now:2026-12-09T09:45:00-05:00|CAD|BOC Rate Statement",
+  "snap:2026-12-09:17",
+  "asset:GC=F:2026-12-09",
+  "asset:CL=F:2026-12-09"
  ],
  "titles": [
-  "duration favored long modest treasury u.s",
-  "curve even flatten invert possibly treasury two u.s year",
-  "dollar rally rebound sharp steady",
-  "dollar extend limited rally scope",
   "2027 bullock cuts expect governor growth market rate rba sees significant slowdown two",
   "below disgrace inflation pay public sector union",
   "company dollar extraordinary multi nvidia rise start trillion",
@@ -624,7 +623,11 @@
   "bids congres farewell former house nancy pelosi speaker speech",
   "between boe expect fed raise rate sterl torn",
   "dollar european fed hold investinglive jitter linger loom session steady tech wrap",
-  "again defy fed liesman rate set trump warsh"
+  "again defy fed liesman rate set trump warsh",
+  "2026 bank canada dec decision full rate statement",
+  "3.49m 3.65m exist expect home nov sale",
+  "0.9% 1.0% 1.1% 2.4% estimate inventory sale wholesale",
+  "call cuts dollar impact limited rate trump"
  ],
  "daily": {},
  "news_count": {
@@ -637,7 +640,7 @@
   "2026-12-06": 4,
   "2026-12-07": 21,
   "2026-12-08": 29,
-  "2026-12-09": 20
+  "2026-12-09": 21
  },
  "day_news": {
   "2026-12-05": [
@@ -1091,6 +1094,10 @@
    },
    {
     "ar": "ليسمان: من المقرر أن يتحدى وورش بنك الاحتياطي الفيدرالي ترامب بشأن أسعار الفائدة... مرة أخرى",
+    "score": 3
+   },
+   {
+    "ar": "قد يكون لدعوات ترامب لخفض أسعار الفائدة تأثير محدود على الدولار",
     "score": 3
    }
   ]
