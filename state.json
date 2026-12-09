@@ -455,7 +455,6 @@
   "close:us:2026-12-09"
  ],
  "titles": [
-  "again bull dollar fate gather intervention jpy risk tempt",
   "back bank chair compel lutnick nvidia prepared senate testify",
   "australia becom disappoint gdp growth increasingly uneven",
   "500 again chart day eye gold rebound seller start unravel",
@@ -654,7 +653,8 @@
   "2026 below canadian car democrat far period pre remain trip trump u.s",
   "fed flat hint increas raise rate stock u.s",
   "america dec fall fed investinglive late news raise recover stock wrap yield",
-  "bans congressional gop house stock support trad vote"
+  "bans congressional gop house stock support trad vote",
+  "fed four inflation just may month raise raised rate second take tame time why"
  ],
  "daily": {},
  "news_count": {
@@ -667,7 +667,7 @@
   "2026-12-07": 21,
   "2026-12-08": 29,
   "2026-12-09": 29,
-  "2026-12-10": 4
+  "2026-12-10": 5
  },
  "day_news": {
   "2026-12-06": [
@@ -1102,6 +1102,10 @@
    {
     "ar": "حظر تداول الأسهم في الكونجرس مع دعم الحزب الجمهوري لأصوات مجلس النواب",
     "score": 2
+   },
+   {
+    "ar": "قام بنك الاحتياطي الفيدرالي للتو برفع أسعار الفائدة للمرة الثانية خلال أربعة أشهر. لماذا قد يستغرق الأمر 3 زيادات أخرى لترويض التضخم.",
+    "score": 2
    }
   ]
  },
@@ -1142,6 +1146,7 @@
   "The Moon": "",
   "The Dollar": "",
   "Kennedy Center Honors": "",
-  "Nancy Pelosi": "سياسي أمريكي"
+  "Nancy Pelosi": "سياسي أمريكي",
+  "The Fed": ""
  }
 }
