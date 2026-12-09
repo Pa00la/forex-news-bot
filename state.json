@@ -452,10 +452,10 @@
   "now:2026-12-09T14:30:00-05:00|USD|FOMC Press Conference",
   "react:2026-12-09T14:30:00-05:00|USD|FOMC Press Conference",
   "top3:2026-12-09",
-  "close:us:2026-12-09"
+  "close:us:2026-12-09",
+  "open5:سيدني:2026-12-10"
  ],
  "titles": [
-  "back bank chair compel lutnick nvidia prepared senate testify",
   "australia becom disappoint gdp growth increasingly uneven",
   "500 again chart day eye gold rebound seller start unravel",
   "asian climb equity optimism persist",
@@ -654,7 +654,8 @@
   "fed flat hint increas raise rate stock u.s",
   "america dec fall fed investinglive late news raise recover stock wrap yield",
   "bans congressional gop house stock support trad vote",
-  "fed four inflation just may month raise raised rate second take tame time why"
+  "fed four inflation just may month raise raised rate second take tame time why",
+  "$0.4bn 25% charge china few h200 hit nvidia print shipment small tariff"
  ],
  "daily": {},
  "news_count": {
@@ -667,7 +668,7 @@
   "2026-12-07": 21,
   "2026-12-08": 29,
   "2026-12-09": 29,
-  "2026-12-10": 5
+  "2026-12-10": 6
  },
  "day_news": {
   "2026-12-06": [
@@ -1105,6 +1106,10 @@
    },
    {
     "ar": "قام بنك الاحتياطي الفيدرالي للتو برفع أسعار الفائدة للمرة الثانية خلال أربعة أشهر. لماذا قد يستغرق الأمر 3 زيادات أخرى لترويض التضخم.",
+    "score": 2
+   },
+   {
+    "ar": "الطباعة الصغيرة لتقرير 10-Q من إنفيديا: عدد قليل من شحنات H200 إلى الصين، وضربة تعريفة بنسبة 25%، ورسوم بقيمة 0.4 مليار دولار",
     "score": 2
    }
   ]
