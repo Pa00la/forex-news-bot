@@ -451,7 +451,8 @@
   "pre1:2026-12-09T14:30:00-05:00|USD|FOMC Press Conference",
   "now:2026-12-09T14:30:00-05:00|USD|FOMC Press Conference",
   "react:2026-12-09T14:30:00-05:00|USD|FOMC Press Conference",
-  "top3:2026-12-09"
+  "top3:2026-12-09",
+  "close:us:2026-12-09"
  ],
  "titles": [
   "decent fed spoil stock surprisingly year",
