@@ -437,7 +437,6 @@
   "pre60:2026-12-09T14:00:00-05:00|USD|Federal Funds Rate"
  ],
  "titles": [
-  "advisor bernie democratic leadership sander sen senate senior upcom vote",
   "between democrat hollen leader majority pick schumer senate their van",
   "ceo congres futur hold nvidia ready rise stock",
   "ease euro high inflation loom raise rate still three year zone",
@@ -636,7 +635,8 @@
   "call cuts dollar impact limited rate trump",
   "extend higher oil trend",
   "1.6% 3.1% atlanta fall fed fourth gdpnow quarter",
-  "2027 fed here inflation interest key know number raise rate these what"
+  "2027 fed here inflation interest key know number raise rate these what",
+  "avert duel government house proposal senate shutdown tee"
  ],
  "daily": {},
  "news_count": {
@@ -649,7 +649,7 @@
   "2026-12-06": 4,
   "2026-12-07": 21,
   "2026-12-08": 29,
-  "2026-12-09": 23
+  "2026-12-09": 24
  },
  "day_news": {
   "2026-12-05": [
@@ -1116,6 +1116,10 @@
    {
     "ar": "ستكون أرقام التضخم هذه أساسية لرفع أسعار الفائدة من قبل بنك الاحتياطي الفيدرالي في عام 2027. وإليك ما يجب معرفته.",
     "score": 2
+   },
+   {
+    "ar": "مجلس النواب ومجلس الشيوخ يتوصلان إلى مقترحات متنافسة لتجنب إغلاق الحكومة",
+    "score": 4
    }
   ]
  },
