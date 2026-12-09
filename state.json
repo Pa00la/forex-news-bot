@@ -450,10 +450,10 @@
   "pre5:2026-12-09T14:30:00-05:00|USD|FOMC Press Conference",
   "pre1:2026-12-09T14:30:00-05:00|USD|FOMC Press Conference",
   "now:2026-12-09T14:30:00-05:00|USD|FOMC Press Conference",
-  "react:2026-12-09T14:30:00-05:00|USD|FOMC Press Conference"
+  "react:2026-12-09T14:30:00-05:00|USD|FOMC Press Conference",
+  "top3:2026-12-09"
  ],
  "titles": [
-  "500 caught fed may put rally stall stock trap why",
   "chip matter now oil",
   "2027 500 ban bank bear driv expect fall human include market one outrageou resignation trump",
   "decent fed spoil stock surprisingly year",
@@ -652,7 +652,8 @@
   "advance along bill chip congres control defense export key riding trying",
   "board committee dec economic federal fomc market meet open projection release reserve",
   "decision final fomc thought",
-  "fed slide statement stock"
+  "fed slide statement stock",
+  "busines expand fed fixed investment pace remarkable warsh"
  ],
  "daily": {},
  "news_count": {
@@ -665,7 +666,7 @@
   "2026-12-06": 4,
   "2026-12-07": 21,
   "2026-12-08": 29,
-  "2026-12-09": 25
+  "2026-12-09": 26
  },
  "day_news": {
   "2026-12-05": [
@@ -1139,6 +1140,10 @@
    },
    {
     "ar": "تتوافق ضوابط تصدير الرقائق مع مشروع قانون الدفاع الرئيسي الذي يحاول الكونجرس المضي قدمًا فيه",
+    "score": 2
+   },
+   {
+    "ar": "وورش من بنك الاحتياطي الفيدرالي: الاستثمار الثابت للأعمال يتوسع بوتيرة ملحوظة",
     "score": 2
    }
   ]
