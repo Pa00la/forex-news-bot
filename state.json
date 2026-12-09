@@ -435,11 +435,16 @@
   "close:eu:2026-12-09",
   "poll:2026-12-09",
   "pre60:2026-12-09T14:00:00-05:00|USD|Federal Funds Rate",
-  "pre60:2026-12-09T14:30:00-05:00|USD|FOMC Press Conference"
+  "pre60:2026-12-09T14:30:00-05:00|USD|FOMC Press Conference",
+  "pre60:2026-12-09T14:00:00-05:00|USD|Federal Funds Rate",
+  "pre5:2026-12-09T14:00:00-05:00|USD|Federal Funds Rate",
+  "pre60:2026-12-09T14:00:00-05:00|USD|Federal Funds Rate",
+  "pre5:2026-12-09T14:00:00-05:00|USD|Federal Funds Rate",
+  "pre1:2026-12-09T14:00:00-05:00|USD|Federal Funds Rate",
+  "snap:2026-12-09:21",
+  "now:2026-12-09T14:00:00-05:00|USD|Federal Funds Rate"
  ],
  "titles": [
-  "ceo congres futur hold nvidia ready rise stock",
-  "ease euro high inflation loom raise rate still three year zone",
   "$218 buys china deal majority million stake tech veolia",
   "500 caught fed may put rally stall stock trap why",
   "chip matter now oil",
@@ -637,7 +642,9 @@
   "1.6% 3.1% atlanta fall fed fourth gdpnow quarter",
   "2027 fed here inflation interest key know number raise rate these what",
   "avert duel government house proposal senate shutdown tee",
-  "advance along bill chip congres control defense export key riding trying"
+  "advance along bill chip congres control defense export key riding trying",
+  "board committee dec economic federal fomc market meet open projection release reserve",
+  "decision final fomc thought"
  ],
  "daily": {},
  "news_count": {
