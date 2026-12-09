@@ -438,7 +438,6 @@
   "pre60:2026-12-09T14:30:00-05:00|USD|FOMC Press Conference"
  ],
  "titles": [
-  "between democrat hollen leader majority pick schumer senate their van",
   "ceo congres futur hold nvidia ready rise stock",
   "ease euro high inflation loom raise rate still three year zone",
   "$218 buys china deal majority million stake tech veolia",
@@ -637,7 +636,8 @@
   "extend higher oil trend",
   "1.6% 3.1% atlanta fall fed fourth gdpnow quarter",
   "2027 fed here inflation interest key know number raise rate these what",
-  "avert duel government house proposal senate shutdown tee"
+  "avert duel government house proposal senate shutdown tee",
+  "advance along bill chip congres control defense export key riding trying"
  ],
  "daily": {},
  "news_count": {
@@ -650,7 +650,7 @@
   "2026-12-06": 4,
   "2026-12-07": 21,
   "2026-12-08": 29,
-  "2026-12-09": 24
+  "2026-12-09": 25
  },
  "day_news": {
   "2026-12-05": [
@@ -1121,6 +1121,10 @@
    {
     "ar": "مجلس النواب ومجلس الشيوخ يتوصلان إلى مقترحات متنافسة لتجنب إغلاق الحكومة",
     "score": 4
+   },
+   {
+    "ar": "تتوافق ضوابط تصدير الرقائق مع مشروع قانون الدفاع الرئيسي الذي يحاول الكونجرس المضي قدمًا فيه",
+    "score": 2
    }
   ]
  },
