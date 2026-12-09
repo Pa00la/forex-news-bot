@@ -414,7 +414,6 @@
   "tip:2026-12-09"
  ],
  "titles": [
-  "2.4% back boj giving hold japan little reason unemployment",
   "abroad cautiou china firm going grip grow investment outbound tighten",
   "busines china doing issu rare risk warn",
   "china export humanoid restrict robot tech underly",
@@ -613,7 +612,8 @@
   "away change era here israel netanyahu one post vote what",
   "attend david dimon house jamie meet security solomon white",
   "board crossed emailed fed hasn line member one reportedly still there trump",
-  "all changed eyes fed gold guidance little"
+  "all changed eyes fed gold guidance little",
+  "bids congres farewell former house nancy pelosi speaker speech"
  ],
  "daily": {},
  "news_count": {
@@ -626,7 +626,7 @@
   "2026-12-06": 4,
   "2026-12-07": 21,
   "2026-12-08": 29,
-  "2026-12-09": 18
+  "2026-12-09": 19
  },
  "day_news": {
   "2026-12-05": [
@@ -1073,6 +1073,10 @@
    {
     "ar": "الذهب لم يتغير كثيرًا، وجميع الأنظار تتجه إلى توجيهات بنك الاحتياطي الفيدرالي",
     "score": 2
+   },
+   {
+    "ar": "رئيسة مجلس النواب السابقة نانسي بيلوسي تودع الكونغرس بكلمة",
+    "score": 2
    }
   ]
  },
@@ -1112,6 +1116,7 @@
   "Monetary Policy": "",
   "The Moon": "",
   "The Dollar": "",
-  "Kennedy Center Honors": ""
+  "Kennedy Center Honors": "",
+  "Nancy Pelosi": "سياسي أمريكي"
  }
 }
