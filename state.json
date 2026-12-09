@@ -411,8 +411,6 @@
   "now:2026-12-08T21:00:00-05:00|NZD|RBNZ Press Conference"
  ],
  "titles": [
-  "curve narrow nov treasury yield",
-  "congres history identical making one other replac these twin",
   "consider decision futur market mixed oil opec settl",
   "democrat exclusion house huang intelligence interview leadership panel slam",
   "2.4% back boj giving hold japan little reason unemployment",
@@ -610,7 +608,9 @@
   "ally chang democratic mix party search street wall",
   "await china meet reuter secretly seismologist trie trump",
   "agency bring charg china chip diversion executiv linked megaspeed reportedly spy u.s",
-  "expect forecast morgan oil stanley surplu trim"
+  "expect forecast morgan oil stanley surplu trim",
+  "away change era here israel netanyahu one post vote what",
+  "attend david dimon house jamie meet security solomon white"
  ],
  "daily": {},
  "news_count": {
@@ -623,7 +623,7 @@
   "2026-12-06": 4,
   "2026-12-07": 21,
   "2026-12-08": 29,
-  "2026-12-09": 15
+  "2026-12-09": 16
  },
  "day_news": {
   "2026-12-05": [
@@ -1057,6 +1057,10 @@
    },
    {
     "ar": "مورغان ستانلي يخفض توقعاته للنفط بسبب الفائض المتوقع",
+    "score": 1
+   },
+   {
+    "ar": "إسرائيل على بُعد صوت واحد من عصر ما بعد نتنياهو. إليكم ما يمكن أن يتغير",
     "score": 1
    }
   ]
