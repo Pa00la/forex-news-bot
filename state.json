@@ -455,8 +455,6 @@
   "close:us:2026-12-09"
  ],
  "titles": [
-  "congressional expert here his how huang jensen prepare testimony",
-  "alleged beforer china deny giving huang information jensen sensitive spy testimony",
   "7.450m 7.739m estimate expect higher job jolt opening",
   "baaja bill crucial desk house permitt speed toward trump vote",
   "actually economy good news oil pric signal surg time treasury why yield",
@@ -654,7 +652,9 @@
   "busines expand fed fixed investment pace remarkable warsh",
   "call question rubio support trump ukraine ungrateful zelensky",
   "decision dipped fed gold",
-  "await classic credit deterioration doubleline fed gundlach point raise rate sign warn"
+  "await classic credit deterioration doubleline fed gundlach point raise rate sign warn",
+  "bring fed fight inflation knife many next raise rate sees three year",
+  "first leave make mcconnell medical mitch senate since speech"
  ],
  "daily": {},
  "news_count": {
@@ -667,7 +667,7 @@
   "2026-12-06": 4,
   "2026-12-07": 21,
   "2026-12-08": 29,
-  "2026-12-09": 28
+  "2026-12-09": 29
  },
  "day_news": {
   "2026-12-05": [
@@ -1153,6 +1153,10 @@
    },
    {
     "ar": "غوندلاخ من شركة دابل لاين يحذر من \"العلامات الكلاسيكية لتدهور الائتمان\" بينما يشير بنك الاحتياطي الفيدرالي إلى المزيد من رفع أسعار الفائدة في المستقبل",
+    "score": 3
+   },
+   {
+    "ar": "ميتش ماكونيل يلقي أول خطاب له في مجلس الشيوخ منذ إجازته المرضية",
     "score": 3
    }
   ]
