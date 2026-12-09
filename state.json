@@ -411,7 +411,6 @@
   "now:2026-12-08T21:00:00-05:00|NZD|RBNZ Press Conference"
  ],
  "titles": [
-  "approach appropriate decision ecb lagarde measured policy remain",
   "iran netanyahu talk trump",
   "against beat day duty firm law liberation proposed suit tariff trump weigh",
   "curve narrow nov treasury yield",
@@ -610,7 +609,8 @@
   "api attack bigger build expect gulf keep oil show supported",
   "any await country demand fed lowest rate trump verdict",
   "0.6% 0.7% china cpi expect nov prior",
-  "ally chang democratic mix party search street wall"
+  "ally chang democratic mix party search street wall",
+  "await china meet reuter secretly seismologist trie trump"
  ],
  "daily": {},
  "news_count": {
@@ -623,7 +623,7 @@
   "2026-12-06": 4,
   "2026-12-07": 21,
   "2026-12-08": 29,
-  "2026-12-09": 12
+  "2026-12-09": 13
  },
  "day_news": {
   "2026-12-05": [
@@ -1045,6 +1045,10 @@
    },
    {
     "ar": "مؤشر أسعار المستهلكين في الصين لشهر نوفمبر 0.6% على أساس سنوي (المتوقع 0.6%، السابق 0.7%)",
+    "score": 2
+   },
+   {
+    "ar": "الصين تحاول سرًا محاكمة عالم الزلازل قبل اجتماع ترامب مع شي جين بينغ: رويترز",
     "score": 2
    }
   ]
