@@ -411,7 +411,6 @@
   "now:2026-12-08T21:00:00-05:00|NZD|RBNZ Press Conference"
  ],
  "titles": [
-  "against beat day duty firm law liberation proposed suit tariff trump weigh",
   "curve narrow nov treasury yield",
   "congres history identical making one other replac these twin",
   "consider decision futur market mixed oil opec settl",
@@ -610,7 +609,8 @@
   "0.6% 0.7% china cpi expect nov prior",
   "ally chang democratic mix party search street wall",
   "await china meet reuter secretly seismologist trie trump",
-  "agency bring charg china chip diversion executiv linked megaspeed reportedly spy u.s"
+  "agency bring charg china chip diversion executiv linked megaspeed reportedly spy u.s",
+  "expect forecast morgan oil stanley surplu trim"
  ],
  "daily": {},
  "news_count": {
@@ -623,7 +623,7 @@
   "2026-12-06": 4,
   "2026-12-07": 21,
   "2026-12-08": 29,
-  "2026-12-09": 14
+  "2026-12-09": 15
  },
  "day_news": {
   "2026-12-05": [
@@ -1053,6 +1053,10 @@
    },
    {
     "ar": "يقال إن المديرين التنفيذيين لشركة Megaspeed مرتبطون بوكالة التجسس الصينية حيث وجهت الولايات المتحدة اتهامات بتحويل الرقائق",
+    "score": 1
+   },
+   {
+    "ar": "مورغان ستانلي يخفض توقعاته للنفط بسبب الفائض المتوقع",
     "score": 1
    }
   ]
