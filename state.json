@@ -405,7 +405,6 @@
   "pre60:2026-12-08T21:00:00-05:00|NZD|RBNZ Press Conference"
  ],
  "titles": [
-  "avoid congres conservative election party shutdown spain week wins",
   "america case change court gun laws supreme",
   "1.5% 2.2% annualized canada expect gdp",
   "approach appropriate decision ecb lagarde measured policy remain",
@@ -604,7 +603,8 @@
   "0.09% 99.43 dollar index rise wsj",
   "bigger china hide huang jensen race shift spotlight tech u.s",
   "alert burn hit hormuz houthi oil reported riyadh strike tanker tower",
-  "api attack bigger build expect gulf keep oil show supported"
+  "api attack bigger build expect gulf keep oil show supported",
+  "any await country demand fed lowest rate trump verdict"
  ],
  "daily": {},
  "news_count": {
@@ -617,7 +617,7 @@
   "2026-12-06": 4,
   "2026-12-07": 21,
   "2026-12-08": 29,
-  "2026-12-09": 10
+  "2026-12-09": 11
  },
  "day_news": {
   "2026-12-05": [
@@ -1032,6 +1032,10 @@
    {
     "ar": "يُظهر معهد النفط الأمريكي 3 عمليات بناء للنفط الأمريكي أكبر من المتوقع، لكن هجمات الخليج تحافظ على دعم النفط الخام",
     "score": 1
+   },
+   {
+    "ar": "يطالب ترامب بأقل أسعار الفائدة \"من أي دولة\" قبل صدور قرار سعر الفائدة الفيدرالي",
+    "score": 2
    }
   ]
  },
