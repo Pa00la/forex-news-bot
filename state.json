@@ -415,7 +415,6 @@
   "snap:2026-12-09:12"
  ],
  "titles": [
-  "china export humanoid restrict robot tech underly",
   "duration favored long modest treasury u.s",
   "curve even flatten invert possibly treasury two u.s year",
   "dollar rally rebound sharp steady",
@@ -614,7 +613,8 @@
   "all changed eyes fed gold guidance little",
   "bids congres farewell former house nancy pelosi speaker speech",
   "between boe expect fed raise rate sterl torn",
-  "dollar european fed hold investinglive jitter linger loom session steady tech wrap"
+  "dollar european fed hold investinglive jitter linger loom session steady tech wrap",
+  "again defy fed liesman rate set trump warsh"
  ],
  "daily": {},
  "news_count": {
@@ -627,7 +627,7 @@
   "2026-12-06": 4,
   "2026-12-07": 21,
   "2026-12-08": 29,
-  "2026-12-09": 19
+  "2026-12-09": 20
  },
  "day_news": {
   "2026-12-05": [
@@ -1078,6 +1078,10 @@
    {
     "ar": "رئيسة مجلس النواب السابقة نانسي بيلوسي تودع الكونغرس بكلمة",
     "score": 2
+   },
+   {
+    "ar": "ليسمان: من المقرر أن يتحدى وورش بنك الاحتياطي الفيدرالي ترامب بشأن أسعار الفائدة... مرة أخرى",
+    "score": 3
    }
   ]
  },
