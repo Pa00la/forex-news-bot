@@ -471,11 +471,10 @@
   "pre60:2026-12-10T04:00:00-05:00|CHF|SNB Press Conference",
   "pre5:2026-12-10T04:00:00-05:00|CHF|SNB Press Conference",
   "pre1:2026-12-10T04:00:00-05:00|CHF|SNB Press Conference",
-  "now:2026-12-10T04:00:00-05:00|CHF|SNB Press Conference"
+  "now:2026-12-10T04:00:00-05:00|CHF|SNB Press Conference",
+  "snap:2026-12-10:12"
  ],
  "titles": [
-  "2027 catch curve food inflation inversion investor shock sticky surprise what yield",
-  "business china heightened investment risk u.s warned",
   "cpi european eurozone expect investinglive match news rise swis unemployment wrap",
   "democratic evasivenes frustrated grill huang jensen lawmaker lawyer now nvidia republican they top",
   "bank commerce dec interview lutnick sec senate sit transcribed",
@@ -673,7 +672,9 @@
   "compell near seen treasury yield",
   "cast doubt fall franc future raise rate snb swis",
   "decision euro fed likely profit provid short some support taking",
-  "20% body gain gold industry next year"
+  "20% body gain gold industry next year",
+  "address china conference end iran marco pres rubio ukraine year",
+  "bond buying connect dots fed isn market sell what why"
  ],
  "daily": {},
  "news_count": {
@@ -686,7 +687,7 @@
   "2026-12-07": 21,
   "2026-12-08": 29,
   "2026-12-09": 29,
-  "2026-12-10": 18
+  "2026-12-10": 19
  },
  "day_news": {
   "2026-12-06": [
@@ -1177,6 +1178,10 @@
    {
     "ar": "هيئة صناعية تقول إن الذهب قد يرتفع بنسبة تصل إلى 20% العام المقبل",
     "score": 1
+   },
+   {
+    "ar": "ماركو روبيو يتناول أوكرانيا وإيران والصين في مؤتمر صحفي في نهاية العام",
+    "score": 2
    }
   ]
  },
@@ -1220,6 +1225,7 @@
   "Nancy Pelosi": "سياسي أمريكي",
   "The Fed": "",
   "Too Early": "",
-  "Next Year": ""
+  "Next Year": "",
+  "Marco Rubio": "سياسي ودبلوماسي أمريكي"
  }
 }
