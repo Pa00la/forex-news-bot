@@ -494,8 +494,6 @@
   "open5:سيدني:2026-12-11"
  ],
  "titles": [
-  "airport california condemn decision john name strip trump wayne",
-  "bessent call eye katayama market possible tread water yen",
   "administration definition food lunch propos rule school trump ultraprocessed",
   "energy hit iran regionwide retaliate site threaten",
   "$1.30 below continu dollar fall rally sterl",
@@ -693,7 +691,9 @@
   "collateral damage fear fed fight inflation market rally street wall",
   "fear fund inflation nvidia slide stock u.s",
   "54.1 ease factory grow higher jobs keep order pmi point",
-  "annoyed congres repeated shutdown threat too"
+  "annoyed congres repeated shutdown threat too",
+  "cyber davy director greatest history kirsten level nominee threat trump",
+  "attack early iranian killed lawmaker question sharp soldier u.s"
  ],
  "daily": {},
  "news_count": {
@@ -706,7 +706,7 @@
   "2026-12-08": 29,
   "2026-12-09": 29,
   "2026-12-10": 28,
-  "2026-12-11": 3
+  "2026-12-11": 5
  },
  "day_news": {
   "2026-12-07": [
@@ -1217,6 +1217,14 @@
    {
     "ar": "الكونجرس منزعج أيضًا من تهديدات الإغلاق المتكررة",
     "score": 3
+   },
+   {
+    "ar": "تقول كيرستن ديفيز، المرشحة لمنصب مديرة الأمن السيبراني لدى ترامب، إن مستوى التهديد هو الأكبر في \"التاريخ\"",
+    "score": 1
+   },
+   {
+    "ar": "أسئلة حادة من المشرعين حول الهجوم الإيراني المبكر الذي أسفر عن مقتل 6 جنود أمريكيين",
+    "score": 1
    }
   ]
  },
@@ -1263,6 +1271,7 @@
   "Next Year": "",
   "Marco Rubio": "سياسي ودبلوماسي أمريكي",
   "World Gold Council": "",
-  "Collateral Damage": ""
+  "Collateral Damage": "",
+  "Kirsten Davies": ""
  }
 }
