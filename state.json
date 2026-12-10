@@ -487,10 +487,10 @@
   "asset:GC=F:2026-12-10",
   "asset:CL=F:2026-12-10",
   "close:eu:2026-12-10",
-  "poll:2026-12-10"
+  "poll:2026-12-10",
+  "snap:2026-12-10:21"
  ],
  "titles": [
-  "hear hide lutnick noth public senate signal",
   "2027 500 agricole cheaper credit entry eyes gold recommend wait",
   "bessent dollar intervention jpy katayama set talk today watch",
   "another busines confidence hit hits japan low month pmi servic six take",
@@ -689,7 +689,8 @@
   "concerned cpi equity fed focu isn nasdaq pressure remain shift warsh weaknes",
   "biggest ceo company congres estimated grill lawmaker nvidia owner stock these",
   "cooler cpi follow gold lower turn",
-  "brace curve fed flatten market raise treasury yield"
+  "brace curve fed flatten market raise treasury yield",
+  "affair apologiz chip congres huang jensen nvidia overhaul sale"
  ],
  "daily": {},
  "news_count": {
@@ -702,7 +703,7 @@
   "2026-12-07": 21,
   "2026-12-08": 29,
   "2026-12-09": 29,
-  "2026-12-10": 25
+  "2026-12-10": 26
  },
  "day_news": {
   "2026-12-06": [
@@ -1220,6 +1221,10 @@
    },
    {
     "ar": "بينما يستجوب الكونغرس الرئيس التنفيي لشركة إنفيديا، يُقدّر أن هؤلاء المشرعين هم أكبر مالكي أسهم الشركة",
+    "score": 2
+   },
+   {
+    "ar": "جنسن هوانغ (رئيس شركة إنفيديا) يعتذر للكونغرس عن علاقة غرامية، ويقول إن إنفيديا ستجري إصلاحًا شاملًا لمبيعات الرقاقات",
     "score": 2
    }
   ]
