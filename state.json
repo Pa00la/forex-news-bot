@@ -465,7 +465,13 @@
   "pre60:2026-12-10T03:30:00-05:00|CHF|SNB Monetary Policy Assessment",
   "pre5:2026-12-10T03:30:00-05:00|CHF|SNB Monetary Policy Assessment",
   "pre1:2026-12-10T03:30:00-05:00|CHF|SNB Monetary Policy Assessment",
-  "now:2026-12-10T03:30:00-05:00|CHF|SNB Monetary Policy Assessment"
+  "now:2026-12-10T03:30:00-05:00|CHF|SNB Monetary Policy Assessment",
+  "pre60:2026-12-10T04:00:00-05:00|CHF|SNB Press Conference",
+  "pre5:2026-12-10T04:00:00-05:00|CHF|SNB Press Conference",
+  "pre60:2026-12-10T04:00:00-05:00|CHF|SNB Press Conference",
+  "pre5:2026-12-10T04:00:00-05:00|CHF|SNB Press Conference",
+  "pre1:2026-12-10T04:00:00-05:00|CHF|SNB Press Conference",
+  "now:2026-12-10T04:00:00-05:00|CHF|SNB Press Conference"
  ],
  "titles": [
   "2027 catch curve food inflation inversion investor shock sticky surprise what yield",
