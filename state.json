@@ -453,10 +453,10 @@
   "react:2026-12-09T14:30:00-05:00|USD|FOMC Press Conference",
   "top3:2026-12-09",
   "close:us:2026-12-09",
-  "open5:سيدني:2026-12-10"
+  "open5:سيدني:2026-12-10",
+  "open5:طوكيو:2026-12-10"
  ],
  "titles": [
-  "asian climb equity optimism persist",
   "2027 600 average expect gold ubs",
   "asia investinglive pacific put recovery rising session street test wall wrap yield",
   "blockade curb democrat fall fund iran move oil past senate u.s war",
@@ -655,7 +655,8 @@
   "fed four inflation just may month raise raised rate second take tame time why",
   "$0.4bn 25% charge china few h200 hit nvidia print shipment small tariff",
   "any doing favor isn kevin peterson rescue riding street trump wall warsh",
-  "2028 bag chanc don republican sceptical some think top vance"
+  "2028 bag chanc don republican sceptical some think top vance",
+  "2027 4.6% cycle easing end fed goldman hiking sach sees shallow treasury year"
  ],
  "daily": {},
  "news_count": {
@@ -668,7 +669,7 @@
   "2026-12-07": 21,
   "2026-12-08": 29,
   "2026-12-09": 29,
-  "2026-12-10": 6
+  "2026-12-10": 7
  },
  "day_news": {
   "2026-12-06": [
@@ -1110,6 +1111,10 @@
    },
    {
     "ar": "الطباعة الصغيرة لتقرير 10-Q من إنفيديا: عدد قليل من شحنات H200 إلى الصين، وضربة تعريفة بنسبة 25%، ورسوم بقيمة 0.4 مليار دولار",
+    "score": 2
+   },
+   {
+    "ar": "يرى بنك جولدمان ساكس أن دورة التنزه سيرًا على الأقدام من بنك الاحتياطي الفيدرالي ضحلة وتراجع سندات الخزانة لأجل 10 سنوات إلى 4.6٪ بحلول نهاية عام 2027",
     "score": 2
    }
   ]
