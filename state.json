@@ -472,7 +472,8 @@
   "pre5:2026-12-10T04:00:00-05:00|CHF|SNB Press Conference",
   "pre1:2026-12-10T04:00:00-05:00|CHF|SNB Press Conference",
   "now:2026-12-10T04:00:00-05:00|CHF|SNB Press Conference",
-  "snap:2026-12-10:12"
+  "snap:2026-12-10:12",
+  "pre60:2026-12-10T08:30:00-05:00|USD|CPI m/m"
  ],
  "titles": [
   "cos ecb forceful incom need president response sees stage",
