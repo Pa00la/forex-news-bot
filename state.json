@@ -475,7 +475,6 @@
   "snap:2026-12-10:12"
  ],
  "titles": [
-  "act epstein expanded pass senate send transparency trump unanimously",
   "cos ecb forceful incom need president response sees stage",
   "decision field likely next oil pushed rosebank year",
   "assault bans court rifl state style supreme weigh",
@@ -674,7 +673,8 @@
   "council gold high morgan plunged potential rebound record see stanley still third why world",
   "annual beef conference defense exclave kaliningrad news pledg putin televised",
   "avert conn delauro effort government rep rosa shutdown",
-  "attempt fed inflation job market slow upsett without"
+  "attempt fed inflation job market slow upsett without",
+  "concerned cpi equity fed focu isn nasdaq pressure remain shift warsh weaknes"
  ],
  "daily": {},
  "news_count": {
@@ -687,7 +687,7 @@
   "2026-12-07": 21,
   "2026-12-08": 29,
   "2026-12-09": 29,
-  "2026-12-10": 23
+  "2026-12-10": 24
  },
  "day_news": {
   "2026-12-06": [
@@ -1198,6 +1198,10 @@
    {
     "ar": "يحاول بنك الاحتياطي الفيدرالي إبطاء التضخم دون الإخلال بسوق العمل",
     "score": 2
+   },
+   {
+    "ar": "لا يزال مؤشر ناسداك تحت الضغط حيث يقول وورش إن بنك الاحتياطي الفيدرالي غير قلق بشأن ضعف الأسهم، مع تحول التركيز إلى مؤشر أسعار المستهلك الأمريكي",
+    "score": 5
    }
   ]
  },
