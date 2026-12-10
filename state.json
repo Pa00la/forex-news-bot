@@ -479,10 +479,10 @@
   "pre60:2026-12-10T08:30:00-05:00|USD|CPI m/m",
   "pre5:2026-12-10T08:30:00-05:00|USD|CPI m/m",
   "pre1:2026-12-10T08:30:00-05:00|USD|CPI m/m",
-  "now:2026-12-10T08:30:00-05:00|USD|CPI m/m"
+  "now:2026-12-10T08:30:00-05:00|USD|CPI m/m",
+  "react:2026-12-10T08:30:00-05:00|USD|CPI m/m"
  ],
  "titles": [
-  "cos ecb forceful incom need president response sees stage",
   "decision field likely next oil pushed rosebank year",
   "assault bans court rifl state style supreme weigh",
   "hear hide lutnick noth public senate signal",
@@ -681,7 +681,8 @@
   "annual beef conference defense exclave kaliningrad news pledg putin televised",
   "avert conn delauro effort government rep rosa shutdown",
   "attempt fed inflation job market slow upsett without",
-  "concerned cpi equity fed focu isn nasdaq pressure remain shift warsh weaknes"
+  "concerned cpi equity fed focu isn nasdaq pressure remain shift warsh weaknes",
+  "biggest ceo company congres estimated grill lawmaker nvidia owner stock these"
  ],
  "daily": {},
  "news_count": {
@@ -694,7 +695,7 @@
   "2026-12-07": 21,
   "2026-12-08": 29,
   "2026-12-09": 29,
-  "2026-12-10": 24
+  "2026-12-10": 25
  },
  "day_news": {
   "2026-12-06": [
@@ -1209,6 +1210,10 @@
    {
     "ar": "لا يزال مؤشر ناسداك تحت الضغط حيث يقول وورش إن بنك الاحتياطي الفيدرالي غير قلق بشأن ضعف الأسهم، مع تحول التركيز إلى مؤشر أسعار المستهلك الأمريكي",
     "score": 5
+   },
+   {
+    "ar": "بينما يستجوب الكونغرس الرئيس التنفيي لشركة إنفيديا، يُقدّر أن هؤلاء المشرعين هم أكبر مالكي أسهم الشركة",
+    "score": 2
    }
   ]
  },
