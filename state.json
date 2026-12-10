@@ -462,7 +462,6 @@
   "tip:2026-12-10"
  ],
  "titles": [
-  "dollar high multimonth rise",
   "account bank briton case cyber open second shutdown told",
   "2027 catch curve food inflation inversion investor shock sticky surprise what yield",
   "business china heightened investment risk u.s warned",
@@ -661,7 +660,8 @@
   "2027 call done fed january lift march raise then two uob",
   "bank bonanza central find foot market off round snb struggle their",
   "compell near seen treasury yield",
-  "cast doubt fall franc future raise rate snb swis"
+  "cast doubt fall franc future raise rate snb swis",
+  "decision euro fed likely profit provid short some support taking"
  ],
  "daily": {},
  "news_count": {
@@ -674,7 +674,7 @@
   "2026-12-07": 21,
   "2026-12-08": 29,
   "2026-12-09": 29,
-  "2026-12-10": 16
+  "2026-12-10": 17
  },
  "day_news": {
   "2026-12-06": [
@@ -1156,6 +1156,10 @@
    },
    {
     "ar": "قد ينخفض الفرنك السويسري إذا أثار البنك الوطني السويسري الشكوك بشأن رفع أسعار الفائدة في المستقبل",
+    "score": 1
+   },
+   {
+    "ar": "من المرجح أن يوفر جني الأرباح من مراكز البيع على اليورو بعض الدعم بعد قرار بنك الاحتياطي الفيدرالي",
     "score": 1
    }
   ]
