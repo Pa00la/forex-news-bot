@@ -457,7 +457,6 @@
   "open5:طوكيو:2026-12-10"
  ],
  "titles": [
-  "blockade curb democrat fall fund iran move oil past senate u.s war",
   "2027 dollar expect first peak quarter strong",
   "dollar ease high month multi",
   "christine europe financial future lagarde literacy matter why",
@@ -656,7 +655,8 @@
   "2028 bag chanc don republican sceptical some think top vance",
   "2027 4.6% cycle easing end fed goldman hiking sach sees shallow treasury year",
   "2027 china cicc fed hawkishnes may peak reason relief sees",
-  "against bet dollar early too"
+  "against bet dollar early too",
+  "attack driven hit least stat system unemployment"
  ],
  "daily": {},
  "news_count": {
@@ -669,7 +669,7 @@
   "2026-12-07": 21,
   "2026-12-08": 29,
   "2026-12-09": 29,
-  "2026-12-10": 9
+  "2026-12-10": 10
  },
  "day_news": {
   "2026-12-06": [
@@ -1123,6 +1123,10 @@
    },
    {
     "ar": "الوقت مبكر جدًا للمراهنة ضد الدولار",
+    "score": 1
+   },
+   {
+    "ar": "تعرضت أنظمة البطالة لهجمات مدعومة بالذكاء الاصطناعي في 17 ولاية أمريكية على الأقل",
     "score": 1
    }
   ]
