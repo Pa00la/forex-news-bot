@@ -482,7 +482,10 @@
   "now:2026-12-10T08:30:00-05:00|USD|CPI m/m",
   "react:2026-12-10T08:30:00-05:00|USD|CPI m/m",
   "open5:الأمريكي:2026-12-10",
-  "usidx:2026-12-10"
+  "usidx:2026-12-10",
+  "snap:2026-12-10:17",
+  "asset:GC=F:2026-12-10",
+  "asset:CL=F:2026-12-10"
  ],
  "titles": [
   "assault bans court rifl state style supreme weigh",
