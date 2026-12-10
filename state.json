@@ -494,8 +494,6 @@
   "open5:سيدني:2026-12-11"
  ],
  "titles": [
-  "administration definition food lunch propos rule school trump ultraprocessed",
-  "energy hit iran regionwide retaliate site threaten",
   "$1.30 below continu dollar fall rally sterl",
   "bill epstein file force goes jeffrey related release trump",
   "administration advocat immigration law obscure sue trump try turn",
@@ -693,7 +691,9 @@
   "54.1 ease factory grow higher jobs keep order pmi point",
   "annoyed congres repeated shutdown threat too",
   "cyber davy director greatest history kirsten level nominee threat trump",
-  "attack early iranian killed lawmaker question sharp soldier u.s"
+  "attack early iranian killed lawmaker question sharp soldier u.s",
+  "benefit coffee costco cut pric refund runn steak tariff using",
+  "clash clock cook evidence hear house lawyer lisa shar tick white"
  ],
  "daily": {},
  "news_count": {
@@ -706,7 +706,7 @@
   "2026-12-08": 29,
   "2026-12-09": 29,
   "2026-12-10": 28,
-  "2026-12-11": 5
+  "2026-12-11": 6
  },
  "day_news": {
   "2026-12-07": [
@@ -1224,6 +1224,10 @@
    },
    {
     "ar": "أسئلة حادة من المشرعين حول الهجوم الإيراني المبكر الذي أسفر عن مقتل 6 جنود أمريكيين",
+    "score": 1
+   },
+   {
+    "ar": "تقول كوستكو إنها تستخدم استرداد الرسوم الجمركية لخفض أسعار شرائح اللحم والقهوة، لكن الفوائد قد تنفد",
     "score": 1
    }
   ]
