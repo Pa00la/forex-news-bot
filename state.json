@@ -457,7 +457,6 @@
   "open5:طوكيو:2026-12-10"
  ],
  "titles": [
-  "asia investinglive pacific put recovery rising session street test wall wrap yield",
   "blockade curb democrat fall fund iran move oil past senate u.s war",
   "2027 dollar expect first peak quarter strong",
   "dollar ease high month multi",
@@ -656,7 +655,8 @@
   "any doing favor isn kevin peterson rescue riding street trump wall warsh",
   "2028 bag chanc don republican sceptical some think top vance",
   "2027 4.6% cycle easing end fed goldman hiking sach sees shallow treasury year",
-  "2027 china cicc fed hawkishnes may peak reason relief sees"
+  "2027 china cicc fed hawkishnes may peak reason relief sees",
+  "against bet dollar early too"
  ],
  "daily": {},
  "news_count": {
@@ -669,7 +669,7 @@
   "2026-12-07": 21,
   "2026-12-08": 29,
   "2026-12-09": 29,
-  "2026-12-10": 8
+  "2026-12-10": 9
  },
  "day_news": {
   "2026-12-06": [
@@ -1120,6 +1120,10 @@
    {
     "ar": "تقول شركة CICC الصينية إن بنك الاحتياطي الفيدرالي قد يكون في \"ذروة السياسة المتشددة\": 3 أسباب تجعلها ترى تخفيفًا في عام 2027",
     "score": 2
+   },
+   {
+    "ar": "الوقت مبكر جدًا للمراهنة ضد الدولار",
+    "score": 1
    }
   ]
  },
@@ -1161,6 +1165,7 @@
   "The Dollar": "",
   "Kennedy Center Honors": "",
   "Nancy Pelosi": "سياسي أمريكي",
-  "The Fed": ""
+  "The Fed": "",
+  "Too Early": ""
  }
 }
