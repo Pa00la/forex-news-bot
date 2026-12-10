@@ -489,10 +489,10 @@
   "close:eu:2026-12-10",
   "poll:2026-12-10",
   "snap:2026-12-10:21",
-  "top3:2026-12-10"
+  "top3:2026-12-10",
+  "close:us:2026-12-10"
  ],
  "titles": [
-  "bessent dollar intervention jpy katayama set talk today watch",
   "another busines confidence hit hits japan low month pmi servic six take",
   "dollar firm gold higher oil pressure stay",
   "face hurdle jobs just market one report",
@@ -691,7 +691,8 @@
   "cooler cpi follow gold lower turn",
   "brace curve fed flatten market raise treasury yield",
   "affair apologiz chip congres huang jensen nvidia overhaul sale",
-  "340 american cost each family fed iran make raise rate thing war worse"
+  "340 american cost each family fed iran make raise rate thing war worse",
+  "collateral damage fear fed fight inflation market rally street wall"
  ],
  "daily": {},
  "news_count": {
@@ -704,7 +705,7 @@
   "2026-12-07": 21,
   "2026-12-08": 29,
   "2026-12-09": 29,
-  "2026-12-10": 27
+  "2026-12-10": 28
  },
  "day_news": {
   "2026-12-06": [
@@ -1231,6 +1232,10 @@
    {
     "ar": "تكلف حرب إيران العائلات الأمريكية 2340 دولارًا لكل منها. ومن الممكن أن يؤدي رفع أسعار الفائدة من جانب بنك الاحتياطي الفيدرالي إلى تفاقم الأمور.",
     "score": 3
+   },
+   {
+    "ar": "يخشى وول ستريت أن يكون ارتفاع الأسواق ضررًا جانبيًا في معركة بنك الاحتياطي الفيدرالي ضد التضخم",
+    "score": 2
    }
   ]
  },
@@ -1276,6 +1281,7 @@
   "Too Early": "",
   "Next Year": "",
   "Marco Rubio": "سياسي ودبلوماسي أمريكي",
-  "World Gold Council": ""
+  "World Gold Council": "",
+  "Collateral Damage": ""
  }
 }
