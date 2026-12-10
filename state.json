@@ -457,8 +457,6 @@
   "open5:طوكيو:2026-12-10"
  ],
  "titles": [
-  "dollar ease high month multi",
-  "christine europe financial future lagarde literacy matter why",
   "digital ecb euro progres publish report",
   "000 back gold major outlook potential price puts radar reversal",
   "china foreign historic korea make meet north policy priority ties top vows",
@@ -656,7 +654,9 @@
   "2027 china cicc fed hawkishnes may peak reason relief sees",
   "against bet dollar early too",
   "attack driven hit least stat system unemployment",
-  "concern fall gold inflation pric"
+  "concern fall gold inflation pric",
+  "back bring cannot home iran must nuclear troop trump u.s weapon",
+  "avoid boj counter likely rais rate short swing term yen"
  ],
  "daily": {},
  "news_count": {
@@ -669,7 +669,7 @@
   "2026-12-07": 21,
   "2026-12-08": 29,
   "2026-12-09": 29,
-  "2026-12-10": 11
+  "2026-12-10": 13
  },
  "day_news": {
   "2026-12-06": [
@@ -1132,6 +1132,14 @@
    {
     "ar": "أسعار الذهب تنخفض وسط مخاوف التضخم",
     "score": 2
+   },
+   {
+    "ar": "يقول ترامب إن الولايات المتحدة لا تستطيع إعادة قواتها إلى الوطن لأن إيران يجب ألا تمتلك سلاحًا نوويًا",
+    "score": 2
+   },
+   {
+    "ar": "من المرجح أن يتجنب بنك اليابان رفع أسعار الفائدة لمواجهة تقلبات الين قصيرة الأجل",
+    "score": 1
    }
   ]
  },
