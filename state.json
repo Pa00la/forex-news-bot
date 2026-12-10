@@ -475,9 +475,6 @@
   "snap:2026-12-10:12"
  ],
  "titles": [
-  "democratic evasivenes frustrated grill huang jensen lawmaker lawyer now nvidia republican they top",
-  "bank commerce dec interview lutnick sec senate sit transcribed",
-  "account committee heap nazi pressure senate ubs",
   "act epstein expanded pass senate send transparency trump unanimously",
   "cos ecb forceful incom need president response sees stage",
   "decision field likely next oil pushed rosebank year",
@@ -674,7 +671,10 @@
   "20% body gain gold industry next year",
   "address china conference end iran marco pres rubio ukraine year",
   "bond buying connect dots fed isn market sell what why",
-  "council gold high morgan plunged potential rebound record see stanley still third why world"
+  "council gold high morgan plunged potential rebound record see stanley still third why world",
+  "annual beef conference defense exclave kaliningrad news pledg putin televised",
+  "avert conn delauro effort government rep rosa shutdown",
+  "attempt fed inflation job market slow upsett without"
  ],
  "daily": {},
  "news_count": {
@@ -687,7 +687,7 @@
   "2026-12-07": 21,
   "2026-12-08": 29,
   "2026-12-09": 29,
-  "2026-12-10": 20
+  "2026-12-10": 23
  },
  "day_news": {
   "2026-12-06": [
@@ -1186,6 +1186,18 @@
    {
     "ar": "انخفض الذهب بمقدار الثلث عن أعلى مستوى له على الإطلاق. لماذا لا تزال مورغان ستانلي ومجلس الذهب العالمي يريان احتمالًا للتعافي.",
     "score": 1
+   },
+   {
+    "ar": "يتعهد بوتين بتعزيز دفاعات منطقة كالينينغراد المنفصلة في مؤتمر صحفي سنوي تلفزيوني",
+    "score": 1
+   },
+   {
+    "ar": "النائبة روزا ديلاورو، ديمقراطية من ولاية كونيتيكت، تتحدث عن الجهود المبذولة لتجنب إغلاق الحكومة",
+    "score": 1
+   },
+   {
+    "ar": "يحاول بنك الاحتياطي الفيدرالي إبطاء التضخم دون الإخلال بسوق العمل",
+    "score": 2
    }
   ]
  },
