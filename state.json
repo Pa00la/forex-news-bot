@@ -457,7 +457,6 @@
   "open5:طوكيو:2026-12-10"
  ],
  "titles": [
-  "china foreign historic korea make meet north policy priority ties top vows",
   "aims cut desk energy house legislation project red send tape trump",
   "dollar high multimonth rise",
   "account bank briton case cyber open second shutdown told",
@@ -656,7 +655,8 @@
   "back bring cannot home iran must nuclear troop trump u.s weapon",
   "avoid boj counter likely rais rate short swing term yen",
   "2027 call done fed january lift march raise then two uob",
-  "bank bonanza central find foot market off round snb struggle their"
+  "bank bonanza central find foot market off round snb struggle their",
+  "compell near seen treasury yield"
  ],
  "daily": {},
  "news_count": {
@@ -669,7 +669,7 @@
   "2026-12-07": 21,
   "2026-12-08": 29,
   "2026-12-09": 29,
-  "2026-12-10": 14
+  "2026-12-10": 15
  },
  "day_news": {
   "2026-12-06": [
@@ -1144,6 +1144,10 @@
    {
     "ar": "اثنان آخران، ثم تم الانتهاء: يرفع UOB دعوة بنك الاحتياطي الفيدرالي إلى رفع أسعار الفائدة في يناير ومارس 2027",
     "score": 1
+   },
+   {
+    "ar": "تعتبر عوائد سندات الخزانة بالقرب من 5٪ مقنعة",
+    "score": 2
    }
   ]
  },
