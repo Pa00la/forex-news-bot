@@ -490,10 +490,10 @@
   "poll:2026-12-10",
   "snap:2026-12-10:21",
   "top3:2026-12-10",
-  "close:us:2026-12-10"
+  "close:us:2026-12-10",
+  "open5:سيدني:2026-12-11"
  ],
  "titles": [
-  "face hurdle jobs just market one report",
   "airport california condemn decision john name strip trump wayne",
   "bessent call eye katayama market possible tread water yen",
   "administration definition food lunch propos rule school trump ultraprocessed",
@@ -692,7 +692,8 @@
   "340 american cost each family fed iran make raise rate thing war worse",
   "collateral damage fear fed fight inflation market rally street wall",
   "fear fund inflation nvidia slide stock u.s",
-  "54.1 ease factory grow higher jobs keep order pmi point"
+  "54.1 ease factory grow higher jobs keep order pmi point",
+  "annoyed congres repeated shutdown threat too"
  ],
  "daily": {},
  "news_count": {
@@ -705,7 +706,7 @@
   "2026-12-08": 29,
   "2026-12-09": 29,
   "2026-12-10": 28,
-  "2026-12-11": 2
+  "2026-12-11": 3
  },
  "day_news": {
   "2026-12-07": [
@@ -1212,6 +1213,10 @@
    {
     "ar": "تستمر مصانع نيوزيلندا في النمو: انخفض مؤشر مديري المشتريات (PMI) إلى 54.1 ولكن الطلبيات الجديدة والوظائف تشير إلى ارتفاع",
     "score": 2
+   },
+   {
+    "ar": "الكونجرس منزعج أيضًا من تهديدات الإغلاق المتكررة",
+    "score": 3
    }
   ]
  },
