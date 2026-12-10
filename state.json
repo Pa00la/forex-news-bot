@@ -493,7 +493,6 @@
   "close:us:2026-12-10"
  ],
  "titles": [
-  "another busines confidence hit hits japan low month pmi servic six take",
   "dollar firm gold higher oil pressure stay",
   "face hurdle jobs just market one report",
   "airport california condemn decision john name strip trump wayne",
@@ -692,11 +691,11 @@
   "brace curve fed flatten market raise treasury yield",
   "affair apologiz chip congres huang jensen nvidia overhaul sale",
   "340 american cost each family fed iran make raise rate thing war worse",
-  "collateral damage fear fed fight inflation market rally street wall"
+  "collateral damage fear fed fight inflation market rally street wall",
+  "fear fund inflation nvidia slide stock u.s"
  ],
  "daily": {},
  "news_count": {
-  "2026-12-01": 20,
   "2026-12-02": 21,
   "2026-12-03": 20,
   "2026-12-04": 24,
@@ -705,43 +704,10 @@
   "2026-12-07": 21,
   "2026-12-08": 29,
   "2026-12-09": 29,
-  "2026-12-10": 28
+  "2026-12-10": 28,
+  "2026-12-11": 1
  },
  "day_news": {
-  "2026-12-06": [
-   {
-    "ar": "الناس يذهبون بدون تدفئة بسبب سعر النفط \"الشيطاني\".",
-    "score": 1,
-    "t": "2026-12-06T00:04:01+00:00",
-    "src": "BBC Business",
-    "result": false,
-    "en": "People going without heating due to 'diabolical' price of oil"
-   },
-   {
-    "ar": "لن يسعى تشاك شومر (زعيم الديمقراطيين في مجلس الشيوخ) لإعادة انتخابه في عام 2028 بعد محاولته الإطاحة به من منصب زعيم الديمقراطيين في مجلس الشيوخ",
-    "score": 6,
-    "t": "2026-12-06T11:35:11+00:00",
-    "src": "CNBC Politics",
-    "result": false,
-    "en": "Chuck Schumer will not seek reelection in 2028 after bid to oust him as Senate Democratic leader"
-   },
-   {
-    "ar": "يواجه ارتفاع الدولار الأمريكي اختبارًا كبيرًا مع اقتراب بنك الاحتياطي الفيدرالي وتقرير التضخم الرئيسي",
-    "score": 3,
-    "t": "2026-12-06T13:00:00+00:00",
-    "src": "MarketWatch",
-    "result": false,
-    "en": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom"
-   },
-   {
-    "ar": "تواجه الأسهم مشكلتين كبيرتين: شكوك جديدة بشأن الذكاء الاصطناعي، وقرار بنك الاحتياطي الفيدرالي المقبل بشأن أسعار الفائدة",
-    "score": 1,
-    "t": "2026-12-06T14:00:00+00:00",
-    "src": "MarketWatch",
-    "result": false,
-    "en": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates"
-   }
-  ],
   "2026-12-07": [
    {
     "ar": "المملكة العربية السعودية تخفض أسعار النفط الآسيوية للشهر الثالث: كيف تعمل أسعارها الرسمية",
@@ -1236,6 +1202,12 @@
    {
     "ar": "يخشى وول ستريت أن يكون ارتفاع الأسواق ضررًا جانبيًا في معركة بنك الاحتياطي الفيدرالي ضد التضخم",
     "score": 2
+   }
+  ],
+  "2026-12-11": [
+   {
+    "ar": "الأسهم الأمريكية تنزلق بسبب التضخم ومخاوف تمويل نفيديا والذكاء الاصطناعي",
+    "score": 1
    }
   ]
  },
