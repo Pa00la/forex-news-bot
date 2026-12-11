@@ -495,7 +495,6 @@
   "open5:طوكيو:2026-12-11"
  ],
  "titles": [
-  "congres hearing huang morn narrative nvidia report risk shape want",
   "181k 195k claim expect initial jobles weekly",
   "chip control hear huang jensen live senate testify updat",
   "54.5 55.8 expect ism nov pmi servic",
@@ -694,7 +693,8 @@
   "asian concern fed market selloff slide tech weigh",
   "asian cpi currency data expect firm raise rate u.s weaken",
   "again curb fall house iran oil real senate test vote war",
-  "1.5% 2027 boj goldman hiking june move next possible sees week"
+  "1.5% 2027 boj goldman hiking june move next possible sees week",
+  "$500m buys dollar gold hedge high hits just month texa"
  ],
  "daily": {},
  "news_count": {
@@ -707,7 +707,7 @@
   "2026-12-08": 29,
   "2026-12-09": 29,
   "2026-12-10": 28,
-  "2026-12-11": 11
+  "2026-12-11": 12
  },
  "day_news": {
   "2026-12-07": [
@@ -1249,6 +1249,10 @@
    },
    {
     "ar": "يتوقع جولدمان أن يرفع بنك اليابان الفائدة إلى 1.5% الأسبوع المقبل، مع احتمال حدوث رفعين آخرين بحلول يونيو 2027",
+    "score": 2
+   },
+   {
+    "ar": "تكساس تشتري ذهبًا بقيمة 500 مليون دولار كتحوط من الدولار، بالتزامن مع وصول الدولار إلى أعلى مستوى له منذ 21 شهرًا",
     "score": 2
    }
   ]
