@@ -502,7 +502,6 @@
   "tip:2026-12-11"
  ],
  "titles": [
-  "ceo country hear nvidia senate six sold takeaway you your",
   "block congres congressional doctor investigation navy report",
   "dollar month strongest",
   "fall gold headwind interest rate",
@@ -701,7 +700,8 @@
   "dated hit long low treasury two u.s week yield",
   "back below fall french inflation nov",
   "data gdp little moved sterl u.k",
-  "deepen eisenkot equity escalation flow gold hit hope iran liquidation rais selloff while"
+  "deepen eisenkot equity escalation flow gold hit hope iran liquidation rais selloff while",
+  "continue futur market nasdaq seem selloff set stock"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-08": 29,
   "2026-12-09": 29,
   "2026-12-10": 28,
-  "2026-12-11": 18
+  "2026-12-11": 19
  },
  "day_news": {
   "2026-12-07": [
@@ -1285,6 +1285,10 @@
    {
     "ar": "الذهب يتأثر بتدفقات التصفية مع اشتداد عمليات بيع الأسهم، بينما يثير إيزنكوت الآمال في خفض التصعيد مع إيران",
     "score": 2
+   },
+   {
+    "ar": "انخفاض العقود الآجلة لناسداك مع احتمال استمرار عمليات بيع الأسهم في سوق الأوراق المالية",
+    "score": 1
    }
   ]
  },
