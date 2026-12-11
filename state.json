@@ -1,6 +1,5 @@
 {
  "sent": [
-  "pre60:2026-11-17T08:30:00-05:00|USD|Core Retail Sales m/m",
   "pre5:2026-11-17T08:30:00-05:00|USD|Core Retail Sales m/m",
   "pre60:2026-11-17T08:30:00-05:00|USD|Retail Sales m/m",
   "pre5:2026-11-17T08:30:00-05:00|USD|Retail Sales m/m",
@@ -499,10 +498,10 @@
   "snap:2026-12-11:17",
   "asset:GC=F:2026-12-11",
   "asset:CL=F:2026-12-11",
-  "close:eu:2026-12-11"
+  "close:eu:2026-12-11",
+  "poll:2026-12-11"
  ],
  "titles": [
-  "muted oil positive risk sign supply vie war",
   "bank basi bite central expect india inflation point raise rate sharper",
   "account army deadly dispute drone finding iranian kuwait reportedly soldier strike u.s",
   "awaited data decline employment jittery market remain stock treasury u.s yield",
@@ -701,7 +700,8 @@
   "appearance congres huang jensen krishnamoorthi raja rep third",
   "avert battl budget congres get government look next poised ready shutdown year",
   "chicago fed gett goolsbee inflation president worry worse",
-  "bet eisenkot end gadi iran israel oil power pric rise send trader tumbl war"
+  "bet eisenkot end gadi iran israel oil power pric rise send trader tumbl war",
+  "aid backed bill democrat farm five food house includ pass provision year"
  ],
  "daily": {},
  "news_count": {
