@@ -492,10 +492,11 @@
   "top3:2026-12-10",
   "close:us:2026-12-10",
   "open5:سيدني:2026-12-11",
-  "open5:طوكيو:2026-12-11"
+  "open5:طوكيو:2026-12-11",
+  "pre60:2026-12-11T02:00:00-05:00|GBP|GDP m/m",
+  "friday:2026-12-11"
  ],
  "titles": [
-  "181k 195k claim expect initial jobles weekly",
   "chip control hear huang jensen live senate testify updat",
   "54.5 55.8 expect ism nov pmi servic",
   "chair criticism fed inflation renew spoke trump warsh yips",
@@ -694,7 +695,8 @@
   "asian cpi currency data expect firm raise rate u.s weaken",
   "again curb fall house iran oil real senate test vote war",
   "1.5% 2027 boj goldman hiking june move next possible sees week",
-  "$500m buys dollar gold hedge high hits just month texa"
+  "$500m buys dollar gold hedge high hits just month texa",
+  "aversion dec dollar having hold remember risk take"
  ],
  "daily": {},
  "news_count": {
@@ -707,7 +709,7 @@
   "2026-12-08": 29,
   "2026-12-09": 29,
   "2026-12-10": 28,
-  "2026-12-11": 12
+  "2026-12-11": 13
  },
  "day_news": {
   "2026-12-07": [
@@ -1254,6 +1256,10 @@
    {
     "ar": "تكساس تشتري ذهبًا بقيمة 500 مليون دولار كتحوط من الدولار، بالتزامن مع وصول الدولار إلى أعلى مستوى له منذ 21 شهرًا",
     "score": 2
+   },
+   {
+    "ar": "يشهد الدولار شهر ديسمبر لا يُنسى مع سيطرة النفور من المخاطرة",
+    "score": 1
    }
   ]
  },
