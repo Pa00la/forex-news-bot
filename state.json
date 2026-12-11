@@ -1,6 +1,5 @@
 {
  "sent": [
-  "pre5:2026-11-17T08:30:00-05:00|USD|Retail Sales m/m",
   "pre60:2026-11-17T08:30:00-05:00|USD|Core Retail Sales m/m",
   "pre5:2026-11-17T08:30:00-05:00|USD|Core Retail Sales m/m",
   "pre60:2026-11-17T08:30:00-05:00|USD|Retail Sales m/m",
@@ -499,7 +498,8 @@
   "snap:2026-12-11:12",
   "snap:2026-12-11:17",
   "asset:GC=F:2026-12-11",
-  "asset:CL=F:2026-12-11"
+  "asset:CL=F:2026-12-11",
+  "close:eu:2026-12-11"
  ],
  "titles": [
   "162 163 danger dollar per seen yen zone",
