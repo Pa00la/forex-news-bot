@@ -1,6 +1,5 @@
 {
  "sent": [
-  "pre1:2026-11-17T08:30:00-05:00|USD|Core Retail Sales m/m",
   "pre1:2026-11-17T08:30:00-05:00|USD|Retail Sales m/m",
   "now:2026-11-17T08:30:00-05:00|USD|Core Retail Sales m/m",
   "now:2026-11-17T08:30:00-05:00|USD|Retail Sales m/m",
@@ -499,7 +498,8 @@
   "poll:2026-12-11",
   "snap:2026-12-11:21",
   "recap:2026-12-11",
-  "top3:2026-12-11"
+  "top3:2026-12-11",
+  "close:us:2026-12-11"
  ],
  "titles": [
   "account army deadly dispute drone finding iranian kuwait reportedly soldier strike u.s",
