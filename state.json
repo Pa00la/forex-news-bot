@@ -502,7 +502,6 @@
   "snap:2026-12-11:12"
  ],
  "titles": [
-  "fall gold headwind interest rate",
   "162 163 danger dollar per seen yen zone",
   "between boj decision face fed intervention risk yen",
   "muted oil positive risk sign supply vie war",
@@ -701,7 +700,8 @@
   "deepen eisenkot equity escalation flow gold hit hope iran liquidation rais selloff while",
   "continue futur market nasdaq seem selloff set stock",
   "bill fund government loom pass potential race senate shutdown",
-  "appearance congres huang jensen krishnamoorthi raja rep third"
+  "appearance congres huang jensen krishnamoorthi raja rep third",
+  "dollar fed key look remark stretched strong upcom"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-08": 29,
   "2026-12-09": 29,
   "2026-12-10": 28,
-  "2026-12-11": 21
+  "2026-12-11": 22
  },
  "day_news": {
   "2026-12-07": [
@@ -1296,6 +1296,10 @@
    },
    {
     "ar": "النائب راجا كريشنامورثي عن الظهور الثالث لجنسن هوانغ أمام الكونغرس",
+    "score": 2
+   },
+   {
+    "ar": "تبدو قوة الدولار ممتدة، وتصريحات بنك الاحتياطي الفيدرالي القادمة هي المفتاح",
     "score": 2
    }
   ]
