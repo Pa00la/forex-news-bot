@@ -502,8 +502,6 @@
   "tip:2026-12-11"
  ],
  "titles": [
-  "block congres congressional doctor investigation navy report",
-  "dollar month strongest",
   "fall gold headwind interest rate",
   "162 163 danger dollar per seen yen zone",
   "between boj decision face fed intervention risk yen",
@@ -701,7 +699,9 @@
   "back below fall french inflation nov",
   "data gdp little moved sterl u.k",
   "deepen eisenkot equity escalation flow gold hit hope iran liquidation rais selloff while",
-  "continue futur market nasdaq seem selloff set stock"
+  "continue futur market nasdaq seem selloff set stock",
+  "bill fund government loom pass potential race senate shutdown",
+  "appearance congres huang jensen krishnamoorthi raja rep third"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-08": 29,
   "2026-12-09": 29,
   "2026-12-10": 28,
-  "2026-12-11": 19
+  "2026-12-11": 21
  },
  "day_news": {
   "2026-12-07": [
@@ -1289,6 +1289,14 @@
    {
     "ar": "انخفاض العقود الآجلة لناسداك مع احتمال استمرار عمليات بيع الأسهم في سوق الأوراق المالية",
     "score": 1
+   },
+   {
+    "ar": "مع اقتراب احتمال إغلاق الحكومة، يسعى مجلس الشيوخ إلى تمرير مشروع قانون التمويل",
+    "score": 4
+   },
+   {
+    "ar": "النائب راجا كريشنامورثي عن الظهور الثالث لجنسن هوانغ أمام الكونغرس",
+    "score": 2
    }
   ]
  },
@@ -1336,6 +1344,7 @@
   "Marco Rubio": "سياسي ودبلوماسي أمريكي",
   "World Gold Council": "",
   "Collateral Damage": "",
-  "Kirsten Davies": ""
+  "Kirsten Davies": "",
+  "Raja Krishnamoorthi": "محامية وسياسية أمريكية"
  }
 }
