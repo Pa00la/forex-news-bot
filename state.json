@@ -495,7 +495,6 @@
   "open5:طوكيو:2026-12-11"
  ],
  "titles": [
-  "administration advocat immigration law obscure sue trump try turn",
   "china clearly did geopolitical huang nvidia risk see senate tell",
   "back fight hormuz intensify iran oil pull remain strait supported",
   "boardroom camera drama head nvidia senate time",
@@ -694,7 +693,8 @@
   "benefit coffee costco cut pric refund runn steak tariff using",
   "clash clock cook evidence hear house lawyer lisa shar tick white",
   "defend facility fed japan might tap yen",
-  "chip continu criticism exported keep lawmaker nvidia ownership some"
+  "chip continu criticism exported keep lawmaker nvidia ownership some",
+  "asian concern fed market selloff slide tech weigh"
  ],
  "daily": {},
  "news_count": {
@@ -707,7 +707,7 @@
   "2026-12-08": 29,
   "2026-12-09": 29,
   "2026-12-10": 28,
-  "2026-12-11": 7
+  "2026-12-11": 8
  },
  "day_news": {
   "2026-12-07": [
@@ -1233,6 +1233,10 @@
    },
    {
     "ar": "اليابان قد تستفيد من تسهيلات بنك الاحتياطي الفيدرالي للدفاع عن الين",
+    "score": 1
+   },
+   {
+    "ar": "الأسواق الآسيوية تتراجع مع عمليات بيع الأسهم التكنولوجية، ومخاوف بنك الاحتياطي الفيدرالي تشكل ضغطًا",
     "score": 1
    }
   ]
