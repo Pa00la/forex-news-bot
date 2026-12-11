@@ -502,7 +502,6 @@
   "close:us:2026-12-11"
  ],
  "titles": [
-  "account army deadly dispute drone finding iranian kuwait reportedly soldier strike u.s",
   "awaited data decline employment jittery market remain stock treasury u.s yield",
   "area bori ecb euro opportunity vuj",
   "1960 application fall level lowest number since unemployment",
@@ -701,7 +700,8 @@
   "chicago fed gett goolsbee inflation president worry worse",
   "bet eisenkot end gadi iran israel oil power pric rise send trader tumbl war",
   "aid backed bill democrat farm five food house includ pass provision year",
-  "back bond bounce eurozone recover stock treasury yield"
+  "back bond bounce eurozone recover stock treasury yield",
+  "between dec fall fast fear flip investor relief treasury year yield"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-08": 29,
   "2026-12-09": 29,
   "2026-12-10": 28,
-  "2026-12-11": 25
+  "2026-12-11": 26
  },
  "day_news": {
   "2026-12-07": [
@@ -1312,6 +1312,10 @@
    },
    {
     "ar": "سندات الخزانة وعائدات سندات منطقة اليورو ترتد صعودًا مع تعافي الأسهم",
+    "score": 2
+   },
+   {
+    "ar": "ينخفض ​​​​عائد سندات الخزانة لأجل 10 سنوات بسرعة في ديسمبر حيث يتقلب المستثمرون بين الارتياح والخوف",
     "score": 2
    }
   ]
