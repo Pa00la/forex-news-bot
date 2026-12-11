@@ -1,6 +1,5 @@
 {
  "sent": [
-  "pre60:2026-11-17T08:30:00-05:00|USD|Retail Sales m/m",
   "pre5:2026-11-17T08:30:00-05:00|USD|Core Retail Sales m/m",
   "pre5:2026-11-17T08:30:00-05:00|USD|Retail Sales m/m",
   "pre60:2026-11-17T08:30:00-05:00|USD|Core Retail Sales m/m",
@@ -499,7 +498,8 @@
   "morning:2026-12-11",
   "tip:2026-12-11",
   "snap:2026-12-11:12",
-  "open5:الأمريكي:2026-12-11"
+  "open5:الأمريكي:2026-12-11",
+  "usidx:2026-12-11"
  ],
  "titles": [
   "muted oil positive risk sign supply vie war",
