@@ -502,7 +502,6 @@
   "tip:2026-12-13"
  ],
  "titles": [
-  "2008 america bank bond bust crash estate flash japan preceded real strategist warn yield",
   "ceo china cozy cramer huang jensen kevin nvidia sen too",
   "000 brak fell jobs labor market nov slam unemployment",
   "gold loss nonfarm payroll recoup some u.s",
@@ -701,7 +700,8 @@
   "democratic governor led majority soon stat",
   "agree deal eve g20 peace summit trump urge zelenskyy",
   "fine freak kevin market warsh",
-  "follow house last louisiana midterm republican runoff seat two win"
+  "follow house last louisiana midterm republican runoff seat two win",
+  "block course golf judge latest president redo revamp setback trump washington"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-10": 28,
   "2026-12-11": 26,
   "2026-12-12": 3,
-  "2026-12-13": 3
+  "2026-12-13": 4
  },
  "day_news": {
   "2026-12-09": [
@@ -1081,6 +1081,10 @@
    {
     "ar": "فاز الجمهوريون بآخر مقعدين في مجلس النواب في الانتخابات النصفية بعد جولة الإعادة في لويزيانا",
     "score": 2
+   },
+   {
+    "ar": "القاضي يمنع إعادة بناء ملعب ترامب للجولف في العاصمة، في أحدث انتكاسة لتجديد الرئيس في واشنطن",
+    "score": 1
    }
   ]
  },
