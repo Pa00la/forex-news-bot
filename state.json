@@ -1,6 +1,5 @@
 {
  "sent": [
-  "now:2026-11-17T08:30:00-05:00|USD|Core Retail Sales m/m",
   "now:2026-11-17T08:30:00-05:00|USD|Retail Sales m/m",
   "react:2026-11-17T08:30:00-05:00|USD|Retail Sales m/m",
   "open5:الأمريكي:2026-11-17",
@@ -499,7 +498,8 @@
   "recap:2026-12-11",
   "top3:2026-12-11",
   "close:us:2026-12-11",
-  "tip:2026-12-12"
+  "tip:2026-12-12",
+  "tip:2026-12-13"
  ],
  "titles": [
   "boss dads dollar family leave lottery paternity save still their they thousand using win",
