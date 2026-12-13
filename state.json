@@ -502,7 +502,6 @@
   "tip:2026-12-13"
  ],
  "titles": [
-  "back dollar fed further raise rise signal",
   "2008 america bank bond bust crash estate flash japan preceded real strategist warn yield",
   "ceo china cozy cramer huang jensen kevin nvidia sen too",
   "000 brak fell jobs labor market nov slam unemployment",
@@ -701,7 +700,8 @@
   "await ceos era g20 globalism tell vance",
   "democratic governor led majority soon stat",
   "agree deal eve g20 peace summit trump urge zelenskyy",
-  "fine freak kevin market warsh"
+  "fine freak kevin market warsh",
+  "follow house last louisiana midterm republican runoff seat two win"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-10": 28,
   "2026-12-11": 26,
   "2026-12-12": 3,
-  "2026-12-13": 2
+  "2026-12-13": 3
  },
  "day_news": {
   "2026-12-09": [
@@ -1076,6 +1076,10 @@
    },
    {
     "ar": "الأسواق في حالة من الذعر - وهذا أمر جيد مع كيفن وورش",
+    "score": 2
+   },
+   {
+    "ar": "فاز الجمهوريون بآخر مقعدين في مجلس النواب في الانتخابات النصفية بعد جولة الإعادة في لويزيانا",
     "score": 2
    }
   ]
