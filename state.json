@@ -1,6 +1,5 @@
 {
  "sent": [
-  "pre5:2026-11-18T02:30:00-05:00|GBP|BOE Gov Bailey Speaks",
   "now:2026-11-18T02:30:00-05:00|GBP|BOE Gov Bailey Speaks",
   "open5:لندن:2026-11-18",
   "tip:2026-11-18",
@@ -499,7 +498,8 @@
   "close:eu:2026-12-14",
   "poll:2026-12-14",
   "snap:2026-12-14:21",
-  "top3:2026-12-14"
+  "top3:2026-12-14",
+  "close:us:2026-12-14"
  ],
  "titles": [
   "big decision doubt face fed fresh headach interest next rate stock two",
