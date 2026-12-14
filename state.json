@@ -502,7 +502,6 @@
   "open5:طوكيو:2026-12-14"
  ],
  "titles": [
-  "000 await decision fall fed jobs nov rate surprise",
   "$500 2026 donation election elon fec filing foolish million musk pretty reveal topped",
   "blame don fall friday jobs report treasury ugly yield",
   "attacker court execution fort hood stop supreme",
@@ -701,7 +700,8 @@
   "500 675 bank bottom buy central gold jeffery near sees tonn wood",
   "edge futur higher likely oil recovery technical",
   "000 2027 750 bank central fed gold outweigh raise sees state street",
-  "chip claim hormuz mine nikkei off oil rebound rise rival shrug tankan"
+  "chip claim hormuz mine nikkei off oil rebound rise rival shrug tankan",
+  "against flow gold haven headwind market rate tick weigh"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-11": 26,
   "2026-12-12": 3,
   "2026-12-13": 4,
-  "2026-12-14": 6
+  "2026-12-14": 7
  },
  "day_news": {
   "2026-12-10": [
@@ -992,6 +992,10 @@
    },
    {
     "ar": "يقفز مؤشر نيكي بنسبة 2% على خلفية تانكان وانتعاش الرقائق مع تجاهل النفط لمطالبات منجم هرمز المنافس",
+    "score": 1
+   },
+   {
+    "ar": "الذهب يرتفع مع وزن الأسواق للرياح المعاكسة لأسعار الفائدة مقابل تدفقات الملاذ الآمن",
     "score": 1
    }
   ]
