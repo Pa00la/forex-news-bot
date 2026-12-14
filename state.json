@@ -1,6 +1,5 @@
 {
  "sent": [
-  "open5:الأمريكي:2026-11-17",
   "usidx:2026-11-17",
   "snap:2026-11-17:17",
   "close:eu:2026-11-17",
@@ -499,10 +498,10 @@
   "tip:2026-12-12",
   "tip:2026-12-13",
   "open5:سيدني:2026-12-14",
-  "open5:طوكيو:2026-12-14"
+  "open5:طوكيو:2026-12-14",
+  "open5:لندن:2026-12-14"
  ],
  "titles": [
-  "house michael name pres secretary trump waltz white",
   "condition downed fighter good iran military near pilot u.s",
   "administration alexander america avi examin historian latin policy trump",
   "arabia backed ballistic destroyed houthi iran launched missile region riyadh saudi toward",
@@ -701,7 +700,8 @@
   "canada close deal india modi trade trump u.s very wins",
   "bullish chart comex futur gold momentum pick show yet",
   "bank clos deutsche enter long ready spread treasury two year",
-  "benefit carrier company energy high japanese rate set shipp"
+  "benefit carrier company energy high japanese rate set shipp",
+  "decision ecb euro rise sustain unlikely upcom"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-11": 26,
   "2026-12-12": 3,
   "2026-12-13": 4,
-  "2026-12-14": 12
+  "2026-12-14": 13
  },
  "day_news": {
   "2026-12-10": [
@@ -1016,6 +1016,10 @@
    },
    {
     "ar": "دويتشه بنك يغلق لفترة طويلة في فروق سندات الخزانة لمدة عامين إلى 10 سنوات، وهو جاهز لإعادة الدخول",
+    "score": 1
+   },
+   {
+    "ar": "من غير المرجح أن يحافظ اليورو على مكاسبه بعد قرار البنك المركزي الأوروبي القادم",
     "score": 1
    }
   ]
