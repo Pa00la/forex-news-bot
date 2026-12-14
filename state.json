@@ -1,6 +1,5 @@
 {
  "sent": [
-  "now:2026-11-17T19:30:00-05:00|AUD|Wage Price Index q/q",
   "morning:2026-11-18",
   "pre60:2026-11-18T02:00:00-05:00|GBP|CPI y/y",
   "pre60:2026-11-18T02:00:00-05:00|GBP|CPI y/y",
@@ -499,7 +498,8 @@
   "pre60:2026-12-14T08:30:00-05:00|CAD|CPI m/m",
   "pre5:2026-12-14T08:30:00-05:00|CAD|CPI m/m",
   "pre1:2026-12-14T08:30:00-05:00|CAD|CPI m/m",
-  "now:2026-12-14T08:30:00-05:00|CAD|CPI m/m"
+  "now:2026-12-14T08:30:00-05:00|CAD|CPI m/m",
+  "open5:الأمريكي:2026-12-14"
  ],
  "titles": [
   "answer because his huang jensen performance reveal senate",
