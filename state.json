@@ -1,6 +1,5 @@
 {
  "sent": [
-  "open5:لندن:2026-11-18",
   "tip:2026-11-18",
   "pre5:2026-11-18T04:00:00-05:00|EUR|ECB Financial Stability Review",
   "now:2026-11-18T04:00:00-05:00|EUR|ECB Financial Stability Review",
@@ -499,10 +498,10 @@
   "snap:2026-12-14:21",
   "top3:2026-12-14",
   "close:us:2026-12-14",
-  "open5:سيدني:2026-12-15"
+  "open5:سيدني:2026-12-15",
+  "open5:طوكيو:2026-12-15"
  ],
  "titles": [
-  "beij china common plann prosperity succession test trillion",
   "asses fall gold investor monetary outlook policy u.s",
   "blockade disabled hormuz iran run stall talk tanker trying u.s",
   "asian currency digest jobs mixed report trader u.s",
@@ -701,7 +700,8 @@
   "asia china chip halt immediate nvidia push sale senator southeast",
   "2027 fall gulf iea keep oil quieter recovery scenario stall stock",
   "commandment court laws leav place public requir school supreme ten",
-  "almost gold half position rba rein sell stockpile swell tonn"
+  "almost gold half position rba rein sell stockpile swell tonn",
+  "approve cash company fusion media merger nuclear shareholder strapped trump"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-12": 3,
   "2026-12-13": 4,
   "2026-12-14": 18,
-  "2026-12-15": 3
+  "2026-12-15": 4
  },
  "day_news": {
   "2026-12-11": [
@@ -941,6 +941,10 @@
    {
     "ar": "يبيع بنك الاحتياطي الأسترالي 36 طنًا من الذهب، أي ما يقرب من نصف مخزونه، لكبح جماح المركز المتضخم",
     "score": 1
+   },
+   {
+    "ar": "وافق مساهمو ترامب ميديا على الاندماج مع شركة الاندماج النووي التي تعاني من ضائقة مالية",
+    "score": 1
    }
   ]
  },
@@ -993,6 +997,7 @@
   "Gadi Eisenkot": "رئيس وزراء إسرائيل منذ عام 2026",
   "State Street": "",
   "Pick Up": "",
-  "Southeast Asia": ""
+  "Southeast Asia": "",
+  "Trump Media": ""
  }
 }
