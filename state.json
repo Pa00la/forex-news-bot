@@ -1,6 +1,5 @@
 {
  "sent": [
-  "react:2026-11-17T08:30:00-05:00|USD|Retail Sales m/m",
   "open5:الأمريكي:2026-11-17",
   "usidx:2026-11-17",
   "snap:2026-11-17:17",
@@ -499,11 +498,10 @@
   "close:us:2026-12-11",
   "tip:2026-12-12",
   "tip:2026-12-13",
-  "open5:سيدني:2026-12-14"
+  "open5:سيدني:2026-12-14",
+  "open5:طوكيو:2026-12-14"
  ],
  "titles": [
-  "90k expect farm non nov payroll",
-  "20.0k 23.9k canada change employment estimate expect nov strong",
   "bond european extend fall miss payroll treasury u.s yield",
   "000 await decision fall fed jobs nov rate surprise",
   "$500 2026 donation election elon fec filing foolish million musk pretty reveal topped",
@@ -701,7 +699,9 @@
   "already choke economic fear fed gaug growth happen market policy show these tighter",
   "able avoid case cook fed longer may much warsh",
   "2027 fed high inflation kashkari raise seen still too two way",
-  "500 675 bank bottom buy central gold jeffery near sees tonn wood"
+  "500 675 bank bottom buy central gold jeffery near sees tonn wood",
+  "edge futur higher likely oil recovery technical",
+  "000 2027 750 bank central fed gold outweigh raise sees state street"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-11": 26,
   "2026-12-12": 3,
   "2026-12-13": 4,
-  "2026-12-14": 3
+  "2026-12-14": 5
  },
  "day_news": {
   "2026-12-10": [
@@ -981,6 +981,14 @@
    {
     "ar": "وود من جيفريز (زعيم الديمقراطيين في مجلس النواب) يرى أن الذهب سيصل إلى أدنى مستوى له عند نحو 3500 دولار مع قيام البنوك المركزية بشراء 675 طنًا",
     "score": 1
+   },
+   {
+    "ar": "العقود الآجلة للنفط ترتفع وسط التعافي الفني المحتمل",
+    "score": 1
+   },
+   {
+    "ar": "تتوقع ستيت ستريت أن يتراوح سعر الذهب بين 4000 و4750 دولارًا في عام 2027 حيث تفوق البنوك المركزية ارتفاعات بنك الاحتياطي الفيدرالي",
+    "score": 2
    }
   ]
  },
@@ -1030,6 +1038,7 @@
   "Collateral Damage": "",
   "Kirsten Davies": "",
   "Raja Krishnamoorthi": "محامية وسياسية أمريكية",
-  "Gadi Eisenkot": "رئيس وزراء إسرائيل منذ عام 2026"
+  "Gadi Eisenkot": "رئيس وزراء إسرائيل منذ عام 2026",
+  "State Street": ""
  }
 }
