@@ -502,7 +502,6 @@
   "top3:2026-12-14"
  ],
  "titles": [
-  "2028 bid chuck democratic him leader oust reelection schumer seek senate",
   "dollar face fed inflation key loom major rally report test u.s",
   "big decision doubt face fed fresh headach interest next rate stock two",
   "arabia asia cuts how month official oil pric saudi third work",
@@ -701,7 +700,8 @@
   "busines congres unfinished",
   "congres kaine list sen tim",
   "discus g20 peace trade trump war",
-  "100 defend despite fall gold hour lower seller yield"
+  "100 defend despite fall gold hour lower seller yield",
+  "dollar extend fed futur gold loss outlook strong u.s"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-11": 26,
   "2026-12-12": 3,
   "2026-12-13": 4,
-  "2026-12-14": 17
+  "2026-12-14": 18
  },
  "day_news": {
   "2026-12-10": [
@@ -1037,6 +1037,10 @@
    {
     "ar": "الذهب ينخفض على الرغم من انخفاض العائدات حيث يدافع البائعون عن المتوسط المتحرك لمدة 100 ساعة",
     "score": 2
+   },
+   {
+    "ar": "العقود الآجلة للذهب تمدد خسائرها وسط توقعات بنك الاحتياطي الفيدرالي وقوة الدولار الأمريكي",
+    "score": 3
    }
   ]
  },
