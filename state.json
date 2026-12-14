@@ -502,7 +502,6 @@
   "open5:طوكيو:2026-12-14"
  ],
  "titles": [
-  "billie holiday jazz legend pardon posthumously trump",
   "adviser bolton classified jailed john material mishandl trump",
   "arch block build giant judge plan second trump",
   "house michael name pres secretary trump waltz white",
@@ -701,7 +700,8 @@
   "against flow gold haven headwind market rate tick weigh",
   "100 anthropic chang coreweave exit fast month nasdaq six track what",
   "2027 3.85% cash cuts four may nab now rate rba sees start taking",
-  "canada close deal india modi trade trump u.s very wins"
+  "canada close deal india modi trade trump u.s very wins",
+  "bullish chart comex futur gold momentum pick show yet"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-11": 26,
   "2026-12-12": 3,
   "2026-12-13": 4,
-  "2026-12-14": 10
+  "2026-12-14": 11
  },
  "day_news": {
   "2026-12-10": [
@@ -1009,6 +1009,10 @@
    {
     "ar": "ترامب يقول إن الاتفاق بين الهند والولايات المتحدة \"قريب جدًا\" بعد فوز مودي في كندا والاتحاد الأوروبي",
     "score": 1
+   },
+   {
+    "ar": "يظهر الرسم البياني أن الزخم الصعودي لعقود الذهب الآجلة في كومكس لم يتحسن بعد",
+    "score": 1
    }
   ]
  },
@@ -1059,6 +1063,7 @@
   "Kirsten Davies": "",
   "Raja Krishnamoorthi": "محامية وسياسية أمريكية",
   "Gadi Eisenkot": "رئيس وزراء إسرائيل منذ عام 2026",
-  "State Street": ""
+  "State Street": "",
+  "Pick Up": ""
  }
 }
