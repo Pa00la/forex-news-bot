@@ -502,7 +502,6 @@
   "open5:طوكيو:2026-12-15"
  ],
  "titles": [
-  "$300 d.c makeover million nyt reportedly settlement tiktok trump used",
   "attack concern east fresh middle oil pric rebound renew supply",
   "await dollar fed flat investor meet rate trad week",
   "bank england fca market path set through tokenisation tranform wholesale",
@@ -701,7 +700,8 @@
   "again decade gold lows made memory multi near rba reviv sale sell two",
   "citic credit dovish fed financ security strain tilt warsh",
   "aren asset caps goldman management myth sach small take three",
-  "despite dollar edge gold higher pressure"
+  "despite dollar edge gold higher pressure",
+  "expect oil risk supply tread vie war water"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-12": 3,
   "2026-12-13": 4,
   "2026-12-14": 18,
-  "2026-12-15": 7
+  "2026-12-15": 8
  },
  "day_news": {
   "2026-12-11": [
@@ -956,6 +956,10 @@
    },
    {
     "ar": "الذهب يرتفع على الرغم من ضغط الدولار",
+    "score": 2
+   },
+   {
+    "ar": "النفط يتغلب على الماء مع تنافس توقعات العرض مع مخاطر الحرب",
     "score": 2
    }
   ]
