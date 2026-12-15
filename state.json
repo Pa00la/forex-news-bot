@@ -502,8 +502,6 @@
   "now:2026-12-15T02:00:00-05:00|GBP|Unemployment Rate"
  ],
  "titles": [
-  "alaska decad democratic first governor sworn two",
-  "await broadly eurozone fed meet mixed stable treasury yield",
   "dollar fall index provide some stabiliz support treasury yield",
   "2027 cheer ecb eurozone gdp going hold little",
   "day hour kick off street trad wall",
@@ -701,7 +699,9 @@
   "2027 500 end gold hold key ocbc sees slide support target",
   "another china drag economy fall home month pric property slump",
   "china continued disappoint economic economy indicator key nov show weaknes",
-  "bank boe boj bonanza central ecb next roll week"
+  "bank boe boj bonanza central ecb next roll week",
+  "4.6% 4.7% expect ilo oct rate unemployment",
+  "briefly copper defiant gold low one stay touch while year"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-12": 3,
   "2026-12-13": 4,
   "2026-12-14": 18,
-  "2026-12-15": 12
+  "2026-12-15": 14
  },
  "day_news": {
   "2026-12-11": [
@@ -977,6 +977,14 @@
    {
     "ar": "تستمر طفرة البنوك المركزية مع بنك إنجلترا والبنك المركزي الأوروبي وبنك اليابان في الأسبوع المقبل",
     "score": 2
+   },
+   {
+    "ar": "المملكة المتحدة لشهر أكتوبر/تشرين الأول، معدل البطالة حسب منظمة العمل الدولية يبلغ 4.7% مقابل 4.6% المتوقعة",
+    "score": 1
+   },
+   {
+    "ar": "النحاس يلامس أدنى مستوياته خلال عام لفترة وجيزة، بينما يظل الذهب متحديًا",
+    "score": 1
    }
   ]
  },
