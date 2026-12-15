@@ -1,7 +1,5 @@
 {
  "sent": [
-  "pre60:2026-11-18T14:00:00-05:00|USD|FOMC Meeting Minutes",
-  "pre60:2026-11-18T14:00:00-05:00|USD|FOMC Meeting Minutes",
   "pre5:2026-11-18T14:00:00-05:00|USD|FOMC Meeting Minutes",
   "pre60:2026-11-18T14:00:00-05:00|USD|FOMC Meeting Minutes",
   "pre5:2026-11-18T14:00:00-05:00|USD|FOMC Meeting Minutes",
@@ -499,7 +497,9 @@
   "pre60:2026-12-15T08:30:00-05:00|USD|PPI m/m",
   "pre5:2026-12-15T08:30:00-05:00|USD|PPI m/m",
   "pre1:2026-12-15T08:30:00-05:00|USD|PPI m/m",
-  "now:2026-12-15T08:30:00-05:00|USD|PPI m/m"
+  "now:2026-12-15T08:30:00-05:00|USD|PPI m/m",
+  "react:2026-12-15T08:30:00-05:00|USD|PPI m/m",
+  "goldmove:998523:down"
  ],
  "titles": [
   "anthropic cut different kickstart morn rate slow time trump want",
