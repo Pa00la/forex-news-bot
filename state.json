@@ -1,11 +1,5 @@
 {
  "sent": [
-  "now:2026-11-18T10:00:00-05:00|GBP|BOE Gov Bailey Speaks",
-  "snap:2026-11-18:17",
-  "asset:GC=F:2026-11-18",
-  "asset:BZ=F:2026-11-18",
-  "close:eu:2026-11-18",
-  "poll:2026-11-18",
   "pre60:2026-11-18T14:00:00-05:00|USD|FOMC Meeting Minutes",
   "pre60:2026-11-18T14:00:00-05:00|USD|FOMC Meeting Minutes",
   "pre5:2026-11-18T14:00:00-05:00|USD|FOMC Meeting Minutes",
@@ -499,7 +493,13 @@
   "morning:2026-12-15",
   "tip:2026-12-15",
   "snap:2026-12-15:12",
-  "pre60:2026-12-15T08:30:00-05:00|USD|PPI m/m"
+  "pre60:2026-12-15T08:30:00-05:00|USD|PPI m/m",
+  "pre60:2026-12-15T08:30:00-05:00|USD|PPI m/m",
+  "pre5:2026-12-15T08:30:00-05:00|USD|PPI m/m",
+  "pre60:2026-12-15T08:30:00-05:00|USD|PPI m/m",
+  "pre5:2026-12-15T08:30:00-05:00|USD|PPI m/m",
+  "pre1:2026-12-15T08:30:00-05:00|USD|PPI m/m",
+  "now:2026-12-15T08:30:00-05:00|USD|PPI m/m"
  ],
  "titles": [
   "anthropic cut different kickstart morn rate slow time trump want",
