@@ -502,7 +502,6 @@
   "now:2026-12-15T02:00:00-05:00|GBP|Unemployment Rate"
  ],
  "titles": [
-  "dollar fall index provide some stabiliz support treasury yield",
   "2027 cheer ecb eurozone gdp going hold little",
   "day hour kick off street trad wall",
   "fed global influenc likely main meet rate risk sterl tone u.s",
@@ -701,7 +700,8 @@
   "china continued disappoint economic economy indicator key nov show weaknes",
   "bank boe boj bonanza central ecb next roll week",
   "4.6% 4.7% expect ilo oct rate unemployment",
-  "briefly copper defiant gold low one stay touch while year"
+  "briefly copper defiant gold low one stay touch while year",
+  "investor mixed recession signal trade treasury u.s wary yield"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-12": 3,
   "2026-12-13": 4,
   "2026-12-14": 18,
-  "2026-12-15": 14
+  "2026-12-15": 15
  },
  "day_news": {
   "2026-12-11": [
@@ -985,6 +985,10 @@
    {
     "ar": "النحاس يلامس أدنى مستوياته خلال عام لفترة وجيزة، بينما يظل الذهب متحديًا",
     "score": 1
+   },
+   {
+    "ar": "عوائد سندات الخزانة الأمريكية متباينة، والمستثمرون قلقون من إشارات الركود",
+    "score": 4
    }
   ]
  },
