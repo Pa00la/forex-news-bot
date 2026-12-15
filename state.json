@@ -502,7 +502,6 @@
   "tip:2026-12-15"
  ],
  "titles": [
-  "day hour kick off street trad wall",
   "fed global influenc likely main meet rate risk sterl tone u.s",
   "asset based blockchain boe plan regulat set u.k watchdog",
   "anthropic cut different kickstart morn rate slow time trump want",
@@ -701,7 +700,8 @@
   "4.6% 4.7% expect ilo oct rate unemployment",
   "briefly copper defiant gold low one stay touch while year",
   "investor mixed recession signal trade treasury u.s wary yield",
-  "bounce chart day gold much shout slight today"
+  "bounce chart day gold much shout slight today",
+  "await data gold inflation rise u.s"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-12": 3,
   "2026-12-13": 4,
   "2026-12-14": 18,
-  "2026-12-15": 16
+  "2026-12-15": 17
  },
  "day_news": {
   "2026-12-11": [
@@ -993,6 +993,10 @@
    {
     "ar": "الرسم البياني لليوم للذهب: ارتداد طفيف اليوم ولكن ليس هناك الكثير مما يستحق الصراخ",
     "score": 1
+   },
+   {
+    "ar": "الذهب يرتفع قبل بيانات التضخم الأمريكية",
+    "score": 2
    }
   ]
  },
