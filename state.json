@@ -502,7 +502,6 @@
   "open5:طوكيو:2026-12-15"
  ],
  "titles": [
-  "asses fall gold investor monetary outlook policy u.s",
   "blockade disabled hormuz iran run stall talk tanker trying u.s",
   "asian currency digest jobs mixed report trader u.s",
   "fujairah gulf hits hub iran oil struck tanker transfer workaround",
@@ -701,7 +700,8 @@
   "2027 fall gulf iea keep oil quieter recovery scenario stall stock",
   "commandment court laws leav place public requir school supreme ten",
   "almost gold half position rba rein sell stockpile swell tonn",
-  "approve cash company fusion media merger nuclear shareholder strapped trump"
+  "approve cash company fusion media merger nuclear shareholder strapped trump",
+  "again decade gold lows made memory multi near rba reviv sale sell two"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-12": 3,
   "2026-12-13": 4,
   "2026-12-14": 18,
-  "2026-12-15": 4
+  "2026-12-15": 5
  },
  "day_news": {
   "2026-12-11": [
@@ -944,6 +944,10 @@
    },
    {
     "ar": "وافق مساهمو ترامب ميديا على الاندماج مع شركة الاندماج النووي التي تعاني من ضائقة مالية",
+    "score": 1
+   },
+   {
+    "ar": "بنك الاحتياطي الأسترالي يبيع الذهب مرة أخرى، مما يعيد إلى الأذهان عمليتي بيع تم إجراؤهما بالقرب من أدنى مستوياته منذ عدة عقود",
     "score": 1
    }
   ]
