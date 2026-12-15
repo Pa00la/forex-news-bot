@@ -502,7 +502,6 @@
   "close:us:2026-12-15"
  ],
  "titles": [
-  "again fall nasdaq stock u.s",
   "buys china count france gold italy month pass slump through",
   "$3758.40 0.05% comex gold higher settl",
   "0.9% boj growth inflation japan low month pick real slow wage",
@@ -701,7 +700,8 @@
   "2026 dow fear inflation lose nasdaq rise tech",
   "2026 control dow market nasdaq negative seize seller stock turn",
   "decline expect extend futur oil oversupply",
-  "bailout bill deliver farm farmer long loss stability tariff term tired want"
+  "bailout bill deliver farm farmer long loss stability tariff term tired want",
+  "bbc case defamation lawyer month next oath question trump"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-13": 4,
   "2026-12-14": 18,
   "2026-12-15": 20,
-  "2026-12-16": 2
+  "2026-12-16": 3
  },
  "day_news": {
   "2026-12-12": [
@@ -912,6 +912,10 @@
    },
    {
     "ar": "لقد سئم المزارعون من عمليات الإنقاذ وخسائر الرسوم الجمركية، ويريدون مشروع قانون زراعي يوفر الاستقرار على المدى الطويل",
+    "score": 1
+   },
+   {
+    "ar": "محامو بي بي سي يستجوبون ترامب تحت القسم الشهر المقبل في قضية التشهير",
     "score": 1
    }
   ]
