@@ -502,7 +502,6 @@
   "pre60:2026-12-15T02:00:00-05:00|GBP|Unemployment Rate"
  ],
  "titles": [
-  "chief cia end putin rethink u.s ukraine unlikely urge war winter zelenskyy",
   "alaska decad democratic first governor sworn two",
   "await broadly eurozone fed meet mixed stable treasury yield",
   "dollar fall index provide some stabiliz support treasury yield",
@@ -701,7 +700,8 @@
   "expect oil risk supply tread vie war water",
   "2027 500 end gold hold key ocbc sees slide support target",
   "another china drag economy fall home month pric property slump",
-  "china continued disappoint economic economy indicator key nov show weaknes"
+  "china continued disappoint economic economy indicator key nov show weaknes",
+  "bank boe boj bonanza central ecb next roll week"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-12": 3,
   "2026-12-13": 4,
   "2026-12-14": 18,
-  "2026-12-15": 11
+  "2026-12-15": 12
  },
  "day_news": {
   "2026-12-11": [
@@ -973,6 +973,10 @@
    {
     "ar": "يُظهر الاقتصاد الصيني ضعفًا مستمرًا في نوفمبر، حيث كانت المؤشرات الاقتصادية الرئيسية مخيبة للآمال",
     "score": 1
+   },
+   {
+    "ar": "تستمر طفرة البنوك المركزية مع بنك إنجلترا والبنك المركزي الأوروبي وبنك اليابان في الأسبوع المقبل",
+    "score": 2
    }
   ]
  },
