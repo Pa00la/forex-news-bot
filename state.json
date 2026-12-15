@@ -1,6 +1,5 @@
 {
  "sent": [
-  "pre1:2026-11-18T10:00:00-05:00|GBP|BOE Gov Bailey Speaks",
   "now:2026-11-18T10:00:00-05:00|GBP|BOE Gov Bailey Speaks",
   "snap:2026-11-18:17",
   "asset:GC=F:2026-11-18",
@@ -499,7 +498,8 @@
   "open5:لندن:2026-12-15",
   "morning:2026-12-15",
   "tip:2026-12-15",
-  "snap:2026-12-15:12"
+  "snap:2026-12-15:12",
+  "pre60:2026-12-15T08:30:00-05:00|USD|PPI m/m"
  ],
  "titles": [
   "anthropic cut different kickstart morn rate slow time trump want",
