@@ -1,6 +1,5 @@
 {
  "sent": [
-  "top3:2026-11-18",
   "close:us:2026-11-18",
   "open5:سيدني:2026-11-19",
   "pre60:2026-11-18T19:30:00-05:00|AUD|Unemployment Rate",
@@ -499,7 +498,8 @@
   "asset:GC=F:2026-12-15",
   "asset:CL=F:2026-12-15",
   "close:eu:2026-12-15",
-  "poll:2026-12-15"
+  "poll:2026-12-15",
+  "snap:2026-12-15:21"
  ],
  "titles": [
   "brunnermeier ecb inflation manner must return timely",
