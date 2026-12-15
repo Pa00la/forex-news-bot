@@ -1,6 +1,5 @@
 {
  "sent": [
-  "pre60:2026-11-18T14:00:00-05:00|USD|FOMC Meeting Minutes",
   "pre5:2026-11-18T14:00:00-05:00|USD|FOMC Meeting Minutes",
   "pre1:2026-11-18T14:00:00-05:00|USD|FOMC Meeting Minutes",
   "now:2026-11-18T14:00:00-05:00|USD|FOMC Meeting Minutes",
@@ -499,7 +498,8 @@
   "now:2026-12-15T08:30:00-05:00|USD|PPI m/m",
   "react:2026-12-15T08:30:00-05:00|USD|PPI m/m",
   "goldmove:998523:down",
-  "open5:الأمريكي:2026-12-15"
+  "open5:الأمريكي:2026-12-15",
+  "usidx:2026-12-15"
  ],
  "titles": [
   "dollar expect lose steam",
