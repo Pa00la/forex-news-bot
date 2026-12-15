@@ -502,9 +502,6 @@
   "open5:طوكيو:2026-12-15"
  ],
  "titles": [
-  "blockade disabled hormuz iran run stall talk tanker trying u.s",
-  "asian currency digest jobs mixed report trader u.s",
-  "fujairah gulf hits hub iran oil struck tanker transfer workaround",
   "$300 d.c makeover million nyt reportedly settlement tiktok trump used",
   "attack concern east fresh middle oil pric rebound renew supply",
   "await dollar fed flat investor meet rate trad week",
@@ -701,7 +698,10 @@
   "commandment court laws leav place public requir school supreme ten",
   "almost gold half position rba rein sell stockpile swell tonn",
   "approve cash company fusion media merger nuclear shareholder strapped trump",
-  "again decade gold lows made memory multi near rba reviv sale sell two"
+  "again decade gold lows made memory multi near rba reviv sale sell two",
+  "citic credit dovish fed financ security strain tilt warsh",
+  "aren asset caps goldman management myth sach small take three",
+  "despite dollar edge gold higher pressure"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-12": 3,
   "2026-12-13": 4,
   "2026-12-14": 18,
-  "2026-12-15": 5
+  "2026-12-15": 7
  },
  "day_news": {
   "2026-12-11": [
@@ -949,6 +949,14 @@
    {
     "ar": "بنك الاحتياطي الأسترالي يبيع الذهب مرة أخرى، مما يعيد إلى الأذهان عمليتي بيع تم إجراؤهما بالقرب من أدنى مستوياته منذ عدة عقود",
     "score": 1
+   },
+   {
+    "ar": "الشركات ذات القيمة السوقية الصغيرة ليست صغيرة للغاية: جولدمان ساكس لإدارة الأصول تتناول ثلاث خرافات",
+    "score": 1
+   },
+   {
+    "ar": "الذهب يرتفع على الرغم من ضغط الدولار",
+    "score": 2
    }
   ]
  },
