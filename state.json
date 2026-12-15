@@ -1,8 +1,5 @@
 {
  "sent": [
-  "pre60:2026-11-18T10:00:00-05:00|GBP|BOE Gov Bailey Speaks",
-  "pre5:2026-11-18T10:00:00-05:00|GBP|BOE Gov Bailey Speaks",
-  "pre60:2026-11-18T10:00:00-05:00|GBP|BOE Gov Bailey Speaks",
   "pre5:2026-11-18T10:00:00-05:00|GBP|BOE Gov Bailey Speaks",
   "pre1:2026-11-18T10:00:00-05:00|GBP|BOE Gov Bailey Speaks",
   "now:2026-11-18T10:00:00-05:00|GBP|BOE Gov Bailey Speaks",
@@ -499,10 +496,12 @@
   "pre60:2026-12-15T02:00:00-05:00|GBP|Unemployment Rate",
   "pre5:2026-12-15T02:00:00-05:00|GBP|Unemployment Rate",
   "pre1:2026-12-15T02:00:00-05:00|GBP|Unemployment Rate",
-  "now:2026-12-15T02:00:00-05:00|GBP|Unemployment Rate"
+  "now:2026-12-15T02:00:00-05:00|GBP|Unemployment Rate",
+  "open5:لندن:2026-12-15",
+  "morning:2026-12-15",
+  "tip:2026-12-15"
  ],
  "titles": [
-  "2027 cheer ecb eurozone gdp going hold little",
   "day hour kick off street trad wall",
   "fed global influenc likely main meet rate risk sterl tone u.s",
   "asset based blockchain boe plan regulat set u.k watchdog",
@@ -701,7 +700,8 @@
   "bank boe boj bonanza central ecb next roll week",
   "4.6% 4.7% expect ilo oct rate unemployment",
   "briefly copper defiant gold low one stay touch while year",
-  "investor mixed recession signal trade treasury u.s wary yield"
+  "investor mixed recession signal trade treasury u.s wary yield",
+  "bounce chart day gold much shout slight today"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-12": 3,
   "2026-12-13": 4,
   "2026-12-14": 18,
-  "2026-12-15": 15
+  "2026-12-15": 16
  },
  "day_news": {
   "2026-12-11": [
@@ -989,6 +989,10 @@
    {
     "ar": "عوائد سندات الخزانة الأمريكية متباينة، والمستثمرون قلقون من إشارات الركود",
     "score": 4
+   },
+   {
+    "ar": "الرسم البياني لليوم للذهب: ارتداد طفيف اليوم ولكن ليس هناك الكثير مما يستحق الصراخ",
+    "score": 1
    }
   ]
  },
