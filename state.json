@@ -1,6 +1,5 @@
 {
  "sent": [
-  "pre5:2026-11-18T10:00:00-05:00|GBP|BOE Gov Bailey Speaks",
   "pre1:2026-11-18T10:00:00-05:00|GBP|BOE Gov Bailey Speaks",
   "now:2026-11-18T10:00:00-05:00|GBP|BOE Gov Bailey Speaks",
   "snap:2026-11-18:17",
@@ -499,7 +498,8 @@
   "now:2026-12-15T02:00:00-05:00|GBP|Unemployment Rate",
   "open5:لندن:2026-12-15",
   "morning:2026-12-15",
-  "tip:2026-12-15"
+  "tip:2026-12-15",
+  "snap:2026-12-15:12"
  ],
  "titles": [
   "asset based blockchain boe plan regulat set u.k watchdog",
