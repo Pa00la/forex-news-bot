@@ -1,7 +1,5 @@
 {
  "sent": [
-  "tip:2026-11-19",
-  "snap:2026-11-19:12",
   "open5:الأمريكي:2026-11-19",
   "usidx:2026-11-19",
   "snap:2026-11-19:17",
@@ -499,10 +497,11 @@
   "pre5:2026-12-16T02:00:00-05:00|GBP|CPI y/y",
   "pre1:2026-12-16T02:00:00-05:00|GBP|CPI y/y",
   "now:2026-12-16T02:00:00-05:00|GBP|CPI y/y",
-  "open5:لندن:2026-12-16"
+  "open5:لندن:2026-12-16",
+  "morning:2026-12-16",
+  "tip:2026-12-16"
  ],
  "titles": [
-  "against dollar euro keep track weaken",
   "aircraft among began carrier deployed iran member navy report service since suicid u.s war",
   "another china headed may patch relation sticky trade",
   "acros celebrat center honor kennedy moved town trump",
@@ -701,7 +700,8 @@
   "deal does end likely make moscow putin trump urge want war zelenskyy",
   "3.6% inflation rate remain",
   "changed concern inflation little prevail risk tech treasury u.s yield",
-  "come expect fall inflation lower sterl u.k"
+  "come expect fall inflation lower sterl u.k",
+  "bullish early major may nasdaq play prop reversal today trad"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-13": 4,
   "2026-12-14": 18,
   "2026-12-15": 20,
-  "2026-12-16": 12
+  "2026-12-16": 13
  },
  "day_news": {
   "2026-12-12": [
@@ -953,6 +953,10 @@
    {
     "ar": "لم يتغير عائد سندات الخزانة الأمريكية إلا قليلاً مع انتشار مخاطر التضخم والمخاوف التقنية",
     "score": 3
+   },
+   {
+    "ar": "قد يكون هناك انعكاس صعودي كبير في وقت مبكر اليوم في مؤشر ناسداك",
+    "score": 1
    }
   ]
  },
