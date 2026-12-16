@@ -502,7 +502,6 @@
   "pre60:2026-12-16T08:30:00-05:00|USD|Retail Sales m/m"
  ],
  "titles": [
-  "agreed china congres deal firm lawyer non nvidia public told",
   "chairman fed less saying strategy warsh",
   "canada carney election flip liberal lose one seat special two",
   "another dec fed inflation one point raise spring survey worry",
@@ -701,7 +700,8 @@
   "data eurozone fall pmi soft steady treasury u.s yield",
   "$50 2027 bond boom catch guard investor japanese market off oil silver surg surpris",
   "bans china chip despite dron military nvidia order robot u.s",
-  "connect dots earning inflation micron story tell what"
+  "connect dots earning inflation micron story tell what",
+  "danger hammer here howard lutnick market nvidia possible senate set tomorrow"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-13": 4,
   "2026-12-14": 18,
   "2026-12-15": 20,
-  "2026-12-16": 18
+  "2026-12-16": 19
  },
  "day_news": {
   "2026-12-12": [
@@ -977,6 +977,10 @@
    {
     "ar": "ربط النقاط: ما الذي يمكن أن تخبرنا به أرباح ميكرون عن قصة التضخم؟",
     "score": 1
+   },
+   {
+    "ar": "من المقرر أن يناقش مجلس الشيوخ هوارد لوتنيك (وزير التجارة الأمريكي) بشأن شركة Nvidia غدًا. وهنا الخطر المحتمل على الأسواق.",
+    "score": 4
    }
   ]
  },
@@ -1031,6 +1035,7 @@
   "Pick Up": "",
   "Southeast Asia": "",
   "Trump Media": "",
-  "Farm Bill": ""
+  "Farm Bill": "",
+  "The Senate": ""
  }
 }
