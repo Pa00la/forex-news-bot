@@ -502,9 +502,6 @@
   "now:2026-12-16T16:45:00-05:00|NZD|GDP q/q"
  ],
  "titles": [
-  "2018 bill congres eyes farm first passage since",
-  "2028 alexandria cortez ocasio run senate",
-  "bessent depression economic iran pressure ratchet u.s",
   "ban congressional democrat pass power race republican stock take trad",
   "ambition aoc bet hold house puts run safer senate white",
   "cheung communication director house step steven white",
@@ -701,11 +698,13 @@
   "chip hope nasdaq rise",
   "0.1% expect industrial nov production",
   "0.7% busines expect inventory oct",
-  "bill democrat jeffry laying plan regulate releas right technology"
+  "bill democrat jeffry laying plan regulate releas right technology",
+  "bank big debank end jpmorgan official other prob signal trump",
+  "against carroll court jean judgement review supreme trump",
+  "0.3% estimate gdp grow half just rbnz revised zealand zero"
  ],
  "daily": {},
  "news_count": {
-  "2026-12-07": 21,
   "2026-12-08": 29,
   "2026-12-09": 29,
   "2026-12-10": 28,
@@ -714,23 +713,10 @@
   "2026-12-13": 4,
   "2026-12-14": 18,
   "2026-12-15": 20,
-  "2026-12-16": 19
+  "2026-12-16": 19,
+  "2026-12-17": 3
  },
  "day_news": {
-  "2026-12-12": [
-   {
-    "ar": "المحكمة العليا تنظر في النزاع حول المدعين العامين المعينين من قبل ترامب في نيويورك، نيفادا",
-    "score": 1
-   },
-   {
-    "ar": "تستدعي الصين جنرال موتورز وشركات صناعة السيارات الأمريكية الأخرى بشأن مشروع قانون أمن المركبات المتصلة",
-    "score": 1
-   },
-   {
-    "ar": "أظهر استطلاع لـ CNBC أن معدل موافقة ترامب على التضخم وصل إلى أدنى مستوى جديد على الإطلاق",
-    "score": 2
-   }
-  ],
   "2026-12-13": [
    {
     "ar": "قاضٍ يوقف مشروع ترامب لإعادة إنشاء ملعب الغولف في واشنطن العاصمة، في أحدث انتكاسة لمشروع الرئيس لتجديد واشنطن",
@@ -982,6 +968,20 @@
     "ar": "من المقرر أن يناقش مجلس الشيوخ هوارد لوتنيك (وزير التجارة الأمريكي) بشأن شركة Nvidia غدًا. وهنا الخطر المحتمل على الأسواق.",
     "score": 4
    }
+  ],
+  "2026-12-17": [
+   {
+    "ar": "يشير مسؤولو ترامب إلى نهاية تحقيقات تفكيك البنوك في بنك جيه بي مورجان والبنوك الكبرى الأخرى",
+    "score": 1
+   },
+   {
+    "ar": "المحكمة العليا الأمريكية تعيد النظر في حكم إي جان كارول ضد ترامب",
+    "score": 1
+   },
+   {
+    "ar": "نما الناتج المحلي الإجمالي لنيوزيلندا في الربع الثالث بنسبة 0.3٪ فقط، أي نصف تقديرات بنك الاحتياطي النيوزيلندي، حيث تم تعديل الربع الثاني إلى الصفر",
+    "score": 1
+   }
   ]
  },
  "roles": {
@@ -1036,6 +1036,7 @@
   "Southeast Asia": "",
   "Trump Media": "",
   "Farm Bill": "",
-  "The Senate": ""
+  "The Senate": "",
+  "Jean Carroll": ""
  }
 }
