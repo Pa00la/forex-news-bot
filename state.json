@@ -1,8 +1,5 @@
 {
  "sent": [
-  "open5:طوكيو:2026-11-20",
-  "friday:2026-11-20",
-  "open5:لندن:2026-11-20",
   "tip:2026-11-20",
   "snap:2026-11-20:12",
   "open5:الأمريكي:2026-11-20",
@@ -499,12 +496,12 @@
   "now:2026-12-16T08:30:00-05:00|USD|Retail Sales m/m",
   "react:2026-12-16T08:30:00-05:00|USD|Retail Sales m/m",
   "open5:الأمريكي:2026-12-16",
-  "usidx:2026-12-16"
+  "usidx:2026-12-16",
+  "snap:2026-12-16:17",
+  "asset:GC=F:2026-12-16",
+  "asset:CL=F:2026-12-16"
  ],
  "titles": [
-  "canada carney election flip liberal lose one seat special two",
-  "another dec fed inflation one point raise spring survey worry",
-  "beat china energy enough greater historic just russia security step took toward u.s",
   "119.4b 120.3b balance expect oct trade",
   "2018 bill congres eyes farm first passage since",
   "2028 alexandria cortez ocasio run senate",
@@ -701,7 +698,10 @@
   "bans china chip despite dron military nvidia order robot u.s",
   "connect dots earning inflation micron story tell what",
   "danger hammer here howard lutnick market nvidia possible senate set tomorrow",
-  "index linked stock treasury"
+  "index linked stock treasury",
+  "chip hope nasdaq rise",
+  "0.1% expect industrial nov production",
+  "0.7% busines expect inventory oct"
  ],
  "daily": {},
  "news_count": {
