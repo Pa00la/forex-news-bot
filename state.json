@@ -502,7 +502,6 @@
   "tip:2026-12-16"
  ],
  "titles": [
-  "aircraft among began carrier deployed iran member navy report service since suicid u.s war",
   "another china headed may patch relation sticky trade",
   "acros celebrat center honor kennedy moved town trump",
   "case discuss election expert law registration scotu voter",
@@ -701,7 +700,8 @@
   "3.6% inflation rate remain",
   "changed concern inflation little prevail risk tech treasury u.s yield",
   "come expect fall inflation lower sterl u.k",
-  "bullish early major may nasdaq play prop reversal today trad"
+  "bullish early major may nasdaq play prop reversal today trad",
+  "bund data dollar euro german hits low lower month pmi pull ten year yield"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-13": 4,
   "2026-12-14": 18,
   "2026-12-15": 20,
-  "2026-12-16": 13
+  "2026-12-16": 14
  },
  "day_news": {
   "2026-12-12": [
@@ -957,6 +957,10 @@
    {
     "ar": "قد يكون هناك انعكاس صعودي كبير في وقت مبكر اليوم في مؤشر ناسداك",
     "score": 1
+   },
+   {
+    "ar": "عائد السندات الألمانية لعشر سنوات ينخفض، واليورو يسجل أدنى مستوى في 21 شهرًا مقابل الدولار بعد بيانات مؤشر مديري المشتريات الألماني",
+    "score": 3
    }
   ]
  },
