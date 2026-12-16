@@ -1,6 +1,5 @@
 {
  "sent": [
-  "open5:الأمريكي:2026-11-19",
   "usidx:2026-11-19",
   "snap:2026-11-19:17",
   "asset:GC=F:2026-11-19",
@@ -499,11 +498,10 @@
   "now:2026-12-16T02:00:00-05:00|GBP|CPI y/y",
   "open5:لندن:2026-12-16",
   "morning:2026-12-16",
-  "tip:2026-12-16"
+  "tip:2026-12-16",
+  "snap:2026-12-16:12"
  ],
  "titles": [
-  "acros celebrat center honor kennedy moved town trump",
-  "case discuss election expert law registration scotu voter",
   "futur nasdaq rise steady trade",
   "behind closed debate door fed kevin open peterson want warsh",
   "agreed china congres deal firm lawyer non nvidia public told",
@@ -701,7 +699,9 @@
   "come expect fall inflation lower sterl u.k",
   "bullish early major may nasdaq play prop reversal today trad",
   "bund data dollar euro german hits low lower month pmi pull ten year yield",
-  "52.1 54.6 dec expect flash germany manufactur pmi"
+  "52.1 54.6 dec expect flash germany manufactur pmi",
+  "data eurozone fall pmi soft steady treasury u.s yield",
+  "$50 2027 bond boom catch guard investor japanese market off oil silver surg surpris"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-13": 4,
   "2026-12-14": 18,
   "2026-12-15": 20,
-  "2026-12-16": 14
+  "2026-12-16": 16
  },
  "day_news": {
   "2026-12-12": [
@@ -961,6 +961,14 @@
    {
     "ar": "عائد السندات الألمانية لعشر سنوات ينخفض، واليورو يسجل أدنى مستوى في 21 شهرًا مقابل الدولار بعد بيانات مؤشر مديري المشتريات الألماني",
     "score": 3
+   },
+   {
+    "ar": "عائدات سندات الخزانة الأمريكية ثابتة، وانخفاض عائدات منطقة اليورو بعد بيانات مؤشر مديري المشتريات الضعيفة",
+    "score": 3
+   },
+   {
+    "ar": "مفاجآت السوق في 2027 قد تفاجئ المستثمرين: سعر النفط 50 دولارًا، وارتفاع الفضة، وطفرة السندات اليابانية",
+    "score": 1
    }
   ]
  },
