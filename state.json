@@ -502,7 +502,6 @@
   "snap:2026-12-16:12"
  ],
  "titles": [
-  "behind closed debate door fed kevin open peterson want warsh",
   "agreed china congres deal firm lawyer non nvidia public told",
   "chairman fed less saying strategy warsh",
   "canada carney election flip liberal lose one seat special two",
@@ -701,7 +700,8 @@
   "52.1 54.6 dec expect flash germany manufactur pmi",
   "data eurozone fall pmi soft steady treasury u.s yield",
   "$50 2027 bond boom catch guard investor japanese market off oil silver surg surpris",
-  "bans china chip despite dron military nvidia order robot u.s"
+  "bans china chip despite dron military nvidia order robot u.s",
+  "connect dots earning inflation micron story tell what"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-13": 4,
   "2026-12-14": 18,
   "2026-12-15": 20,
-  "2026-12-16": 17
+  "2026-12-16": 18
  },
  "day_news": {
   "2026-12-12": [
@@ -972,6 +972,10 @@
    },
    {
     "ar": "الجيش الصيني يطلب شراء شرائح Nvidia AI للروبوتات والطائرات بدون طيار على الرغم من الحظر الأمريكي",
+    "score": 1
+   },
+   {
+    "ar": "ربط النقاط: ما الذي يمكن أن تخبرنا به أرباح ميكرون عن قصة التضخم؟",
     "score": 1
    }
   ]
