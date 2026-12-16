@@ -1,6 +1,5 @@
 {
  "sent": [
-  "open5:طوكيو:2026-11-19",
   "pre60:2026-11-18T19:30:00-05:00|AUD|Unemployment Rate",
   "pre5:2026-11-18T19:30:00-05:00|AUD|Unemployment Rate",
   "pre60:2026-11-18T19:30:00-05:00|AUD|Unemployment Rate",
@@ -499,7 +498,8 @@
   "snap:2026-12-15:21",
   "top3:2026-12-15",
   "close:us:2026-12-15",
-  "open5:سيدني:2026-12-16"
+  "open5:سيدني:2026-12-16",
+  "open5:طوكيو:2026-12-16"
  ],
  "titles": [
   "buys china count france gold italy month pass slump through",
