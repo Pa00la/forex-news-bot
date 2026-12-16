@@ -502,7 +502,6 @@
   "now:2026-12-16T02:00:00-05:00|GBP|CPI y/y"
  ],
  "titles": [
-  "fall likely market oil remain vulnerable",
   "2027 august bring busines condition cut first forward goldman rba slump",
   "against dollar euro keep track weaken",
   "aircraft among began carrier deployed iran member navy report service since suicid u.s war",
@@ -701,7 +700,8 @@
   "bofa flip fund gold manager now record share show survey undervalued",
   "agreed china chip cooperate detail miss trump",
   "deal does end likely make moscow putin trump urge want war zelenskyy",
-  "3.6% inflation rate remain"
+  "3.6% inflation rate remain",
+  "changed concern inflation little prevail risk tech treasury u.s yield"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-13": 4,
   "2026-12-14": 18,
   "2026-12-15": 20,
-  "2026-12-16": 11
+  "2026-12-16": 12
  },
  "day_news": {
   "2026-12-12": [
@@ -949,6 +949,10 @@
    {
     "ar": "معدل التضخم في المملكة المتحدة يظل عند 3.6%",
     "score": 1
+   },
+   {
+    "ar": "لم يتغير عائد سندات الخزانة الأمريكية إلا قليلاً مع انتشار مخاطر التضخم والمخاوف التقنية",
+    "score": 3
    }
   ]
  },
