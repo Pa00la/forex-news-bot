@@ -1,6 +1,5 @@
 {
  "sent": [
-  "open5:الأمريكي:2026-11-20",
   "usidx:2026-11-20",
   "snap:2026-11-20:17",
   "asset:GC=F:2026-11-20",
@@ -499,7 +498,8 @@
   "asset:GC=F:2026-12-16",
   "asset:CL=F:2026-12-16",
   "close:eu:2026-12-16",
-  "poll:2026-12-16"
+  "poll:2026-12-16",
+  "snap:2026-12-16:21"
  ],
  "titles": [
   "2018 bill congres eyes farm first passage since",
