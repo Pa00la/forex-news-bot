@@ -502,7 +502,6 @@
   "open5:طوكيو:2026-12-16"
  ],
  "titles": [
-  "bars citi client cyber gold jpmorgan outag paper push",
   "110 bottom dollar garner gold index silver strategist tops until won",
   "fall likely market oil remain vulnerable",
   "2027 august bring busines condition cut first forward goldman rba slump",
@@ -701,7 +700,8 @@
   "athlet ban court deny request school sport supreme teen tran washington",
   "asian fall inflation jitter stock worry",
   "bofa flip fund gold manager now record share show survey undervalued",
-  "agreed china chip cooperate detail miss trump"
+  "agreed china chip cooperate detail miss trump",
+  "deal does end likely make moscow putin trump urge want war zelenskyy"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-13": 4,
   "2026-12-14": 18,
   "2026-12-15": 20,
-  "2026-12-16": 9
+  "2026-12-16": 10
  },
  "day_news": {
   "2026-12-12": [
@@ -941,6 +941,10 @@
    {
     "ar": "تقول الصين إن ترامب وشي جين بينغ اتفقا على التعاون في مجال الرقاقات، لكن التفاصيل غير موجودة",
     "score": 2
+   },
+   {
+    "ar": "ترامب يقول \"بوتين يريد إبرام اتفاق\"، لكن من غير المرجح أن يفعل زيلينسكي ذلك، حيث تحث الاتحاد الأوروبي موسكو على إنهاء الحرب",
+    "score": 4
    }
   ]
  },
