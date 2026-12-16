@@ -502,7 +502,6 @@
   "now:2026-12-16T16:45:00-05:00|NZD|GDP q/q"
  ],
  "titles": [
-  "ban congressional democrat pass power race republican stock take trad",
   "ambition aoc bet hold house puts run safer senate white",
   "cheung communication director house step steven white",
   "avoid away congres days government loom scrambl shutdown",
@@ -701,7 +700,8 @@
   "bill democrat jeffry laying plan regulate releas right technology",
   "bank big debank end jpmorgan official other prob signal trump",
   "against carroll court jean judgement review supreme trump",
-  "0.3% estimate gdp grow half just rbnz revised zealand zero"
+  "0.3% estimate gdp grow half just rbnz revised zealand zero",
+  "agency center congres hear know lutnick may powerful you"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-14": 18,
   "2026-12-15": 20,
   "2026-12-16": 19,
-  "2026-12-17": 3
+  "2026-12-17": 4
  },
  "day_news": {
   "2026-12-13": [
@@ -981,6 +981,10 @@
    {
     "ar": "نما الناتج المحلي الإجمالي لنيوزيلندا في الربع الثالث بنسبة 0.3٪ فقط، أي نصف تقديرات بنك الاحتياطي النيوزيلندي، حيث تم تعديل الربع الثاني إلى الصفر",
     "score": 1
+   },
+   {
+    "ar": "في مركز جلسة لوتنيك (وزير التجارة الأمريكي) في الكونجرس توجد وكالة قوية ربما لا تعرف عنها شيئًا",
+    "score": 2
    }
   ]
  },
