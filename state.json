@@ -1,7 +1,5 @@
 {
  "sent": [
-  "close:us:2026-11-19",
-  "open5:سيدني:2026-11-20",
   "open5:طوكيو:2026-11-20",
   "friday:2026-11-20",
   "open5:لندن:2026-11-20",
@@ -499,10 +497,11 @@
   "pre5:2026-12-16T08:30:00-05:00|USD|Retail Sales m/m",
   "pre1:2026-12-16T08:30:00-05:00|USD|Retail Sales m/m",
   "now:2026-12-16T08:30:00-05:00|USD|Retail Sales m/m",
-  "react:2026-12-16T08:30:00-05:00|USD|Retail Sales m/m"
+  "react:2026-12-16T08:30:00-05:00|USD|Retail Sales m/m",
+  "open5:الأمريكي:2026-12-16",
+  "usidx:2026-12-16"
  ],
  "titles": [
-  "chairman fed less saying strategy warsh",
   "canada carney election flip liberal lose one seat special two",
   "another dec fed inflation one point raise spring survey worry",
   "beat china energy enough greater historic just russia security step took toward u.s",
@@ -701,7 +700,8 @@
   "$50 2027 bond boom catch guard investor japanese market off oil silver surg surpris",
   "bans china chip despite dron military nvidia order robot u.s",
   "connect dots earning inflation micron story tell what",
-  "danger hammer here howard lutnick market nvidia possible senate set tomorrow"
+  "danger hammer here howard lutnick market nvidia possible senate set tomorrow",
+  "index linked stock treasury"
  ],
  "daily": {},
  "news_count": {
