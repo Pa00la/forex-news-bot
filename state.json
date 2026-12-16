@@ -502,7 +502,6 @@
   "open5:طوكيو:2026-12-16"
  ],
  "titles": [
-  "astronaut china diplomacy expand first foreign mission moon next orbit space",
   "aussie dollar loom rba",
   "australian data dollar economy fall show slowed",
   "bars citi client cyber gold jpmorgan outag paper push",
@@ -701,7 +700,8 @@
   "against boj consolidat dollar may meet strengthen yen",
   "against allegation ceo huang jensen nvidia spoke trump",
   "gradual hope market normalization oil steady supply",
-  "athlet ban court deny request school sport supreme teen tran washington"
+  "athlet ban court deny request school sport supreme teen tran washington",
+  "asian fall inflation jitter stock worry"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-13": 4,
   "2026-12-14": 18,
   "2026-12-15": 20,
-  "2026-12-16": 6
+  "2026-12-16": 7
  },
  "day_news": {
   "2026-12-12": [
@@ -928,6 +928,10 @@
    },
    {
     "ar": "النفط مستقر مع آمال السوق في تطبيع العرض تدريجيا",
+    "score": 1
+   },
+   {
+    "ar": "الأسهم الآسيوية تتراجع بسبب توترات الذكاء الاصطناعي ومخاوف التضخم",
     "score": 1
    }
   ]
