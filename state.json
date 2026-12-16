@@ -1,6 +1,5 @@
 {
  "sent": [
-  "usidx:2026-11-19",
   "snap:2026-11-19:17",
   "asset:GC=F:2026-11-19",
   "asset:CL=F:2026-11-19",
@@ -499,7 +498,8 @@
   "open5:لندن:2026-12-16",
   "morning:2026-12-16",
   "tip:2026-12-16",
-  "snap:2026-12-16:12"
+  "snap:2026-12-16:12",
+  "pre60:2026-12-16T08:30:00-05:00|USD|Retail Sales m/m"
  ],
  "titles": [
   "agreed china congres deal firm lawyer non nvidia public told",
