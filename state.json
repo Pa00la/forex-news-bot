@@ -502,7 +502,6 @@
   "open5:طوكيو:2026-12-16"
  ],
  "titles": [
-  "australian data dollar economy fall show slowed",
   "bars citi client cyber gold jpmorgan outag paper push",
   "110 bottom dollar garner gold index silver strategist tops until won",
   "fall likely market oil remain vulnerable",
@@ -701,7 +700,8 @@
   "gradual hope market normalization oil steady supply",
   "athlet ban court deny request school sport supreme teen tran washington",
   "asian fall inflation jitter stock worry",
-  "bofa flip fund gold manager now record share show survey undervalued"
+  "bofa flip fund gold manager now record share show survey undervalued",
+  "agreed china chip cooperate detail miss trump"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-13": 4,
   "2026-12-14": 18,
   "2026-12-15": 20,
-  "2026-12-16": 8
+  "2026-12-16": 9
  },
  "day_news": {
   "2026-12-12": [
@@ -937,6 +937,10 @@
    {
     "ar": "مديرو الصناديق يتجهون نحو الذهب: تشير الحصة القياسية الآن إلى أنها مقومة بأقل من قيمتها، حسبما أظهر استطلاع بنك أوف أمريكا",
     "score": 1
+   },
+   {
+    "ar": "تقول الصين إن ترامب وشي جين بينغ اتفقا على التعاون في مجال الرقاقات، لكن التفاصيل غير موجودة",
+    "score": 2
    }
   ]
  },
