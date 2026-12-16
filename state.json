@@ -1,6 +1,5 @@
 {
  "sent": [
-  "close:us:2026-11-20",
   "tip:2026-11-21",
   "tip:2026-11-22",
   "open5:سيدني:2026-11-23",
@@ -499,7 +498,8 @@
   "pre60:2026-12-16T16:45:00-05:00|NZD|GDP q/q",
   "pre5:2026-12-16T16:45:00-05:00|NZD|GDP q/q",
   "pre1:2026-12-16T16:45:00-05:00|NZD|GDP q/q",
-  "now:2026-12-16T16:45:00-05:00|NZD|GDP q/q"
+  "now:2026-12-16T16:45:00-05:00|NZD|GDP q/q",
+  "open5:سيدني:2026-12-17"
  ],
  "titles": [
   "ambition aoc bet hold house puts run safer senate white",
