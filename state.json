@@ -502,7 +502,6 @@
   "now:2026-12-16T19:30:00-05:00|AUD|Unemployment Rate"
  ],
  "titles": [
-  "aid government halt loom pentagon ready shutdown signal ukraine",
   "0.09% 99.43 dollar index rise wsj",
   "bigger china hide huang jensen race shift spotlight tech u.s",
   "alert burn hit hormuz houthi oil reported riyadh strike tanker tower",
@@ -701,7 +700,8 @@
   "bank central end europe fed follow major poised raise rate year",
   "$5.25 11% anthropic billion bond centre data help interest near pay yield",
   "appear oil overdone recent rise sell",
-  "gold likely rebound rise technical"
+  "gold likely rebound rise technical",
+  "amazon join microsoft pact safety trump voluntary"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-14": 18,
   "2026-12-15": 20,
   "2026-12-16": 19,
-  "2026-12-17": 13
+  "2026-12-17": 14
  },
  "day_news": {
   "2026-12-13": [
@@ -1020,6 +1020,10 @@
    },
    {
     "ar": "الذهب يرتفع في انتعاش فني محتمل",
+    "score": 1
+   },
+   {
+    "ar": "مايكروسوفت وأمازون تنضمان إلى ميثاق ترامب الطوعي لسلامة الذكاء الاصطناعي",
     "score": 1
    }
   ]
