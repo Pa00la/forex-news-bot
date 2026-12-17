@@ -502,7 +502,6 @@
   "now:2026-12-16T19:30:00-05:00|AUD|Unemployment Rate"
  ],
  "titles": [
-  "anxiou await chart decision federal interest investor rate reserve show these why",
   "charg china chip company doj none nvidia people smuggl them work",
   "administration agency document head internal post respond trump usaid",
   "aid government halt loom pentagon ready shutdown signal ukraine",
@@ -701,7 +700,8 @@
   "broken capital chase debank jpmorgan laws one pirro slam trump",
   "300 back china csi five moved started steady stock time where",
   "admitted boss congres encounter foreigner huang member nvidia sexual",
-  "bank central end europe fed follow major poised raise rate year"
+  "bank central end europe fed follow major poised raise rate year",
+  "$5.25 11% anthropic billion bond centre data help interest near pay yield"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-14": 18,
   "2026-12-15": 20,
   "2026-12-16": 19,
-  "2026-12-17": 10
+  "2026-12-17": 11
  },
  "day_news": {
   "2026-12-13": [
@@ -1009,6 +1009,10 @@
    {
     "ar": "وتستعد البنوك المركزية الكبرى في أوروبا لاتباع بنك الاحتياطي الفيدرالي برفع أسعار الفائدة في نهاية العام",
     "score": 2
+   },
+   {
+    "ar": "Anthropic للمساعدة في دفع الفائدة على سندات مركز البيانات بقيمة 5.25 مليار دولار مع اقتراب العائد من 11٪",
+    "score": 1
    }
   ]
  },
