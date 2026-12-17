@@ -502,7 +502,6 @@
   "now:2026-12-16T19:30:00-05:00|AUD|Unemployment Rate"
  ],
  "titles": [
-  "alert burn hit hormuz houthi oil reported riyadh strike tanker tower",
   "api attack bigger build expect gulf keep oil show supported",
   "any await country demand fed lowest rate trump verdict",
   "0.6% 0.7% china cpi expect nov prior",
@@ -701,7 +700,8 @@
   "gold likely rebound rise technical",
   "amazon join microsoft pact safety trump voluntary",
   "$1.2 billion cable china chip hardware reached smuggled warned",
-  "break encryption fear gold may renewed source support"
+  "break encryption fear gold may renewed source support",
+  "boe ecb europe focus fund german meeting plan rise treasury u.s yield"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-14": 18,
   "2026-12-15": 20,
   "2026-12-16": 19,
-  "2026-12-17": 16
+  "2026-12-17": 17
  },
  "day_news": {
   "2026-12-13": [
@@ -1033,6 +1033,10 @@
    {
     "ar": "قد يكون للذهب مصدر دعم متجدد: الخوف من أن الذكاء الاصطناعي قد يخترق التشفير",
     "score": 1
+   },
+   {
+    "ar": "ارتفاع عوائد سندات الخزانة الأمريكية؛ أوروبا تركز على خطط التمويل الألمانية واجتماعات بنك إنجلترا والبنك المركزي الأوروبي",
+    "score": 3
    }
   ]
  },
