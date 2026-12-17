@@ -502,7 +502,6 @@
   "snap:2026-12-17:12"
  ],
  "titles": [
-  "agency bring charg china chip diversion executiv linked megaspeed reportedly spy u.s",
   "expect forecast morgan oil stanley surplu trim",
   "away change era here israel netanyahu one post vote what",
   "attend david dimon house jamie meet security solomon white",
@@ -701,7 +700,8 @@
   "commerce lutnick secretary senate testify u.s",
   "air bill congres pass safety",
   "await boe ecb european market open pick rally risk sentiment stock",
-  "bill college face senate sport u.s"
+  "bill college face senate sport u.s",
+  "bargain fail fed inflation investment think those who"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-14": 18,
   "2026-12-15": 20,
   "2026-12-16": 19,
-  "2026-12-17": 19
+  "2026-12-17": 20
  },
  "day_news": {
   "2026-12-13": [
@@ -1045,6 +1045,10 @@
    {
     "ar": "مشروع قانون الرياضة الجامعية أمام مجلس الشيوخ الأمريكي",
     "score": 3
+   },
+   {
+    "ar": "الصفقة الاستثمارية لأولئك الذين يعتقدون أن بنك الاحتياطي الفيدرالي سوف يفشل في مواجهة التضخم",
+    "score": 2
    }
   ]
  },
