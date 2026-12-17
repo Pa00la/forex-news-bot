@@ -1,6 +1,5 @@
 {
  "sent": [
-  "pre60:2026-11-24T19:30:00-05:00|AUD|CPI m/m",
   "pre5:2026-11-24T19:30:00-05:00|AUD|CPI m/m",
   "pre1:2026-11-24T19:30:00-05:00|AUD|CPI m/m",
   "now:2026-11-24T19:30:00-05:00|AUD|CPI m/m",
@@ -499,7 +498,8 @@
   "snap:2026-12-17:17",
   "asset:GC=F:2026-12-17",
   "asset:CL=F:2026-12-17",
-  "close:eu:2026-12-17"
+  "close:eu:2026-12-17",
+  "poll:2026-12-17"
  ],
  "titles": [
   "3.49m 3.65m exist expect home nov sale",
