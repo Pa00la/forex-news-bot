@@ -1,11 +1,5 @@
 {
  "sent": [
-  "asset:GC=F:2026-11-24",
-  "asset:CL=F:2026-11-24",
-  "close:eu:2026-11-24",
-  "poll:2026-11-24",
-  "snap:2026-11-24:21",
-  "top3:2026-11-24",
   "close:us:2026-11-24",
   "open5:سيدني:2026-11-25",
   "pre60:2026-11-24T19:30:00-05:00|AUD|CPI m/m",
@@ -499,7 +493,13 @@
   "pre60:2026-12-17T08:15:00-05:00|EUR|Main Refinancing Rate",
   "pre5:2026-12-17T08:15:00-05:00|EUR|Main Refinancing Rate",
   "pre1:2026-12-17T08:15:00-05:00|EUR|Main Refinancing Rate",
-  "now:2026-12-17T08:15:00-05:00|EUR|Main Refinancing Rate"
+  "now:2026-12-17T08:15:00-05:00|EUR|Main Refinancing Rate",
+  "pre60:2026-12-17T08:45:00-05:00|EUR|ECB Press Conference",
+  "pre5:2026-12-17T08:45:00-05:00|EUR|ECB Press Conference",
+  "pre60:2026-12-17T08:45:00-05:00|EUR|ECB Press Conference",
+  "pre5:2026-12-17T08:45:00-05:00|EUR|ECB Press Conference",
+  "pre1:2026-12-17T08:45:00-05:00|EUR|ECB Press Conference",
+  "now:2026-12-17T08:45:00-05:00|EUR|ECB Press Conference"
  ],
  "titles": [
   "bids congres farewell former house nancy pelosi speaker speech",
