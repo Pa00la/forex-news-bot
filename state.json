@@ -502,7 +502,6 @@
   "open5:طوكيو:2026-12-17"
  ],
  "titles": [
-  "ceo charged china chinese conspiracy divert nvidia tech",
   "0.5% china cpi factory hot inflation keep oil preview pric seen slipp toward",
   "await decision fed lead rebound rise software stock tech",
   "anxiou await chart decision federal interest investor rate reserve show these why",
@@ -701,7 +700,8 @@
   "censure cuellar facing henry house may now pardoned rep trump who",
   "english federal form lawsuit led only order registration trump voter",
   "attack circa draw fear higher oil settl stock surplu tanker trump",
-  "broken capital chase debank jpmorgan laws one pirro slam trump"
+  "broken capital chase debank jpmorgan laws one pirro slam trump",
+  "300 back china csi five moved started steady stock time where"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-14": 18,
   "2026-12-15": 20,
   "2026-12-16": 19,
-  "2026-12-17": 7
+  "2026-12-17": 8
  },
  "day_news": {
   "2026-12-13": [
@@ -996,6 +996,10 @@
    },
    {
     "ar": "ينتقد بيرو جي بي مورغان تشيس وكابيتال وان بسبب إفلاس ترامب، لكنه يقول إنه لم يتم انتهاك أي قوانين",
+    "score": 1
+   },
+   {
+    "ar": "تحركت الصين خمس مرات لتثبيت مخزوناتها. لقد عاد CSI 300 من حيث بدأ",
     "score": 1
    }
   ]
