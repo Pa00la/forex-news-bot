@@ -502,9 +502,6 @@
   "now:2026-12-17T08:45:00-05:00|EUR|ECB Press Conference"
  ],
  "titles": [
-  "bids congres farewell former house nancy pelosi speaker speech",
-  "between boe expect fed raise rate sterl torn",
-  "dollar european fed hold investinglive jitter linger loom session steady tech wrap",
   "again defy fed liesman rate set trump warsh",
   "2026 bank canada dec decision full rate statement",
   "3.49m 3.65m exist expect home nov sale",
@@ -701,7 +698,10 @@
   "bank central four navigate prop trader volatility ways",
   "2026 between chancellor cpi dec exchange governor inflation letter regard",
   "bill congres epstein overrid trump veto vote",
-  "against bank england expect hold interest rate"
+  "against bank england expect hold interest rate",
+  "181k 195k claim current estimate initial week",
+  "1.191m 1.254m expect hous nov start",
+  "advanced chip defend handl hear his lutnick much nvidia rule senate strong tout"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-14": 18,
   "2026-12-15": 20,
   "2026-12-16": 19,
-  "2026-12-17": 23
+  "2026-12-17": 24
  },
  "day_news": {
   "2026-12-13": [
@@ -1061,6 +1061,10 @@
    {
     "ar": "بنك إنجلترا يبقي أسعار الفائدة عند 4%، مقابل التوقعات",
     "score": 2
+   },
+   {
+    "ar": "يدافع لوتنيك (وزير التجارة الأمريكي) عن تعامله مع شرائح Nvidia المتقدمة في جلسة استماع بمجلس الشيوخ، مروجًا لقواعده \"الأقوى بكثير\"",
+    "score": 3
    }
   ]
  },
