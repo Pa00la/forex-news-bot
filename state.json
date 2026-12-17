@@ -1,6 +1,5 @@
 {
  "sent": [
-  "asset:CL=F:2026-11-23",
   "close:eu:2026-11-23",
   "poll:2026-11-23",
   "snap:2026-11-23:21",
@@ -499,11 +498,10 @@
   "open5:لندن:2026-12-17",
   "morning:2026-12-17",
   "tip:2026-12-17",
-  "snap:2026-12-17:12"
+  "snap:2026-12-17:12",
+  "pre60:2026-12-17T07:00:00-05:00|GBP|Monetary Policy Summary"
  ],
  "titles": [
-  "expect forecast morgan oil stanley surplu trim",
-  "away change era here israel netanyahu one post vote what",
   "attend david dimon house jamie meet security solomon white",
   "board crossed emailed fed hasn line member one reportedly still there trump",
   "all changed eyes fed gold guidance little",
@@ -701,7 +699,9 @@
   "air bill congres pass safety",
   "await boe ecb european market open pick rally risk sentiment stock",
   "bill college face senate sport u.s",
-  "bargain fail fed inflation investment think those who"
+  "bargain fail fed inflation investment think those who",
+  "boe focus guidance hold market preview remain risk split surprise vote",
+  "bank central four navigate prop trader volatility ways"
  ],
  "daily": {},
  "news_count": {
