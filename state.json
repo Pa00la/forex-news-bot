@@ -1,6 +1,5 @@
 {
  "sent": [
-  "asset:GC=F:2026-11-23",
   "asset:CL=F:2026-11-23",
   "close:eu:2026-11-23",
   "poll:2026-11-23",
@@ -499,7 +498,8 @@
   "now:2026-12-16T19:30:00-05:00|AUD|Unemployment Rate",
   "open5:لندن:2026-12-17",
   "morning:2026-12-17",
-  "tip:2026-12-17"
+  "tip:2026-12-17",
+  "snap:2026-12-17:12"
  ],
  "titles": [
   "agency bring charg china chip diversion executiv linked megaspeed reportedly spy u.s",
