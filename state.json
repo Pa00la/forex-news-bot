@@ -502,7 +502,6 @@
   "close:us:2026-12-17"
  ],
  "titles": [
-  "extend higher oil trend",
   "1.6% 3.1% atlanta fall fed fourth gdpnow quarter",
   "2027 fed here inflation interest key know number raise rate these what",
   "avert duel government house proposal senate shutdown tee",
@@ -701,7 +700,8 @@
   "ecb euro firm forecast inflation rais raise rate",
   "ambassador bruce deputy fire follow his official tammy trump turmoil",
   "defense going howard lutnick nice panel senate six takeaway",
-  "optimism rekindl stock surge u.s"
+  "optimism rekindl stock surge u.s",
+  "3.2% deficit food halv inflation nov rise trade zealand"
  ],
  "daily": {},
  "news_count": {
@@ -714,27 +714,9 @@
   "2026-12-15": 20,
   "2026-12-16": 19,
   "2026-12-17": 26,
-  "2026-12-18": 0
+  "2026-12-18": 1
  },
  "day_news": {
-  "2026-12-13": [
-   {
-    "ar": "قاضٍ يوقف مشروع ترامب لإعادة إنشاء ملعب الغولف في واشنطن العاصمة، في أحدث انتكاسة لمشروع الرئيس لتجديد واشنطن",
-    "score": 1
-   },
-   {
-    "ar": "جميع الأنظار تتجه نحو ترامب وشي جين بينغ في قمة مجموعة العشرين في ميامي",
-    "score": 1
-   },
-   {
-    "ar": "إيران تدعي أن ثلاث ناقلات نفط اصطدمت بألغام واشتعلت فيها النيران في مضيق هرمز (ممر شحن النفط الرئيسي في الخليج)",
-    "score": 2
-   },
-   {
-    "ar": "تخشى الأسواق أن تؤدي سياسة بنك الاحتياطي الفيدرالي الأكثر تشدداً إلى إعاقة النمو الاقتصادي. وتُظهر هذه المؤشرات أن ذلك يحدث بالفعل.",
-    "score": 1
-   }
-  ],
   "2026-12-14": [
    {
     "ar": "قد لا يتمكن وورش من بنك الاحتياطي الفيدرالي من تجنب قضية كوك لفترة أطول بكثير",
@@ -1073,6 +1055,12 @@
    {
     "ar": "يقول مسؤول إن ترامب يقيل تامي بروس من منصبها كنائبة لسفير الولايات المتحدة لدى الأمم المتحدة، بعد حالة من الاضطراب",
     "score": 2
+   }
+  ],
+  "2026-12-18": [
+   {
+    "ar": "العجز التجاري النيوزيلندي ينخفض ​​إلى النصف في نوفمبر، لكن تضخم أسعار الغذاء يقفز إلى 3.2%",
+    "score": 1
    }
   ]
  },
