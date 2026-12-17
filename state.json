@@ -502,7 +502,6 @@
   "usidx:2026-12-17"
  ],
  "titles": [
-  "again defy fed liesman rate set trump warsh",
   "2026 bank canada dec decision full rate statement",
   "3.49m 3.65m exist expect home nov sale",
   "0.9% 1.0% 1.1% 2.4% estimate inventory sale wholesale",
@@ -701,7 +700,8 @@
   "against bank england expect hold interest rate",
   "181k 195k claim current estimate initial week",
   "1.191m 1.254m expect hous nov start",
-  "advanced chip defend handl hear his lutnick much nvidia rule senate strong tout"
+  "advanced chip defend handl hear his lutnick much nvidia rule senate strong tout",
+  "bank divided ecb england fed key official one paus question raise split they too"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-14": 18,
   "2026-12-15": 20,
   "2026-12-16": 19,
-  "2026-12-17": 24
+  "2026-12-17": 25
  },
  "day_news": {
   "2026-12-13": [
@@ -1064,6 +1064,10 @@
    },
    {
     "ar": "يدافع لوتنيك (وزير التجارة الأمريكي) عن تعامله مع شرائح Nvidia المتقدمة في جلسة استماع بمجلس الشيوخ، مروجًا لقواعده \"الأقوى بكثير\"",
+    "score": 3
+   },
+   {
+    "ar": "البنك المركزي الأوروبي يرفع أسعار الفائدة، ويتوقف بنك إنجلترا مؤقتًا. لقد انقسموا حول مسألة رئيسية واحدة، كما أن مسؤولي بنك الاحتياطي الفيدرالي منقسمون أيضا.",
     "score": 3
    }
   ]
