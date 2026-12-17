@@ -1,6 +1,5 @@
 {
  "sent": [
-  "open5:لندن:2026-11-24",
   "morning:2026-11-24",
   "tip:2026-11-24",
   "snap:2026-11-24:12",
@@ -499,7 +498,8 @@
   "pre5:2026-12-17T07:00:00-05:00|GBP|Monetary Policy Summary",
   "pre1:2026-12-17T07:00:00-05:00|GBP|Monetary Policy Summary",
   "now:2026-12-17T07:00:00-05:00|GBP|Monetary Policy Summary",
-  "pre60:2026-12-17T08:15:00-05:00|EUR|Main Refinancing Rate"
+  "pre60:2026-12-17T08:15:00-05:00|EUR|Main Refinancing Rate",
+  "pre60:2026-12-17T08:45:00-05:00|EUR|ECB Press Conference"
  ],
  "titles": [
   "bids congres farewell former house nancy pelosi speaker speech",
