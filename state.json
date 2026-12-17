@@ -1,9 +1,5 @@
 {
  "sent": [
-  "open5:لندن:2026-11-23",
-  "tip:2026-11-23",
-  "snap:2026-11-23:12",
-  "morning:2026-11-23",
   "open5:الأمريكي:2026-11-23",
   "usidx:2026-11-23",
   "snap:2026-11-23:17",
@@ -499,7 +495,11 @@
   "pre60:2026-12-16T19:30:00-05:00|AUD|Unemployment Rate",
   "open5:طوكيو:2026-12-17",
   "pre60:2026-12-16T19:30:00-05:00|AUD|Unemployment Rate",
-  "pre5:2026-12-16T19:30:00-05:00|AUD|Unemployment Rate"
+  "pre5:2026-12-16T19:30:00-05:00|AUD|Unemployment Rate",
+  "pre60:2026-12-16T19:30:00-05:00|AUD|Unemployment Rate",
+  "pre5:2026-12-16T19:30:00-05:00|AUD|Unemployment Rate",
+  "pre1:2026-12-16T19:30:00-05:00|AUD|Unemployment Rate",
+  "now:2026-12-16T19:30:00-05:00|AUD|Unemployment Rate"
  ],
  "titles": [
   "anxiou await chart decision federal interest investor rate reserve show these why",
