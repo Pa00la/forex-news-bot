@@ -1,8 +1,5 @@
 {
  "sent": [
-  "pre60:2026-11-24T19:30:00-05:00|AUD|CPI m/m",
-  "open5:طوكيو:2026-11-25",
-  "pre60:2026-11-24T19:30:00-05:00|AUD|CPI m/m",
   "pre5:2026-11-24T19:30:00-05:00|AUD|CPI m/m",
   "pre60:2026-11-24T19:30:00-05:00|AUD|CPI m/m",
   "pre5:2026-11-24T19:30:00-05:00|AUD|CPI m/m",
@@ -499,7 +496,10 @@
   "pre1:2026-12-17T08:45:00-05:00|EUR|ECB Press Conference",
   "now:2026-12-17T08:45:00-05:00|EUR|ECB Press Conference",
   "open5:الأمريكي:2026-12-17",
-  "usidx:2026-12-17"
+  "usidx:2026-12-17",
+  "snap:2026-12-17:17",
+  "asset:GC=F:2026-12-17",
+  "asset:CL=F:2026-12-17"
  ],
  "titles": [
   "2026 bank canada dec decision full rate statement",
