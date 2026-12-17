@@ -1,6 +1,5 @@
 {
  "sent": [
-  "open5:طوكيو:2026-11-24",
   "open5:لندن:2026-11-24",
   "morning:2026-11-24",
   "tip:2026-11-24",
@@ -499,12 +498,10 @@
   "pre60:2026-12-17T07:00:00-05:00|GBP|Monetary Policy Summary",
   "pre5:2026-12-17T07:00:00-05:00|GBP|Monetary Policy Summary",
   "pre1:2026-12-17T07:00:00-05:00|GBP|Monetary Policy Summary",
-  "now:2026-12-17T07:00:00-05:00|GBP|Monetary Policy Summary"
+  "now:2026-12-17T07:00:00-05:00|GBP|Monetary Policy Summary",
+  "pre60:2026-12-17T08:15:00-05:00|EUR|Main Refinancing Rate"
  ],
  "titles": [
-  "attend david dimon house jamie meet security solomon white",
-  "board crossed emailed fed hasn line member one reportedly still there trump",
-  "all changed eyes fed gold guidance little",
   "bids congres farewell former house nancy pelosi speaker speech",
   "between boe expect fed raise rate sterl torn",
   "dollar european fed hold investinglive jitter linger loom session steady tech wrap",
@@ -701,7 +698,10 @@
   "bill college face senate sport u.s",
   "bargain fail fed inflation investment think those who",
   "boe focus guidance hold market preview remain risk split surprise vote",
-  "bank central four navigate prop trader volatility ways"
+  "bank central four navigate prop trader volatility ways",
+  "2026 between chancellor cpi dec exchange governor inflation letter regard",
+  "bill congres epstein overrid trump veto vote",
+  "against bank england expect hold interest rate"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-14": 18,
   "2026-12-15": 20,
   "2026-12-16": 19,
-  "2026-12-17": 20
+  "2026-12-17": 23
  },
  "day_news": {
   "2026-12-13": [
@@ -1048,6 +1048,18 @@
    },
    {
     "ar": "الصفقة الاستثمارية لأولئك الذين يعتقدون أن بنك الاحتياطي الفيدرالي سوف يفشل في مواجهة التضخم",
+    "score": 2
+   },
+   {
+    "ar": "تبادل الرسائل بين المحافظ ووزير المالية بشأن التضخم في مؤشر أسعار المستهلك - ديسمبر 2026",
+    "score": 2
+   },
+   {
+    "ar": "الكونجرس يصوت على تجاوز ترامب بعد أن استخدم حق النقض ضد مشروع قانون إبستين الجديد",
+    "score": 3
+   },
+   {
+    "ar": "بنك إنجلترا يبقي أسعار الفائدة عند 4%، مقابل التوقعات",
     "score": 2
    }
   ]
