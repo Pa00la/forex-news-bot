@@ -502,7 +502,6 @@
   "poll:2026-12-17"
  ],
  "titles": [
-  "3.49m 3.65m exist expect home nov sale",
   "0.9% 1.0% 1.1% 2.4% estimate inventory sale wholesale",
   "call cuts dollar impact limited rate trump",
   "extend higher oil trend",
@@ -701,7 +700,8 @@
   "1.191m 1.254m expect hous nov start",
   "advanced chip defend handl hear his lutnick much nvidia rule senate strong tout",
   "bank divided ecb england fed key official one paus question raise split they too",
-  "ecb euro firm forecast inflation rais raise rate"
+  "ecb euro firm forecast inflation rais raise rate",
+  "ambassador bruce deputy fire follow his official tammy trump turmoil"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-14": 18,
   "2026-12-15": 20,
   "2026-12-16": 19,
-  "2026-12-17": 25
+  "2026-12-17": 26
  },
  "day_news": {
   "2026-12-13": [
@@ -1069,6 +1069,10 @@
    {
     "ar": "البنك المركزي الأوروبي يرفع أسعار الفائدة، ويتوقف بنك إنجلترا مؤقتًا. لقد انقسموا حول مسألة رئيسية واحدة، كما أن مسؤولي بنك الاحتياطي الفيدرالي منقسمون أيضا.",
     "score": 3
+   },
+   {
+    "ar": "يقول مسؤول إن ترامب يقيل تامي بروس من منصبها كنائبة لسفير الولايات المتحدة لدى الأمم المتحدة، بعد حالة من الاضطراب",
+    "score": 2
    }
   ]
  },
@@ -1127,6 +1131,7 @@
   "The Senate": "",
   "Jean Carroll": "",
   "Henry Cuellar": "سياسي ومحامي أمريكي",
-  "Capital One": ""
+  "Capital One": "",
+  "Tammy Bruce": ""
  }
 }
