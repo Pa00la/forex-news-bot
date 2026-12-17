@@ -502,7 +502,6 @@
   "close:us:2026-12-17"
  ],
  "titles": [
-  "1.6% 3.1% atlanta fall fed fourth gdpnow quarter",
   "2027 fed here inflation interest key know number raise rate these what",
   "avert duel government house proposal senate shutdown tee",
   "advance along bill chip congres control defense export key riding trying",
@@ -701,7 +700,8 @@
   "ambassador bruce deputy fire follow his official tammy trump turmoil",
   "defense going howard lutnick nice panel senate six takeaway",
   "optimism rekindl stock surge u.s",
-  "3.2% deficit food halv inflation nov rise trade zealand"
+  "3.2% deficit food halv inflation nov rise trade zealand",
+  "congres held how member much nvidia see stock"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-15": 20,
   "2026-12-16": 19,
   "2026-12-17": 26,
-  "2026-12-18": 1
+  "2026-12-18": 2
  },
  "day_news": {
   "2026-12-14": [
@@ -1061,6 +1061,10 @@
    {
     "ar": "العجز التجاري النيوزيلندي ينخفض ​​إلى النصف في نوفمبر، لكن تضخم أسعار الغذاء يقفز إلى 3.2%",
     "score": 1
+   },
+   {
+    "ar": "تعرف على مقدار أسهم Nvidia التي يحتفظ بها أعضاء الكونجرس",
+    "score": 2
    }
   ]
  },
