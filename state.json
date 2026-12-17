@@ -1,7 +1,5 @@
 {
  "sent": [
-  "open5:سيدني:2026-11-23",
-  "open5:طوكيو:2026-11-23",
   "open5:لندن:2026-11-23",
   "tip:2026-11-23",
   "snap:2026-11-23:12",
@@ -499,11 +497,11 @@
   "now:2026-12-16T16:45:00-05:00|NZD|GDP q/q",
   "open5:سيدني:2026-12-17",
   "pre60:2026-12-16T19:30:00-05:00|AUD|Unemployment Rate",
-  "open5:طوكيو:2026-12-17"
+  "open5:طوكيو:2026-12-17",
+  "pre60:2026-12-16T19:30:00-05:00|AUD|Unemployment Rate",
+  "pre5:2026-12-16T19:30:00-05:00|AUD|Unemployment Rate"
  ],
  "titles": [
-  "0.5% china cpi factory hot inflation keep oil preview pric seen slipp toward",
-  "await decision fed lead rebound rise software stock tech",
   "anxiou await chart decision federal interest investor rate reserve show these why",
   "charg china chip company doj none nvidia people smuggl them work",
   "administration agency document head internal post respond trump usaid",
@@ -701,7 +699,9 @@
   "english federal form lawsuit led only order registration trump voter",
   "attack circa draw fear higher oil settl stock surplu tanker trump",
   "broken capital chase debank jpmorgan laws one pirro slam trump",
-  "300 back china csi five moved started steady stock time where"
+  "300 back china csi five moved started steady stock time where",
+  "admitted boss congres encounter foreigner huang member nvidia sexual",
+  "bank central end europe fed follow major poised raise rate year"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-14": 18,
   "2026-12-15": 20,
   "2026-12-16": 19,
-  "2026-12-17": 8
+  "2026-12-17": 10
  },
  "day_news": {
   "2026-12-13": [
@@ -1001,6 +1001,14 @@
    {
     "ar": "تحركت الصين خمس مرات لتثبيت مخزوناتها. لقد عاد CSI 300 من حيث بدأ",
     "score": 1
+   },
+   {
+    "ar": "اعترف رئيس Nvidia Huang بمزيد من اللقاءات الجنسية مع أجانب لأعضاء الكونجرس الأمريكي",
+    "score": 2
+   },
+   {
+    "ar": "وتستعد البنوك المركزية الكبرى في أوروبا لاتباع بنك الاحتياطي الفيدرالي برفع أسعار الفائدة في نهاية العام",
+    "score": 2
    }
   ]
  },
