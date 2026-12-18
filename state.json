@@ -502,7 +502,6 @@
   "close:us:2026-12-18"
  ],
  "titles": [
-  "avoid boj counter likely rais rate short swing term yen",
   "2027 call done fed january lift march raise then two uob",
   "bank bonanza central find foot market off round snb struggle their",
   "compell near seen treasury yield",
@@ -701,7 +700,8 @@
   "america change lake lawsuit name ontario seek trump undo",
   "broaden buying extend lead nasdaq rally stock way",
   "0.69% 100.65 dollar index rise week wsj",
-  "association christma essential late retail shopp surge"
+  "association christma essential late retail shopp surge",
+  "administration coming nvidia scandal trump"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-16": 19,
   "2026-12-17": 26,
   "2026-12-18": 19,
-  "2026-12-19": 4
+  "2026-12-19": 5
  },
  "day_news": {
   "2026-12-15": [
@@ -1076,6 +1076,10 @@
    },
    {
     "ar": "مؤشر وول ستريت جورنال يرتفع بنسبة 0.69% هذا الأسبوع إلى 100.65",
+    "score": 1
+   },
+   {
+    "ar": "فضيحة نفيديا قادمة لإدارة ترامب",
     "score": 1
    }
   ]
