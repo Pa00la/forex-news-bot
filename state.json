@@ -502,7 +502,6 @@
   "close:us:2026-12-18"
  ],
  "titles": [
-  "concern fall gold inflation pric",
   "back bring cannot home iran must nuclear troop trump u.s weapon",
   "avoid boj counter likely rais rate short swing term yen",
   "2027 call done fed january lift march raise then two uob",
@@ -701,7 +700,8 @@
   "bill bipartisan desk farm legislation pass senate send trump",
   "addres brian court family kid mangione narcissistic spoiled tearful thompson",
   "america change lake lawsuit name ontario seek trump undo",
-  "broaden buying extend lead nasdaq rally stock way"
+  "broaden buying extend lead nasdaq rally stock way",
+  "0.69% 100.65 dollar index rise week wsj"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-16": 19,
   "2026-12-17": 26,
   "2026-12-18": 19,
-  "2026-12-19": 3
+  "2026-12-19": 4
  },
  "day_news": {
   "2026-12-15": [
@@ -1073,6 +1073,10 @@
    {
     "ar": "الأسهم الأمريكية تواصل ارتفاعها. مؤشر ناسداك يتصدر المشهد مع اتساع نطاق عمليات الشراء",
     "score": 1
+   },
+   {
+    "ar": "مؤشر وول ستريت جورنال يرتفع بنسبة 0.69% هذا الأسبوع إلى 100.65",
+    "score": 1
    }
   ]
  },
@@ -1138,6 +1142,7 @@
   "New York Fed": "",
   "Brian Thompson": "",
   "Lake Ontario": "",
-  "Lake America": ""
+  "Lake America": "",
+  "This Week": ""
  }
 }
