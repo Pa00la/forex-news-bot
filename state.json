@@ -502,7 +502,6 @@
   "close:eu:2026-12-18"
  ],
  "titles": [
-  "2027 4.6% cycle easing end fed goldman hiking sach sees shallow treasury year",
   "2027 china cicc fed hawkishnes may peak reason relief sees",
   "against bet dollar early too",
   "attack driven hit least stat system unemployment",
@@ -701,7 +700,8 @@
   "1.0% 1.5% canada expect oct retail sale",
   "addition council decision ecb govern interest rate sett taken",
   "driven fed higher inflation interest likely president rate require william york",
-  "55.7 56.4 consumer dec expect final sentiment umich"
+  "55.7 56.4 consumer dec expect final sentiment umich",
+  "bill bipartisan desk farm legislation pass senate send trump"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-15": 20,
   "2026-12-16": 19,
   "2026-12-17": 26,
-  "2026-12-18": 18
+  "2026-12-18": 19
  },
  "day_news": {
   "2026-12-14": [
@@ -1129,6 +1129,10 @@
    {
     "ar": "يقول رئيس بنك الاحتياطي الفيدرالي في نيويورك ويليامز إن التضخم الناجم عن الذكاء الاصطناعي من المرجح أن يتطلب أسعار فائدة أعلى",
     "score": 3
+   },
+   {
+    "ar": "مجلس الشيوخ يمرر مشروع قانون المزرعة، ويرسل التشريعات الحزبية إلى مكتب ترامب",
+    "score": 4
    }
   ]
  },
