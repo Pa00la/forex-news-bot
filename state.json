@@ -502,7 +502,6 @@
   "snap:2026-12-18:12"
  ],
  "titles": [
-  "2026 below canadian car democrat far period pre remain trip trump u.s",
   "fed flat hint increas raise rate stock u.s",
   "america dec fall fed investinglive late news raise recover stock wrap yield",
   "bans congressional gop house stock support trad vote",
@@ -701,7 +700,8 @@
   "2.7% 2027 ecb tracker wage",
   "caps gold pric range remain stuck support thing tight upside very",
   "correction dollar see significant unlikely",
-  "earning futur lower micron nasdaq pull slip stock u.s"
+  "earning futur lower micron nasdaq pull slip stock u.s",
+  "bet dollar further higher market rate rise turn u.s"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-15": 20,
   "2026-12-16": 19,
   "2026-12-17": 26,
-  "2026-12-18": 13
+  "2026-12-18": 14
  },
  "day_news": {
   "2026-12-14": [
@@ -1108,6 +1108,10 @@
    },
    {
     "ar": "انخفاض العقود الآجلة للأسهم الأمريكية مع تراجع ناسداك بسبب أرباح مايكرون",
+    "score": 1
+   },
+   {
+    "ar": "الدولار يرتفع مع رهان الأسواق على المزيد من رفع أسعار الفائدة الأمريكية",
     "score": 1
    }
   ]
