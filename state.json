@@ -502,7 +502,6 @@
   "tip:2026-12-18"
  ],
  "titles": [
-  "bring fed fight inflation knife many next raise rate sees three year",
   "first leave make mcconnell medical mitch senate since speech",
   "2026 below canadian car democrat far period pre remain trip trump u.s",
   "fed flat hint increas raise rate stock u.s",
@@ -701,7 +700,8 @@
   "auto boost grand release retail sale theft",
   "bond changed eurozone little loom quiet session yield",
   "2.7% 2027 ecb tracker wage",
-  "caps gold pric range remain stuck support thing tight upside very"
+  "caps gold pric range remain stuck support thing tight upside very",
+  "correction dollar see significant unlikely"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-15": 20,
   "2026-12-16": 19,
   "2026-12-17": 26,
-  "2026-12-18": 11
+  "2026-12-18": 12
  },
  "day_news": {
   "2026-12-14": [
@@ -1100,6 +1100,10 @@
    },
    {
     "ar": "لا يزال الذهب عالقًا في نطاق ضيق حيث أن الشيء نفسه الذي يدعم الأسعار يحد أيضًا من الارتفاع",
+    "score": 1
+   },
+   {
+    "ar": "من غير المرجح أن يشهد الدولار تصحيحًا كبيرًا",
     "score": 1
    }
   ]
