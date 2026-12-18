@@ -1,7 +1,5 @@
 {
  "sent": [
-  "open5:الأمريكي:2026-11-26",
-  "usidx:2026-11-26",
   "snap:2026-11-26:17",
   "asset:GC=F:2026-11-26",
   "asset:CL=F:2026-11-26",
@@ -499,7 +497,9 @@
   "asset:CL=F:2026-12-18",
   "close:eu:2026-12-18",
   "poll:2026-12-18",
-  "snap:2026-12-18:21"
+  "snap:2026-12-18:21",
+  "recap:2026-12-18",
+  "top3:2026-12-18"
  ],
  "titles": [
   "2027 china cicc fed hawkishnes may peak reason relief sees",
