@@ -1,6 +1,5 @@
 {
  "sent": [
-  "asset:CL=F:2026-11-25",
   "close:eu:2026-11-25",
   "poll:2026-11-25",
   "snap:2026-11-25:21",
@@ -499,7 +498,8 @@
   "pre60:2026-12-18T01:30:00-05:00|JPY|BOJ Press Conference",
   "pre5:2026-12-18T01:30:00-05:00|JPY|BOJ Press Conference",
   "pre1:2026-12-18T01:30:00-05:00|JPY|BOJ Press Conference",
-  "now:2026-12-18T01:30:00-05:00|JPY|BOJ Press Conference"
+  "now:2026-12-18T01:30:00-05:00|JPY|BOJ Press Conference",
+  "open5:لندن:2026-12-18"
  ],
  "titles": [
   "busines expand fed fixed investment pace remarkable warsh",
