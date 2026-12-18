@@ -1,7 +1,5 @@
 {
  "sent": [
-  "react:2026-11-25T08:30:00-05:00|USD|Core PCE Price Index m/m",
-  "goldmove:997563:down",
   "open5:الأمريكي:2026-11-25",
   "usidx:2026-11-25",
   "snap:2026-11-25:17",
@@ -499,7 +497,9 @@
   "pre1:2026-12-17T22:30:00-05:00|JPY|Monetary Policy Statement",
   "now:2026-12-17T22:30:00-05:00|JPY|Monetary Policy Statement",
   "pre60:2026-12-18T01:30:00-05:00|JPY|BOJ Press Conference",
-  "friday:2026-12-18"
+  "friday:2026-12-18",
+  "pre60:2026-12-18T01:30:00-05:00|JPY|BOJ Press Conference",
+  "pre5:2026-12-18T01:30:00-05:00|JPY|BOJ Press Conference"
  ],
  "titles": [
   "decision final fomc thought",
