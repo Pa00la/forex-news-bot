@@ -1,8 +1,5 @@
 {
  "sent": [
-  "open5:سيدني:2026-11-26",
-  "open5:طوكيو:2026-11-26",
-  "open5:لندن:2026-11-26",
   "morning:2026-11-26",
   "tip:2026-11-26",
   "snap:2026-11-26:12",
@@ -499,10 +496,12 @@
   "tip:2026-12-18",
   "snap:2026-12-18:12",
   "open5:الأمريكي:2026-12-18",
-  "usidx:2026-12-18"
+  "usidx:2026-12-18",
+  "snap:2026-12-18:17",
+  "asset:GC=F:2026-12-18",
+  "asset:CL=F:2026-12-18"
  ],
  "titles": [
-  "2028 bag chanc don republican sceptical some think top vance",
   "2027 4.6% cycle easing end fed goldman hiking sach sees shallow treasury year",
   "2027 china cicc fed hawkishnes may peak reason relief sees",
   "against bet dollar early too",
@@ -701,7 +700,8 @@
   "boj dollar kickstart mixed morn raise rate stock too",
   "1.0% 1.5% canada expect oct retail sale",
   "addition council decision ecb govern interest rate sett taken",
-  "driven fed higher inflation interest likely president rate require william york"
+  "driven fed higher inflation interest likely president rate require william york",
+  "55.7 56.4 consumer dec expect final sentiment umich"
  ],
  "daily": {},
  "news_count": {
