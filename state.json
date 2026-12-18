@@ -1,6 +1,5 @@
 {
  "sent": [
-  "morning:2026-11-26",
   "tip:2026-11-26",
   "snap:2026-11-26:12",
   "open5:الأمريكي:2026-11-26",
@@ -499,7 +498,8 @@
   "usidx:2026-12-18",
   "snap:2026-12-18:17",
   "asset:GC=F:2026-12-18",
-  "asset:CL=F:2026-12-18"
+  "asset:CL=F:2026-12-18",
+  "close:eu:2026-12-18"
  ],
  "titles": [
   "2027 4.6% cycle easing end fed goldman hiking sach sees shallow treasury year",
