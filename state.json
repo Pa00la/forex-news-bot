@@ -502,7 +502,6 @@
   "now:2026-12-18T01:30:00-05:00|JPY|BOJ Press Conference"
  ],
  "titles": [
-  "fed slide statement stock",
   "busines expand fed fixed investment pace remarkable warsh",
   "call question rubio support trump ukraine ungrateful zelensky",
   "decision dipped fed gold",
@@ -701,7 +700,8 @@
   "asian optimism renewed rise stock tech",
   "2027 above averag brent cost goldman high oil sees shipp stay",
   "boj conviction decision dollar lack rise seem yen",
-  "boj familiar focu governor script stick talk turn ueda upcom wage"
+  "boj familiar focu governor script stick talk turn ueda upcom wage",
+  "dollar paus rally recent strong"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-15": 20,
   "2026-12-16": 19,
   "2026-12-17": 26,
-  "2026-12-18": 6
+  "2026-12-18": 7
  },
  "day_news": {
   "2026-12-14": [
@@ -1081,6 +1081,10 @@
    {
     "ar": "يلتزم محافظ بنك اليابان أويدا بالنص المألوف حيث يتحول التركيز إلى محادثات الأجور القادمة",
     "score": 2
+   },
+   {
+    "ar": "توقف ارتفاع الدولار القوي مؤخرًا",
+    "score": 1
    }
   ]
  },
