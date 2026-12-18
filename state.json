@@ -1,9 +1,5 @@
 {
  "sent": [
-  "open5:الأمريكي:2026-11-25",
-  "usidx:2026-11-25",
-  "snap:2026-11-25:17",
-  "asset:GC=F:2026-11-25",
   "asset:CL=F:2026-11-25",
   "close:eu:2026-11-25",
   "poll:2026-11-25",
@@ -499,7 +495,11 @@
   "pre60:2026-12-18T01:30:00-05:00|JPY|BOJ Press Conference",
   "friday:2026-12-18",
   "pre60:2026-12-18T01:30:00-05:00|JPY|BOJ Press Conference",
-  "pre5:2026-12-18T01:30:00-05:00|JPY|BOJ Press Conference"
+  "pre5:2026-12-18T01:30:00-05:00|JPY|BOJ Press Conference",
+  "pre60:2026-12-18T01:30:00-05:00|JPY|BOJ Press Conference",
+  "pre5:2026-12-18T01:30:00-05:00|JPY|BOJ Press Conference",
+  "pre1:2026-12-18T01:30:00-05:00|JPY|BOJ Press Conference",
+  "now:2026-12-18T01:30:00-05:00|JPY|BOJ Press Conference"
  ],
  "titles": [
   "decision final fomc thought",
