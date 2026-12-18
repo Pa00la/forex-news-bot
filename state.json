@@ -1,6 +1,5 @@
 {
  "sent": [
-  "morning:2026-11-25",
   "tip:2026-11-25",
   "snap:2026-11-25:12",
   "pre60:2026-11-25T08:30:00-05:00|USD|Core PCE Price Index m/m",
@@ -499,7 +498,8 @@
   "snap:2026-12-17:21",
   "top3:2026-12-17",
   "close:us:2026-12-17",
-  "open5:سيدني:2026-12-18"
+  "open5:سيدني:2026-12-18",
+  "open5:طوكيو:2026-12-18"
  ],
  "titles": [
   "2027 fed here inflation interest key know number raise rate these what",
