@@ -502,7 +502,6 @@
   "tip:2026-12-19"
  ],
  "titles": [
-  "2027 call done fed january lift march raise then two uob",
   "bank bonanza central find foot market off round snb struggle their",
   "compell near seen treasury yield",
   "cast doubt fall franc future raise rate snb swis",
@@ -701,7 +700,8 @@
   "broaden buying extend lead nasdaq rally stock way",
   "0.69% 100.65 dollar index rise week wsj",
   "association christma essential late retail shopp surge",
-  "administration coming nvidia scandal trump"
+  "administration coming nvidia scandal trump",
+  "chipdollar dollar fatal flaw fuel one street theory wall"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-16": 19,
   "2026-12-17": 26,
   "2026-12-18": 19,
-  "2026-12-19": 5
+  "2026-12-19": 6
  },
  "day_news": {
   "2026-12-15": [
@@ -1080,6 +1080,10 @@
    },
    {
     "ar": "فضيحة نفيديا قادمة لإدارة ترامب",
+    "score": 1
+   },
+   {
+    "ar": "تعاني نظرية \"دولار الرقائق\" الجديدة في وول ستريت — التي تقول إن الذكاء الاصطناعي يغذي الدولار — من عيب قاتل واحد",
     "score": 1
    }
   ]
