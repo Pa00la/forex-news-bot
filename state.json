@@ -1,6 +1,5 @@
 {
  "sent": [
-  "asset:GC=F:2026-11-26",
   "asset:CL=F:2026-11-26",
   "close:eu:2026-11-26",
   "poll:2026-11-26",
@@ -499,7 +498,8 @@
   "snap:2026-12-18:21",
   "recap:2026-12-18",
   "top3:2026-12-18",
-  "close:us:2026-12-18"
+  "close:us:2026-12-18",
+  "tip:2026-12-19"
  ],
  "titles": [
   "2027 call done fed january lift march raise then two uob",
