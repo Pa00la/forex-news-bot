@@ -502,7 +502,6 @@
   "tip:2026-12-19"
  ],
  "titles": [
-  "compell near seen treasury yield",
   "cast doubt fall franc future raise rate snb swis",
   "decision euro fed likely profit provid short some support taking",
   "20% body gain gold industry next year",
@@ -701,7 +700,8 @@
   "association christma essential late retail shopp surge",
   "administration coming nvidia scandal trump",
   "chipdollar dollar fatal flaw fuel one street theory wall",
-  "again beginn camera comeback digital headphon just list retro tech topp why wired wish"
+  "again beginn camera comeback digital headphon just list retro tech topp why wired wish",
+  "$6bn arms democrat israel outraged plan ship top"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-16": 19,
   "2026-12-17": 26,
   "2026-12-18": 19,
-  "2026-12-19": 6
+  "2026-12-19": 7
  },
  "day_news": {
   "2026-12-15": [
@@ -1084,6 +1084,10 @@
    },
    {
     "ar": "تعاني نظرية \"دولار الرقائق\" الجديدة في وول ستريت — التي تقول إن الذكاء الاصطناعي يغذي الدولار — من عيب قاتل واحد",
+    "score": 1
+   },
+   {
+    "ar": "أبرز الديمقراطيين \"غاضب\" من خطة الولايات المتحدة لشحن أسلحة بقيمة 6 مليارات دولار إلى إسرائيل",
     "score": 1
    }
   ]
