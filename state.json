@@ -502,7 +502,6 @@
   "tip:2026-12-20"
  ],
  "titles": [
-  "address china conference end iran marco pres rubio ukraine year",
   "bond buying connect dots fed isn market sell what why",
   "council gold high morgan plunged potential rebound record see stanley still third why world",
   "annual beef conference defense exclave kaliningrad news pledg putin televised",
@@ -701,7 +700,8 @@
   "$6bn arms democrat israel outraged plan ship top",
   "biggest eisenkot gather israel minister office prime protest since thousand took yet",
   "again aviv call eisenkot government netanyahu protest tel toppl turn violent",
-  "bans gta iran nudity sale violence"
+  "bans gta iran nudity sale violence",
+  "approv bill block defense fisa policy renewal senate"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-17": 26,
   "2026-12-18": 19,
   "2026-12-19": 7,
-  "2026-12-20": 2
+  "2026-12-20": 3
  },
  "day_news": {
   "2026-12-16": [
@@ -1017,6 +1017,10 @@
    {
     "ar": "إيران تحظر بيع لعبة GTA 6 بسبب العنف والعري",
     "score": 1
+   },
+   {
+    "ar": "مجلس الشيوخ يحظر مشروع قانون السياسة الدفاعية؛ يوافق على تجديد قانون مراقبة الاستخبارات الأجنبية (FISA).",
+    "score": 3
    }
   ]
  },
