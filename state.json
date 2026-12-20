@@ -502,7 +502,6 @@
   "tip:2026-12-20"
  ],
  "titles": [
-  "avert conn delauro effort government rep rosa shutdown",
   "attempt fed inflation job market slow upsett without",
   "concerned cpi equity fed focu isn nasdaq pressure remain shift warsh weaknes",
   "biggest ceo company congres estimated grill lawmaker nvidia owner stock these",
@@ -701,7 +700,8 @@
   "approv bill block defense fisa policy renewal senate",
   "approv college congres overhaul send sport sweep trump",
   "fear gambit influence peace rais russian sphere trump",
-  "break chat epstein file politic republican trump"
+  "break chat epstein file politic republican trump",
+  "backed coalition company gas houthi iran jeddah led saudi strike"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-17": 26,
   "2026-12-18": 19,
   "2026-12-19": 7,
-  "2026-12-20": 6
+  "2026-12-20": 7
  },
  "day_news": {
   "2026-12-16": [
@@ -1032,6 +1032,10 @@
    },
    {
     "ar": "دردشة سياسية: الجمهوريون ينشقون عن ترامب بشأن ملفات إبشتاين",
+    "score": 1
+   },
+   {
+    "ar": "التحالف الذي تقوده السعودية يقول إن الحوثيين المدعومين من إيران ضربوا شركة غاز جدة",
     "score": 1
    }
   ]
