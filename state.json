@@ -502,7 +502,6 @@
   "tip:2026-12-20"
  ],
  "titles": [
-  "attempt fed inflation job market slow upsett without",
   "concerned cpi equity fed focu isn nasdaq pressure remain shift warsh weaknes",
   "biggest ceo company congres estimated grill lawmaker nvidia owner stock these",
   "cooler cpi follow gold lower turn",
@@ -701,7 +700,8 @@
   "approv college congres overhaul send sport sweep trump",
   "fear gambit influence peace rais russian sphere trump",
   "break chat epstein file politic republican trump",
-  "backed coalition company gas houthi iran jeddah led saudi strike"
+  "backed coalition company gas houthi iran jeddah led saudi strike",
+  "119th burn congres gasp last midnight oil senate"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-17": 26,
   "2026-12-18": 19,
   "2026-12-19": 7,
-  "2026-12-20": 7
+  "2026-12-20": 8
  },
  "day_news": {
   "2026-12-16": [
@@ -1037,6 +1037,10 @@
    {
     "ar": "التحالف الذي تقوده السعودية يقول إن الحوثيين المدعومين من إيران ضربوا شركة غاز جدة",
     "score": 1
+   },
+   {
+    "ar": "مجلس الشيوخ يحرق زيت منتصف الليل في الرمق الأخير للكونغرس الـ119",
+    "score": 6
    }
   ]
  },
