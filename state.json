@@ -502,7 +502,6 @@
   "open5:سيدني:2026-12-22"
  ],
  "titles": [
-  "data gdp little moved sterl u.k",
   "deepen eisenkot equity escalation flow gold hit hope iran liquidation rais selloff while",
   "continue futur market nasdaq seem selloff set stock",
   "bill fund government loom pass potential race senate shutdown",
@@ -701,7 +700,8 @@
   "$3617.30 1.14% comex gold lower settl",
   "breman complicat dollar fight inflation kiwi low rbnz year",
   "bill china chip congres harder here just made nvidia sell what",
-  "$88 2027 barclay brent doubt forecast glut oil risk sees upside"
+  "$88 2027 barclay brent doubt forecast glut oil risk sees upside",
+  "2027 500 average expect fed forecast gold ing late turn"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-19": 7,
   "2026-12-20": 9,
   "2026-12-21": 21,
-  "2026-12-22": 3
+  "2026-12-22": 4
  },
  "day_news": {
   "2026-12-18": [
@@ -961,6 +961,10 @@
    {
     "ar": "باركليز يشكك في وفرة النفط في 2027 ويرى خطرا صعوديا على توقعاته لخام برنت عند 88 دولارا",
     "score": 1
+   },
+   {
+    "ar": "من المتوقع أن يصل متوسط ​​الذهب إلى 4500 دولار بحلول أواخر عام 2027 حيث يراهن ING على تحول بنك الاحتياطي الفيدرالي",
+    "score": 2
    }
   ]
  },
