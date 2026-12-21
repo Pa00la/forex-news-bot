@@ -1,6 +1,5 @@
 {
  "sent": [
-  "asset:CL=F:2026-11-27",
   "close:eu:2026-11-27",
   "poll:2026-11-27",
   "goldmove:997668:up",
@@ -499,11 +498,10 @@
   "poll:2026-12-21",
   "snap:2026-12-21:21",
   "top3:2026-12-21",
-  "close:us:2026-12-21"
+  "close:us:2026-12-21",
+  "open5:سيدني:2026-12-22"
  ],
  "titles": [
-  "dated hit long low treasury two u.s week yield",
-  "back below fall french inflation nov",
   "data gdp little moved sterl u.k",
   "deepen eisenkot equity escalation flow gold hit hope iran liquidation rais selloff while",
   "continue futur market nasdaq seem selloff set stock",
@@ -701,7 +699,9 @@
   "against dollar due economy euro strong struggle u.s",
   "call chalamet democrat draw guardrail his praise snl timoth",
   "$3617.30 1.14% comex gold lower settl",
-  "breman complicat dollar fight inflation kiwi low rbnz year"
+  "breman complicat dollar fight inflation kiwi low rbnz year",
+  "bill china chip congres harder here just made nvidia sell what",
+  "$88 2027 barclay brent doubt forecast glut oil risk sees upside"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-19": 7,
   "2026-12-20": 9,
   "2026-12-21": 21,
-  "2026-12-22": 1
+  "2026-12-22": 3
  },
  "day_news": {
   "2026-12-18": [
@@ -953,6 +953,14 @@
    {
     "ar": "يقول بريمان من بنك الاحتياطي النيوزيلندي إن انخفاض الدولار النيوزيلندي إلى أدنى مستوياته منذ 17 عامًا يعقد معركة التضخم",
     "score": 2
+   },
+   {
+    "ar": "لقد جعل الكونجرس من الصعب بيع رقائق Nvidia للصين. وهنا ما هو موجود في مشروع القانون",
+    "score": 3
+   },
+   {
+    "ar": "باركليز يشكك في وفرة النفط في 2027 ويرى خطرا صعوديا على توقعاته لخام برنت عند 88 دولارا",
+    "score": 1
    }
   ]
  },
