@@ -502,7 +502,6 @@
   "snap:2026-12-21:12"
  ],
  "titles": [
-  "cyber davy director greatest history kirsten level nominee threat trump",
   "attack early iranian killed lawmaker question sharp soldier u.s",
   "benefit coffee costco cut pric refund runn steak tariff using",
   "clash clock cook evidence hear house lawyer lisa shar tick white",
@@ -701,7 +700,8 @@
   "america can china drugmaker quit",
   "bank buffer build capital ecb focus macroprudential policy releasable sector strategy updat",
   "goldman market oil surplu uncertain whether",
-  "against china chip export laws measur restrict threaten"
+  "against china chip export laws measur restrict threaten",
+  "corporate dent dollar mighty profit"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-18": 19,
   "2026-12-19": 7,
   "2026-12-20": 9,
-  "2026-12-21": 9
+  "2026-12-21": 10
  },
  "day_news": {
   "2026-12-17": [
@@ -1004,6 +1004,10 @@
    },
    {
     "ar": "الصين تهدد باتخاذ \"إجراءات\" ضد القوانين الأمريكية لتقييد صادرات شرائح الذكاء الاصطناعي",
+    "score": 1
+   },
+   {
+    "ar": "الدولار العظيم سيؤثر على أرباح الشركات",
     "score": 1
    }
   ]
