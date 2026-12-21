@@ -502,9 +502,6 @@
   "snap:2026-12-21:12"
  ],
  "titles": [
-  "attack early iranian killed lawmaker question sharp soldier u.s",
-  "benefit coffee costco cut pric refund runn steak tariff using",
-  "clash clock cook evidence hear house lawyer lisa shar tick white",
   "defend facility fed japan might tap yen",
   "chip continu criticism exported keep lawmaker nvidia ownership some",
   "asian concern fed market selloff slide tech weigh",
@@ -701,7 +698,10 @@
   "bank buffer build capital ecb focus macroprudential policy releasable sector strategy updat",
   "goldman market oil surplu uncertain whether",
   "against china chip export laws measur restrict threaten",
-  "corporate dent dollar mighty profit"
+  "corporate dent dollar mighty profit",
+  "adjust congres control democrat gop how might strategist take trump",
+  "face his issu major own party pushback trump",
+  "congres gop israel last led priority protest tackl turn violent"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-18": 19,
   "2026-12-19": 7,
   "2026-12-20": 9,
-  "2026-12-21": 10
+  "2026-12-21": 13
  },
  "day_news": {
   "2026-12-17": [
@@ -1009,6 +1009,18 @@
    {
     "ar": "الدولار العظيم سيؤثر على أرباح الشركات",
     "score": 1
+   },
+   {
+    "ar": "استراتيجي الحزب الجمهوري حول كيفية تعديل ترامب مع سيطرة الديمقراطيين على الكونجرس",
+    "score": 3
+   },
+   {
+    "ar": "ويواجه \"ترامب\" معارضة من حزبه بشأن القضايا الكبرى",
+    "score": 1
+   },
+   {
+    "ar": "يعالج الكونجرس الذي يقوده الحزب الجمهوري أولوياته الأخيرة. وتحولت احتجاجات إسرائيل إلى أعمال عنف",
+    "score": 3
    }
   ]
  },
