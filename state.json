@@ -502,8 +502,6 @@
   "snap:2026-12-21:12"
  ],
  "titles": [
-  "fear fund inflation nvidia slide stock u.s",
-  "54.1 ease factory grow higher jobs keep order pmi point",
   "annoyed congres repeated shutdown threat too",
   "cyber davy director greatest history kirsten level nominee threat trump",
   "attack early iranian killed lawmaker question sharp soldier u.s",
@@ -701,7 +699,9 @@
   "control ends productivity republican senate surge unified washington",
   "election head leav lesson midterm monumental presidential question",
   "conservativ face future generation trump uncertain",
-  "america can china drugmaker quit"
+  "america can china drugmaker quit",
+  "bank buffer build capital ecb focus macroprudential policy releasable sector strategy updat",
+  "goldman market oil surplu uncertain whether"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-18": 19,
   "2026-12-19": 7,
   "2026-12-20": 9,
-  "2026-12-21": 6
+  "2026-12-21": 8
  },
  "day_news": {
   "2026-12-17": [
@@ -993,6 +993,14 @@
    {
     "ar": "شركات صناعة الأدوية الأمريكية لا تستطيع مغادرة الصين",
     "score": 1
+   },
+   {
+    "ar": "يقوم البنك المركزي الأوروبي بتحديث استراتيجية السياسة الاحترازية الكلية للقطاع المصرفي مع التركيز على بناء احتياطيات رأس المال القابلة للتحرير",
+    "score": 1
+   },
+   {
+    "ar": "يقول جولدمان إنه من غير المؤكد ما إذا كان سوق النفط في فائض",
+    "score": 2
    }
   ]
  },
