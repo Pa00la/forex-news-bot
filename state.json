@@ -1,6 +1,5 @@
 {
  "sent": [
-  "snap:2026-11-27:12",
   "open5:الأمريكي:2026-11-27",
   "usidx:2026-11-27",
   "snap:2026-11-27:17",
@@ -499,7 +498,8 @@
   "usidx:2026-12-21",
   "snap:2026-12-21:17",
   "asset:GC=F:2026-12-21",
-  "asset:CL=F:2026-12-21"
+  "asset:CL=F:2026-12-21",
+  "close:eu:2026-12-21"
  ],
  "titles": [
   "aversion dec dollar having hold remember risk take",
