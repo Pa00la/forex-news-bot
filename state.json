@@ -502,7 +502,6 @@
   "asset:CL=F:2026-12-21"
  ],
  "titles": [
-  "$500m buys dollar gold hedge high hits just month texa",
   "aversion dec dollar having hold remember risk take",
   "dollar driv fundamental seat",
   "0.0% 0.1% expect gdp monthly oct",
@@ -701,7 +700,8 @@
   "attack east fall futur gold high inflation keep middle risk",
   "100 anthropic day fail head inclusion ipo lift nasdaq provide since stock worst",
   "bmo near peak retest september term treasury year yield",
-  "appoint democratic elect gov her kelly klobuchar minnesota morrison rep replace senate"
+  "appoint democratic elect gov her kelly klobuchar minnesota morrison rep replace senate",
+  "against dollar due economy euro strong struggle u.s"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-18": 19,
   "2026-12-19": 7,
   "2026-12-20": 9,
-  "2026-12-21": 19
+  "2026-12-21": 20
  },
  "day_news": {
   "2026-12-17": [
@@ -1045,6 +1045,10 @@
    {
     "ar": "الحاكمة المنتخبة لولاية مينيسوتا كلوشار تعيّن النائبة الديمقراطية في الكونغرس الأمريكي كيلي موريسون لتحل محلها في مجلس الشيوخ",
     "score": 3
+   },
+   {
+    "ar": "قد يعاني اليورو أمام الدولار بسبب قوة الاقتصاد الأمريكي",
+    "score": 1
    }
   ]
  },
