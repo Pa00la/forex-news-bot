@@ -1,6 +1,5 @@
 {
  "sent": [
-  "pre60:2026-11-29T20:05:00-05:00|JPY|BOJ Gov Ueda Speaks",
   "pre5:2026-11-29T20:05:00-05:00|JPY|BOJ Gov Ueda Speaks",
   "pre1:2026-11-29T20:05:00-05:00|JPY|BOJ Gov Ueda Speaks",
   "now:2026-11-29T20:05:00-05:00|JPY|BOJ Gov Ueda Speaks",
@@ -499,7 +498,8 @@
   "close:eu:2026-12-22",
   "poll:2026-12-22",
   "snap:2026-12-22:21",
-  "top3:2026-12-22"
+  "top3:2026-12-22",
+  "close:us:2026-12-22"
  ],
  "titles": [
   "chip claim hormuz mine nikkei off oil rebound rise rival shrug tankan",
