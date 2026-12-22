@@ -502,8 +502,6 @@
   "open5:طوكيو:2026-12-22"
  ],
  "titles": [
-  "appearance congres huang jensen krishnamoorthi raja rep third",
-  "avert battl budget congres get government look next poised ready shutdown year",
   "chicago fed gett goolsbee inflation president worry worse",
   "bet eisenkot end gadi iran israel oil power pric rise send trader tumbl war",
   "aid backed bill democrat farm five food house includ pass provision year",
@@ -701,7 +699,9 @@
   "2027 500 average expect fed forecast gold ing late turn",
   "account best investment land shar spacex trump use way",
   "$120 2027 brent escalat glut gulf oil rbc reach reject story war warn",
-  "fired iran kuwait missil oil patriot rais risk site supply"
+  "fired iran kuwait missil oil patriot rais risk site supply",
+  "asml back bill china chip firing four hit line puts ways",
+  "continue expect fall fed gold raise rate weigh"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-19": 7,
   "2026-12-20": 9,
   "2026-12-21": 21,
-  "2026-12-22": 7
+  "2026-12-22": 9
  },
  "day_news": {
   "2026-12-18": [
@@ -977,6 +977,14 @@
    {
     "ar": "وتقول إيران إنها أطلقت صواريخ على موقع باتريوت الأمريكي في الكويت، مما يزيد من مخاطر إمدادات النفط",
     "score": 2
+   },
+   {
+    "ar": "مشروع قانون الرقائق الأمريكي يضع ASML في خط النار: أربع طرق يمكن للصين أن ترد بها",
+    "score": 1
+   },
+   {
+    "ar": "قطرات الذهب. تستمر توقعات رفع سعر الفائدة الفيدرالية في التأثير",
+    "score": 3
    }
   ]
  },
