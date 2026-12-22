@@ -502,7 +502,6 @@
   "snap:2026-12-22:12"
  ],
  "titles": [
-  "edge futur higher likely oil recovery technical",
   "000 2027 750 bank central fed gold outweigh raise sees state street",
   "chip claim hormuz mine nikkei off oil rebound rise rival shrug tankan",
   "against flow gold haven headwind market rate tick weigh",
@@ -701,7 +700,8 @@
   "act asml beij congres fall fire hold match may nvidia pass stock why",
   "119th aims childcare close come congres expand federal program trump",
   "chip congres control export morn pass report risk",
-  "cuba democrat disaster invasion invitation top"
+  "cuba democrat disaster invasion invitation top",
+  "attack energy houthi iran jump oil pric renew saudi shipp"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-19": 7,
   "2026-12-20": 9,
   "2026-12-21": 21,
-  "2026-12-22": 24
+  "2026-12-22": 25
  },
  "day_news": {
   "2026-12-18": [
@@ -1044,6 +1044,10 @@
    },
    {
     "ar": "تقرير المخاطر الصباحي: الكونجرس يقر ضوابط تصدير الرقائق",
+    "score": 2
+   },
+   {
+    "ar": "أسعار النفط ترتفع مع هجوم الحوثيين على منشآت الطاقة السعودية وتجديد إيران لهجماتها على السفن",
     "score": 2
    }
   ]
