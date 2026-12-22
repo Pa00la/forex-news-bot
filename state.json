@@ -1,6 +1,5 @@
 {
  "sent": [
-  "open5:طوكيو:2026-11-30",
   "pre60:2026-11-29T20:05:00-05:00|JPY|BOJ Gov Ueda Speaks",
   "pre60:2026-11-29T20:05:00-05:00|JPY|BOJ Gov Ueda Speaks",
   "pre5:2026-11-29T20:05:00-05:00|JPY|BOJ Gov Ueda Speaks",
@@ -499,7 +498,8 @@
   "usidx:2026-12-22",
   "snap:2026-12-22:17",
   "asset:GC=F:2026-12-22",
-  "asset:CL=F:2026-12-22"
+  "asset:CL=F:2026-12-22",
+  "close:eu:2026-12-22"
  ],
  "titles": [
   "000 2027 750 bank central fed gold outweigh raise sees state street",
