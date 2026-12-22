@@ -502,7 +502,6 @@
   "snap:2026-12-22:12"
  ],
  "titles": [
-  "able avoid case cook fed longer may much warsh",
   "2027 fed high inflation kashkari raise seen still too two way",
   "500 675 bank bottom buy central gold jeffery near sees tonn wood",
   "edge futur higher likely oil recovery technical",
@@ -701,7 +700,8 @@
   "605 analysi bearish futur gold market near prop still today trader trap why",
   "2028 big democrat larger presidential stat swing won year",
   "economic except goldman got mattered part right team wallet wrong your",
-  "act asml beij congres fall fire hold match may nvidia pass stock why"
+  "act asml beij congres fall fire hold match may nvidia pass stock why",
+  "119th aims childcare close come congres expand federal program trump"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-19": 7,
   "2026-12-20": 9,
   "2026-12-21": 21,
-  "2026-12-22": 22
+  "2026-12-22": 23
  },
  "day_news": {
   "2026-12-18": [
@@ -1037,6 +1037,10 @@
    {
     "ar": "تراجع أسهم Nvidia و ASML بعد إقرار الكونجرس لقانون المباراة. لماذا قد توقف بكين نيرانها؟",
     "score": 2
+   },
+   {
+    "ar": "يقترب الكونجرس الـ119 من نهايته. ويهدف ترامب إلى توسيع البرنامج الفيدرالي لرعاية الأطفال",
+    "score": 3
    }
   ]
  },
