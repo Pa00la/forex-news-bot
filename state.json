@@ -1,8 +1,5 @@
 {
  "sent": [
-  "poll:2026-11-27",
-  "goldmove:997668:up",
-  "snap:2026-11-27:21",
   "recap:2026-11-27",
   "top3:2026-11-27",
   "close:us:2026-11-27",
@@ -499,7 +496,10 @@
   "top3:2026-12-21",
   "close:us:2026-12-21",
   "open5:سيدني:2026-12-22",
-  "open5:طوكيو:2026-12-22"
+  "open5:طوكيو:2026-12-22",
+  "open5:لندن:2026-12-22",
+  "morning:2026-12-22",
+  "tip:2026-12-22"
  ],
  "titles": [
   "automaker bill china connected other security summon u.s vehicle",
