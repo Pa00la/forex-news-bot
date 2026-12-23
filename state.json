@@ -502,8 +502,6 @@
   "react:2026-12-23T08:30:00-05:00|USD|Core PCE Price Index m/m"
  ],
  "titles": [
-  "again decade gold lows made memory multi near rba reviv sale sell two",
-  "citic credit dovish fed financ security strain tilt warsh",
   "aren asset caps goldman management myth sach small take three",
   "despite dollar edge gold higher pressure",
   "expect oil risk supply tread vie war water",
@@ -701,7 +699,9 @@
   "alarm government group offic oversight sound transformed trump watchdog",
   "bill cast chip export fate futur market muted stock today trump uncertainty",
   "bill chip derail export here how large scale spark still trade trump unanimou war warn",
-  "approach eisenkot expect holiday signal travel trump war what"
+  "approach eisenkot expect holiday signal travel trump war what",
+  "3.8% adding expect fed gauge higher inflation nov preferred pressure",
+  "accelerated core fed high inflation measure preferred show three year"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-20": 9,
   "2026-12-21": 21,
   "2026-12-22": 26,
-  "2026-12-23": 22
+  "2026-12-23": 23
  },
  "day_news": {
   "2026-12-19": [
@@ -1064,6 +1064,10 @@
    },
    {
     "ar": "ترامب، آيزنكوت يشيران إلى نهج جديد للحرب. وما الذي يمكن توقعه من السفر خلال العطلات",
+    "score": 2
+   },
+   {
+    "ar": "بلغ مؤشر التضخم المفضل لدى بنك الاحتياطي الفيدرالي 3.8% في نوفمبر، وهو أعلى من المتوقع، مما زاد من الضغط على بنك الاحتياطي الفيدرالي",
     "score": 2
    }
   ]
