@@ -502,7 +502,6 @@
   "open5:طوكيو:2026-12-23"
  ],
  "titles": [
-  "bank busy central decision european higher index mostly rate start week",
   "commodity currency dollar likely remain stay strong weak while",
   "busines congres unfinished",
   "congres kaine list sen tim",
@@ -701,7 +700,8 @@
   "asian chip express mixed restriction skepticism stock trump",
   "$20 billion china chip come intel lock open three",
   "data export flow goldman gulf hold hormuz look oil sach show weak",
-  "action against immediate iran military plan trump"
+  "action against immediate iran military plan trump",
+  "baby career clint dirty dollar eastwood harry high hollywood many million"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-20": 9,
   "2026-12-21": 21,
   "2026-12-22": 26,
-  "2026-12-23": 8
+  "2026-12-23": 9
  },
  "day_news": {
   "2026-12-19": [
@@ -1009,6 +1009,10 @@
    {
     "ar": "ترامب يقول \"لا توجد خطة فورية\" لعمل عسكري جديد ضد إيران",
     "score": 2
+   },
+   {
+    "ar": "من \"الهارى القذر\" إلى \"فتاة المليون دولار\": العديد من النجاحات في مسيرة كلينت إيستوود المهنية في هوليوود",
+    "score": 1
    }
   ]
  },
@@ -1079,6 +1083,9 @@
   "Prime Minister Eisenkot": "",
   "Kelly Morrison": "طبيب وسياسي أمريكي",
   "Million Dollar Listing": "",
-  "Josh Flagg": ""
+  "Josh Flagg": "",
+  "Dirty Harry": "",
+  "Million Dollar Baby": "",
+  "Clint Eastwood": ""
  }
 }
