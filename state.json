@@ -502,8 +502,6 @@
   "open5:طوكيو:2026-12-23"
  ],
  "titles": [
-  "bank clos deutsche enter long ready spread treasury two year",
-  "benefit carrier company energy high japanese rate set shipp",
   "decision ecb euro rise sustain unlikely upcom",
   "bank busy central decision european higher index mostly rate start week",
   "commodity currency dollar likely remain stay strong weak while",
@@ -701,7 +699,9 @@
   "build confirm deal foundation his historic house library near sell trump white",
   "against dollar euro expensive look model mufg pound show too",
   "2027 likely limit mixed oil pric rise supply surplu",
-  "asian chip express mixed restriction skepticism stock trump"
+  "asian chip express mixed restriction skepticism stock trump",
+  "$20 billion china chip come intel lock open three",
+  "data export flow goldman gulf hold hormuz look oil sach show weak"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-20": 9,
   "2026-12-21": 21,
   "2026-12-22": 26,
-  "2026-12-23": 5
+  "2026-12-23": 7
  },
  "day_news": {
   "2026-12-19": [
@@ -997,6 +997,14 @@
    {
     "ar": "تباينت الأسهم الآسيوية مع تعبير ترامب عن شكوكه بشأن قيود الرقائق",
     "score": 1
+   },
+   {
+    "ar": "تأتي شريحة الذكاء الاصطناعي الصينية التي تبلغ قيمتها 20 مليار دولار من إنتل مع ثلاثة أقفال عليها",
+    "score": 1
+   },
+   {
+    "ar": "وتظهر بيانات جولدمان ساكس أن تدفقات نفط هرمز تبدو ضعيفة، لكن صادرات الخليج صامدة",
+    "score": 2
    }
   ]
  },
