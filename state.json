@@ -502,10 +502,6 @@
   "tip:2026-12-23"
  ],
  "titles": [
-  "discus g20 peace trade trump war",
-  "100 defend despite fall gold hour lower seller yield",
-  "dollar extend fed futur gold loss outlook strong u.s",
-  "against case comey criminal dismiss jame judge leak",
   "boeing cash engine fix flow hits ramp threaten turbulence turnaround",
   "asia china chip halt immediate nvidia push sale senator southeast",
   "2027 fall gulf iea keep oil quieter recovery scenario stall stock",
@@ -701,7 +697,11 @@
   "baby career clint dirty dollar eastwood harry high hollywood many million",
   "call data final hurdle inflation market pce year",
   "$40 below break chart day gold silver spell too trouble",
-  "data dollar inflation move offer outlook pce signal"
+  "data dollar inflation move offer outlook pce signal",
+  "await ceasefire debt holiday imf russia ukrainian unsustainable warn",
+  "agenda ambitiou bring congres jackson lawmaker troy",
+  "congressional death family his investigation nolan want well",
+  "big childcare congres democrat expect priority"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-20": 9,
   "2026-12-21": 21,
   "2026-12-22": 26,
-  "2026-12-23": 12
+  "2026-12-23": 16
  },
  "day_news": {
   "2026-12-19": [
@@ -1025,6 +1025,22 @@
    {
     "ar": "تحركات الدولار بعد أن تتمكن بيانات تضخم نفقات الاستهلاك الشخصي من تقديم إشارات حول التوقعات",
     "score": 2
+   },
+   {
+    "ar": "صندوق النقد الدولي يحذر من أن دين أوكرانيا \"غير قابل للاستدامة\"، قبل وقف إطلاق النار خلال العطلات مع روسيا",
+    "score": 2
+   },
+   {
+    "ar": "تروي جاكسون يتحدث عن جدول الأعمال الطموح الذي يقدمه المشرعون إلى الكونغرس الجديد",
+    "score": 2
+   },
+   {
+    "ar": "تريد عائلة نولان ويلز إجراء تحقيق من قبل الكونغرس في وفاته",
+    "score": 2
+   },
+   {
+    "ar": "من المتوقع أن تكون رعاية الأطفال أولوية كبيرة للديمقراطيين في الكونغرس الجديد",
+    "score": 2
    }
   ]
  },
@@ -1098,6 +1114,8 @@
   "Josh Flagg": "",
   "Dirty Harry": "",
   "Million Dollar Baby": "",
-  "Clint Eastwood": ""
+  "Clint Eastwood": "",
+  "Troy Jackson": "سياسي وحطاب أمريكي",
+  "Nolan Wells": ""
  }
 }
