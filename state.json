@@ -502,10 +502,6 @@
   "close:us:2026-12-23"
  ],
  "titles": [
-  "china continued disappoint economic economy indicator key nov show weaknes",
-  "bank boe boj bonanza central ecb next roll week",
-  "4.6% 4.7% expect ilo oct rate unemployment",
-  "briefly copper defiant gold low one stay touch while year",
   "investor mixed recession signal trade treasury u.s wary yield",
   "bounce chart day gold much shout slight today",
   "await data gold inflation rise u.s",
@@ -701,11 +697,14 @@
   "3.4% core expect index nov pce price",
   "562k 650k expect home nov sale",
   "2.75% bank canada deliberation economic inflation less prompted raise rate risk slack",
-  "build comment futur oil retreat stock trump u.s"
+  "build comment futur oil retreat stock trump u.s",
+  "2026 asia boj calendar dec economic event gov speak thursday ueda",
+  "america await christma dec elevated inflation investinglive news pce rebound remain stock wrap",
+  "bill cuts delay farm law net safety shor sign snap trump",
+  "bill china chip export extend month mount six tension trade truce u.s"
  ],
  "daily": {},
  "news_count": {
-  "2026-12-14": 18,
   "2026-12-15": 20,
   "2026-12-16": 19,
   "2026-12-17": 26,
@@ -714,39 +713,10 @@
   "2026-12-20": 9,
   "2026-12-21": 21,
   "2026-12-22": 26,
-  "2026-12-23": 25
+  "2026-12-23": 25,
+  "2026-12-24": 4
  },
  "day_news": {
-  "2026-12-19": [
-   {
-    "ar": "\"طفل مدلل نرجسي\" - عائلة براين طومسون الباكية تخاطب مانجيوني في المحكمة",
-    "score": 1
-   },
-   {
-    "ar": "دعوى قضائية تسعى إلى إلغاء تغيير ترامب لاسم بحيرة أونتاريو إلى \"بحيرة أمريكا\"",
-    "score": 1
-   },
-   {
-    "ar": "الأسهم الأمريكية تواصل ارتفاعها. مؤشر ناسداك يتصدر المشهد مع اتساع نطاق عمليات الشراء",
-    "score": 1
-   },
-   {
-    "ar": "مؤشر وول ستريت جورنال يرتفع بنسبة 0.69% هذا الأسبوع إلى 100.65",
-    "score": 1
-   },
-   {
-    "ar": "فضيحة نفيديا قادمة لإدارة ترامب",
-    "score": 1
-   },
-   {
-    "ar": "تعاني نظرية \"دولار الرقائق\" الجديدة في وول ستريت — التي تقول إن الذكاء الاصطناعي يغذي الدولار — من عيب قاتل واحد",
-    "score": 1
-   },
-   {
-    "ar": "أبرز الديمقراطيين \"غاضب\" من خطة الولايات المتحدة لشحن أسلحة بقيمة 6 مليارات دولار إلى إسرائيل",
-    "score": 1
-   }
-  ],
   "2026-12-20": [
    {
     "ar": "الآلاف يتجمعون في أكبر احتجاج في إسرائيل حتى الآن منذ تولي رئيس الوزراء آيزنكوت منصبه",
@@ -1077,6 +1047,24 @@
    {
     "ar": "تراجع العقود الآجلة للنفط بسبب تعليقات ترامب، وبناء الأسهم الأمريكية",
     "score": 2
+   }
+  ],
+  "2026-12-24": [
+   {
+    "ar": "التقويم الاقتصادي والأحداث في آسيا الخميس 24 ديسمبر 2026: يتحدث حاكم بنك اليابان أويدا",
+    "score": 2
+   },
+   {
+    "ar": "ملخص أخبار InvestingLive Americas FX يوم 23 ديسمبر: إنه ملف شامل: لا يزال تضخم نفقات الاستهلاك الشخصي مرتفعًا، لكن أسهم الذكاء الاصطناعي تنتعش قبل عيد الميلاد",
+    "score": 1
+   },
+   {
+    "ar": "ترامب يوقع على مشروع قانون الزراعة ليصبح قانونًا، مما يعزز شبكة الأمان الزراعي ويؤجل تخفيضات برنامج المساعدة الغذائية التكميلية (SNAP)",
+    "score": 1
+   },
+   {
+    "ar": "مددت الولايات المتحدة والصين الهدنة التجارية لمدة ستة أشهر مع تصاعد التوترات بشأن فاتورة تصدير الرقائق",
+    "score": 1
    }
   ]
  },
