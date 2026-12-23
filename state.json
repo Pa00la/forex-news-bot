@@ -502,7 +502,6 @@
   "open5:طوكيو:2026-12-23"
  ],
  "titles": [
-  "2027 3.85% cash cuts four may nab now rate rba sees start taking",
   "canada close deal india modi trade trump u.s very wins",
   "bullish chart comex futur gold momentum pick show yet",
   "bank clos deutsche enter long ready spread treasury two year",
@@ -701,7 +700,8 @@
   "call congres democrat hegseth iran senate testify war",
   "build cros democrat fight plan red sale",
   "act big china chip match move next nvidia other pass question slide stock",
-  "build confirm deal foundation his historic house library near sell trump white"
+  "build confirm deal foundation his historic house library near sell trump white",
+  "against dollar euro expensive look model mufg pound show too"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-20": 9,
   "2026-12-21": 21,
   "2026-12-22": 26,
-  "2026-12-23": 2
+  "2026-12-23": 3
  },
  "day_news": {
   "2026-12-19": [
@@ -984,6 +984,10 @@
    },
    {
     "ar": "يؤكد ترامب صفقة بيع مبنى تاريخي بالقرب من البيت الأبيض لمؤسسة مكتبته",
+    "score": 1
+   },
+   {
+    "ar": "يبدو الدولار باهظ الثمن بنسبة تزيد عن 4% مقابل اليورو والجنيه الاسترليني، حسبما يظهر نموذج MUFG",
     "score": 1
    }
   ]
