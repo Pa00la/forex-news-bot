@@ -502,7 +502,6 @@
   "top3:2026-12-23"
  ],
  "titles": [
-  "another china drag economy fall home month pric property slump",
   "china continued disappoint economic economy indicator key nov show weaknes",
   "bank boe boj bonanza central ecb next roll week",
   "4.6% 4.7% expect ilo oct rate unemployment",
@@ -701,7 +700,8 @@
   "0.6% 1.6% durable estimate good month nov",
   "3.4% core expect index nov pce price",
   "562k 650k expect home nov sale",
-  "2.75% bank canada deliberation economic inflation less prompted raise rate risk slack"
+  "2.75% bank canada deliberation economic inflation less prompted raise rate risk slack",
+  "build comment futur oil retreat stock trump u.s"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-20": 9,
   "2026-12-21": 21,
   "2026-12-22": 26,
-  "2026-12-23": 24
+  "2026-12-23": 25
  },
  "day_news": {
   "2026-12-19": [
@@ -1072,6 +1072,10 @@
    },
    {
     "ar": "مداولات بنك كندا: تراجع الركود الاقتصادي ومخاطر التضخم دفع إلى رفع أسعار الفائدة إلى 2.75%",
+    "score": 2
+   },
+   {
+    "ar": "تراجع العقود الآجلة للنفط بسبب تعليقات ترامب، وبناء الأسهم الأمريكية",
     "score": 2
    }
   ]
