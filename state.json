@@ -502,7 +502,6 @@
   "open5:طوكيو:2026-12-23"
  ],
  "titles": [
-  "commodity currency dollar likely remain stay strong weak while",
   "busines congres unfinished",
   "congres kaine list sen tim",
   "discus g20 peace trade trump war",
@@ -701,7 +700,8 @@
   "$20 billion china chip come intel lock open three",
   "data export flow goldman gulf hold hormuz look oil sach show weak",
   "action against immediate iran military plan trump",
-  "baby career clint dirty dollar eastwood harry high hollywood many million"
+  "baby career clint dirty dollar eastwood harry high hollywood many million",
+  "call data final hurdle inflation market pce year"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-20": 9,
   "2026-12-21": 21,
   "2026-12-22": 26,
-  "2026-12-23": 9
+  "2026-12-23": 10
  },
  "day_news": {
   "2026-12-19": [
@@ -1012,6 +1012,10 @@
    },
    {
     "ar": "من \"الهارى القذر\" إلى \"فتاة المليون دولار\": العديد من النجاحات في مسيرة كلينت إيستوود المهنية في هوليوود",
+    "score": 1
+   },
+   {
+    "ar": "التضخم في نفقات الاستهلاك الشخصي في الولايات المتحدة هو العقبة الأخيرة للبيانات قبل أن تنهي الأسواق العام",
     "score": 1
    }
   ]
