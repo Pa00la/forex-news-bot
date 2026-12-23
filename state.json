@@ -502,7 +502,6 @@
   "open5:طوكيو:2026-12-23"
  ],
  "titles": [
-  "canada close deal india modi trade trump u.s very wins",
   "bullish chart comex futur gold momentum pick show yet",
   "bank clos deutsche enter long ready spread treasury two year",
   "benefit carrier company energy high japanese rate set shipp",
@@ -701,7 +700,8 @@
   "build cros democrat fight plan red sale",
   "act big china chip match move next nvidia other pass question slide stock",
   "build confirm deal foundation his historic house library near sell trump white",
-  "against dollar euro expensive look model mufg pound show too"
+  "against dollar euro expensive look model mufg pound show too",
+  "2027 likely limit mixed oil pric rise supply surplu"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-20": 9,
   "2026-12-21": 21,
   "2026-12-22": 26,
-  "2026-12-23": 3
+  "2026-12-23": 4
  },
  "day_news": {
   "2026-12-19": [
@@ -988,6 +988,10 @@
    },
    {
     "ar": "يبدو الدولار باهظ الثمن بنسبة تزيد عن 4% مقابل اليورو والجنيه الاسترليني، حسبما يظهر نموذج MUFG",
+    "score": 1
+   },
+   {
+    "ar": "أسعار النفط متباينة؛ من المرجح أن يحد فائض العرض من المكاسب في عام 2027",
     "score": 1
    }
   ]
