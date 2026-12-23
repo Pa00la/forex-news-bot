@@ -1,6 +1,5 @@
 {
  "sent": [
-  "snap:2026-11-30:12",
   "pre60:2026-11-30T08:30:00-05:00|CAD|GDP m/m",
   "pre60:2026-11-30T08:30:00-05:00|CAD|GDP m/m",
   "pre5:2026-11-30T08:30:00-05:00|CAD|GDP m/m",
@@ -499,10 +498,10 @@
   "open5:لندن:2026-12-23",
   "morning:2026-12-23",
   "tip:2026-12-23",
-  "snap:2026-12-23:12"
+  "snap:2026-12-23:12",
+  "pre60:2026-12-23T08:30:00-05:00|USD|Core PCE Price Index m/m"
  ],
  "titles": [
-  "approve cash company fusion media merger nuclear shareholder strapped trump",
   "again decade gold lows made memory multi near rba reviv sale sell two",
   "citic credit dovish fed financ security strain tilt warsh",
   "aren asset caps goldman management myth sach small take three",
@@ -701,7 +700,8 @@
   "ask democrat integrity probe senate statistic trump u.s watchdog",
   "alarm government group offic oversight sound transformed trump watchdog",
   "bill cast chip export fate futur market muted stock today trump uncertainty",
-  "bill chip derail export here how large scale spark still trade trump unanimou war warn"
+  "bill chip derail export here how large scale spark still trade trump unanimou war warn",
+  "approach eisenkot expect holiday signal travel trump war what"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-20": 9,
   "2026-12-21": 21,
   "2026-12-22": 26,
-  "2026-12-23": 21
+  "2026-12-23": 22
  },
  "day_news": {
   "2026-12-19": [
@@ -1060,6 +1060,10 @@
    },
    {
     "ar": "يحذر ترامب من أن مشروع قانون تصدير الرقاقات الذي حظي بتأييد بالإجماع قد يؤدي إلى اندلاع \"حرب تجارية واسعة النطاق\". وإليك كيف يمكنه لا يزال إفشاله.",
+    "score": 2
+   },
+   {
+    "ar": "ترامب، آيزنكوت يشيران إلى نهج جديد للحرب. وما الذي يمكن توقعه من السفر خلال العطلات",
     "score": 2
    }
   ]
