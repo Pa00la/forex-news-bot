@@ -502,7 +502,6 @@
   "open5:طوكيو:2026-12-23"
  ],
  "titles": [
-  "bullish chart comex futur gold momentum pick show yet",
   "bank clos deutsche enter long ready spread treasury two year",
   "benefit carrier company energy high japanese rate set shipp",
   "decision ecb euro rise sustain unlikely upcom",
@@ -701,7 +700,8 @@
   "act big china chip match move next nvidia other pass question slide stock",
   "build confirm deal foundation his historic house library near sell trump white",
   "against dollar euro expensive look model mufg pound show too",
-  "2027 likely limit mixed oil pric rise supply surplu"
+  "2027 likely limit mixed oil pric rise supply surplu",
+  "asian chip express mixed restriction skepticism stock trump"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-20": 9,
   "2026-12-21": 21,
   "2026-12-22": 26,
-  "2026-12-23": 4
+  "2026-12-23": 5
  },
  "day_news": {
   "2026-12-19": [
@@ -992,6 +992,10 @@
    },
    {
     "ar": "أسعار النفط متباينة؛ من المرجح أن يحد فائض العرض من المكاسب في عام 2027",
+    "score": 1
+   },
+   {
+    "ar": "تباينت الأسهم الآسيوية مع تعبير ترامب عن شكوكه بشأن قيود الرقائق",
     "score": 1
    }
   ]
