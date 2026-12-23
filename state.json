@@ -502,7 +502,6 @@
   "tip:2026-12-23"
  ],
  "titles": [
-  "congres kaine list sen tim",
   "discus g20 peace trade trump war",
   "100 defend despite fall gold hour lower seller yield",
   "dollar extend fed futur gold loss outlook strong u.s",
@@ -701,7 +700,8 @@
   "action against immediate iran military plan trump",
   "baby career clint dirty dollar eastwood harry high hollywood many million",
   "call data final hurdle inflation market pce year",
-  "$40 below break chart day gold silver spell too trouble"
+  "$40 below break chart day gold silver spell too trouble",
+  "data dollar inflation move offer outlook pce signal"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-20": 9,
   "2026-12-21": 21,
   "2026-12-22": 26,
-  "2026-12-23": 11
+  "2026-12-23": 12
  },
  "day_news": {
   "2026-12-19": [
@@ -1021,6 +1021,10 @@
    {
     "ar": "الرسم البياني اليومي للفضة: قد يؤدي الاختراق دون مستوى 40 دولارًا إلى حدوث مشاكل للذهب أيضًا",
     "score": 1
+   },
+   {
+    "ar": "تحركات الدولار بعد أن تتمكن بيانات تضخم نفقات الاستهلاك الشخصي من تقديم إشارات حول التوقعات",
+    "score": 2
    }
   ]
  },
