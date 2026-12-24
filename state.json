@@ -502,7 +502,6 @@
   "snap:2026-12-24:12"
  ],
  "titles": [
-  "decline expect extend futur oil oversupply",
   "bailout bill deliver farm farmer long loss stability tariff term tired want",
   "bbc case defamation lawyer month next oath question trump",
   "against boj consolidat dollar may meet strengthen yen",
@@ -701,7 +700,8 @@
   "boj factor fast gov how key now rais rate ueda",
   "ecb eye february market mid pause policymaker raise rate signal stournara year",
   "dollar expect fed high hold january month near raise",
-  "bullish gold here occurred only set silver trigger twice what year"
+  "bullish gold here occurred only set silver trigger twice what year",
+  "christma futur gain gold pre thin trade"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-21": 21,
   "2026-12-22": 26,
   "2026-12-23": 25,
-  "2026-12-24": 13
+  "2026-12-24": 14
  },
  "day_news": {
   "2026-12-20": [
@@ -1101,6 +1101,10 @@
    {
     "ar": "لم يحدث هذا الإعداد الصعودي للذهب والفضة إلا مرتين خلال 27 عامًا. إليك ما يمكن أن يؤدي إليه.",
     "score": 1
+   },
+   {
+    "ar": "ارتفاع العقود الآجلة للذهب في تداول ضعيف قبل عيد الميلاد",
+    "score": 1
    }
   ]
  },
@@ -1176,6 +1180,7 @@
   "Million Dollar Baby": "",
   "Clint Eastwood": "",
   "Troy Jackson": "سياسي وحطاب أمريكي",
-  "Nolan Wells": ""
+  "Nolan Wells": "",
+  "Christmas Trade": ""
  }
 }
