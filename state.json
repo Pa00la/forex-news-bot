@@ -502,7 +502,6 @@
   "snap:2026-12-24:12"
  ],
  "titles": [
-  "2026 control dow market nasdaq negative seize seller stock turn",
   "decline expect extend futur oil oversupply",
   "bailout bill deliver farm farmer long loss stability tariff term tired want",
   "bbc case defamation lawyer month next oath question trump",
@@ -701,7 +700,8 @@
   "asia claim houthi investinglive market news off oil pacific shrug",
   "boj factor fast gov how key now rais rate ueda",
   "ecb eye february market mid pause policymaker raise rate signal stournara year",
-  "dollar expect fed high hold january month near raise"
+  "dollar expect fed high hold january month near raise",
+  "bullish gold here occurred only set silver trigger twice what year"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-21": 21,
   "2026-12-22": 26,
   "2026-12-23": 25,
-  "2026-12-24": 12
+  "2026-12-24": 13
  },
  "day_news": {
   "2026-12-20": [
@@ -1097,6 +1097,10 @@
    {
     "ar": "الدولار يحافظ على مستواه بالقرب من أعلى مستوى له منذ 21 شهرًا وسط رهانات على رفع الفائدة من قبل بنك الاحتياطي الفيدرالي في يناير",
     "score": 2
+   },
+   {
+    "ar": "لم يحدث هذا الإعداد الصعودي للذهب والفضة إلا مرتين خلال 27 عامًا. إليك ما يمكن أن يؤدي إليه.",
+    "score": 1
    }
   ]
  },
