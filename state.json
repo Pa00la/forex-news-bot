@@ -1,6 +1,5 @@
 {
  "sent": [
-  "pre5:2026-12-01T19:30:00-05:00|AUD|GDP q/q",
   "pre60:2026-12-01T19:30:00-05:00|AUD|GDP q/q",
   "pre5:2026-12-01T19:30:00-05:00|AUD|GDP q/q",
   "pre1:2026-12-01T19:30:00-05:00|AUD|GDP q/q",
@@ -499,7 +498,8 @@
   "asset:GC=F:2026-12-24",
   "asset:CL=F:2026-12-24",
   "close:eu:2026-12-24",
-  "poll:2026-12-24"
+  "poll:2026-12-24",
+  "snap:2026-12-24:21"
  ],
  "titles": [
   "bbc case defamation lawyer month next oath question trump",
