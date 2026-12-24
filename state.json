@@ -502,7 +502,6 @@
   "close:us:2026-12-24"
  ],
  "titles": [
-  "against boj consolidat dollar may meet strengthen yen",
   "against allegation ceo huang jensen nvidia spoke trump",
   "gradual hope market normalization oil steady supply",
   "athlet ban court deny request school sport supreme teen tran washington",
@@ -701,7 +700,8 @@
   "bullish gold here occurred only set silver trigger twice what year",
   "christma futur gain gold pre thin trade",
   "below diesel easing fall fear first gallon inflation since summer time",
-  "east ends higher little middle oil risk simmer week"
+  "east ends higher little middle oil risk simmer week",
+  "2026 cpi data dec due japan open tokyo"
  ],
  "daily": {},
  "news_count": {
@@ -714,47 +714,9 @@
   "2026-12-22": 26,
   "2026-12-23": 25,
   "2026-12-24": 16,
-  "2026-12-25": 0
+  "2026-12-25": 1
  },
  "day_news": {
-  "2026-12-20": [
-   {
-    "ar": "الآلاف يتجمعون في أكبر احتجاج في إسرائيل حتى الآن منذ تولي رئيس الوزراء آيزنكوت منصبه",
-    "score": 1
-   },
-   {
-    "ar": "إيران تحظر بيع لعبة GTA 6 بسبب العنف والعري",
-    "score": 1
-   },
-   {
-    "ar": "مجلس الشيوخ يحظر مشروع قانون السياسة الدفاعية؛ يوافق على تجديد قانون مراقبة الاستخبارات الأجنبية (FISA).",
-    "score": 3
-   },
-   {
-    "ar": "يوافق الكونجرس على إصلاح شامل للرياضات الجامعية، ويرسله إلى ترامب",
-    "score": 3
-   },
-   {
-    "ar": "مناورة ترامب للسلام تثير مخاوف من نشوء نطاق نفوذ روسي جديد",
-    "score": 1
-   },
-   {
-    "ar": "دردشة سياسية: الجمهوريون ينشقون عن ترامب بشأن ملفات إبشتاين",
-    "score": 1
-   },
-   {
-    "ar": "التحالف الذي تقوده السعودية يقول إن الحوثيين المدعومين من إيران ضربوا شركة غاز جدة",
-    "score": 1
-   },
-   {
-    "ar": "مجلس الشيوخ يحرق زيت منتصف الليل في الرمق الأخير للكونغرس الـ119",
-    "score": 6
-   },
-   {
-    "ar": "مجلس الشيوخ يوافق على مشاريع قوانين للرقابة على تصدير الرقاقات وسط فضيحة إنفيديا، ويحيلها إلى مجلس النواب",
-    "score": 3
-   }
-  ],
   "2026-12-21": [
    {
     "ar": "مجلس الشيوخ الأمريكي يوافق على حزمة قيود الرقائق الصينية، ويواجه مجلس النواب تصويت الثلثين يوم الاثنين",
@@ -1112,6 +1074,12 @@
    },
    {
     "ar": "النفط ينهي الأسبوع بارتفاع طفيف وسط المخاطر المتصاعدة في الشرق الأوسط",
+    "score": 1
+   }
+  ],
+  "2026-12-25": [
+   {
+    "ar": "ستفتح اليابان أبوابها في 25 ديسمبر 2026، ومن المقرر صدور بيانات مؤشر أسعار المستهلك في طوكيو",
     "score": 1
    }
   ]
