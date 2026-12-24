@@ -1,6 +1,5 @@
 {
  "sent": [
-  "poll:2026-12-01",
   "snap:2026-12-01:21",
   "top3:2026-12-01",
   "close:us:2026-12-01",
@@ -499,7 +498,8 @@
   "now:2026-12-23T23:35:00-05:00|JPY|BOJ Gov Ueda Speaks",
   "open5:لندن:2026-12-24",
   "morning:2026-12-24",
-  "tip:2026-12-24"
+  "tip:2026-12-24",
+  "snap:2026-12-24:12"
  ],
  "titles": [
   "decision eisenkot iran make meet regard trump",
