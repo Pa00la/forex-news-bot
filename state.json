@@ -502,7 +502,6 @@
   "now:2026-12-23T20:05:00-05:00|JPY|BOJ Gov Ueda Speaks"
  ],
  "titles": [
-  "california commutation court death gov newsom penalty reject set supreme",
   "2027 500 cloud fed jeffery jpmorgan kevin outlook slash target warsh",
   "5.7% 5.9% expect nov ppi",
   "0.8% 1.8% canada estimate oct trade wholesale",
@@ -701,7 +700,8 @@
   "bill china chip export extend month mount six tension trade truce u.s",
   "125bp 2027 apart bank big end fed hiking january rate seen where",
   "3.7% blame heavy japan labour miss ppi pric servic shipp ticked",
-  "94% china cut magnet make off strongest world"
+  "94% china cut magnet make off strongest world",
+  "elevated fall gold may pric remain weighed yield"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-21": 21,
   "2026-12-22": 26,
   "2026-12-23": 25,
-  "2026-12-24": 6
+  "2026-12-24": 7
  },
  "day_news": {
   "2026-12-20": [
@@ -1073,6 +1073,10 @@
    {
     "ar": "تصنع الصين 94% من أقوى المغناطيسات في العالم، ويمكنها أن تقطع الإمدادات عن الولايات المتحدة",
     "score": 1
+   },
+   {
+    "ar": "الذهب ينخفض؛ وقد تظل الأسعار تحت ضغط عائدات السندات المرتفعة",
+    "score": 2
    }
   ]
  },
