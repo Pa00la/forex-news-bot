@@ -1,6 +1,5 @@
 {
  "sent": [
-  "open5:طوكيو:2026-12-02",
   "pre60:2026-12-01T19:30:00-05:00|AUD|GDP q/q",
   "pre5:2026-12-01T19:30:00-05:00|AUD|GDP q/q",
   "pre60:2026-12-01T19:30:00-05:00|AUD|GDP q/q",
@@ -499,7 +498,8 @@
   "usidx:2026-12-24",
   "snap:2026-12-24:17",
   "asset:GC=F:2026-12-24",
-  "asset:CL=F:2026-12-24"
+  "asset:CL=F:2026-12-24",
+  "close:eu:2026-12-24"
  ],
  "titles": [
   "bailout bill deliver farm farmer long loss stability tariff term tired want",
