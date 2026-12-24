@@ -1,8 +1,5 @@
 {
  "sent": [
-  "asset:GC=F:2026-12-01",
-  "asset:CL=F:2026-12-01",
-  "close:eu:2026-12-01",
   "poll:2026-12-01",
   "snap:2026-12-01:21",
   "top3:2026-12-01",
@@ -499,7 +496,10 @@
   "pre60:2026-12-23T23:35:00-05:00|JPY|BOJ Gov Ueda Speaks",
   "pre5:2026-12-23T23:35:00-05:00|JPY|BOJ Gov Ueda Speaks",
   "pre1:2026-12-23T23:35:00-05:00|JPY|BOJ Gov Ueda Speaks",
-  "now:2026-12-23T23:35:00-05:00|JPY|BOJ Gov Ueda Speaks"
+  "now:2026-12-23T23:35:00-05:00|JPY|BOJ Gov Ueda Speaks",
+  "open5:لندن:2026-12-24",
+  "morning:2026-12-24",
+  "tip:2026-12-24"
  ],
  "titles": [
   "decision eisenkot iran make meet regard trump",
