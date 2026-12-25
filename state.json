@@ -1,7 +1,6 @@
 {
  "sent": [
   "pre60:2026-12-02T02:30:00-05:00|CHF|CPI m/m",
-  "pre60:2026-12-02T02:30:00-05:00|CHF|CPI m/m",
   "pre5:2026-12-02T02:30:00-05:00|CHF|CPI m/m",
   "pre60:2026-12-02T02:30:00-05:00|CHF|CPI m/m",
   "pre5:2026-12-02T02:30:00-05:00|CHF|CPI m/m",
@@ -499,10 +498,10 @@
   "top3:2026-12-24",
   "close:us:2026-12-24",
   "open5:سيدني:2026-12-25",
-  "open5:طوكيو:2026-12-25"
+  "open5:طوكيو:2026-12-25",
+  "friday:2026-12-25"
  ],
  "titles": [
-  "gradual hope market normalization oil steady supply",
   "athlet ban court deny request school sport supreme teen tran washington",
   "asian fall inflation jitter stock worry",
   "bofa flip fund gold manager now record share show survey undervalued",
@@ -701,7 +700,8 @@
   "below diesel easing fall fear first gallon inflation since summer time",
   "east ends higher little middle oil risk simmer week",
   "2026 cpi data dec due japan open tokyo",
-  "core dec fall forecast inflation just short tokyo tops"
+  "core dec fall forecast inflation just short tokyo tops",
+  "democrat eisenkot israeli jeffry reset schumer speak ties top"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-22": 26,
   "2026-12-23": 25,
   "2026-12-24": 16,
-  "2026-12-25": 2
+  "2026-12-25": 3
  },
  "day_news": {
   "2026-12-21": [
@@ -1084,6 +1084,10 @@
    },
    {
     "ar": "تجاوز التضخم الأساسي في طوكيو 3% في ديسمبر ولكنه لم يصل إلى مستوى التوقعات",
+    "score": 1
+   },
+   {
+    "ar": "رئيس الوزراء الإسرائيلي آيزنكوت يتحدث مع كبار الديمقراطيين. حكيم جيفريز، شومر (زعيم الديمقراطيين في مجلس الشيوخ) لإعادة ضبط العلاقات",
     "score": 1
    }
   ]
