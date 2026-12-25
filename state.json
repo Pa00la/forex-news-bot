@@ -1,6 +1,5 @@
 {
  "sent": [
-  "open5:الأمريكي:2026-12-02",
   "usidx:2026-12-02",
   "snap:2026-12-02:17",
   "asset:GC=F:2026-12-02",
@@ -499,7 +498,8 @@
   "snap:2026-12-25:17",
   "asset:GC=F:2026-12-25",
   "asset:CL=F:2026-12-25",
-  "close:eu:2026-12-25"
+  "close:eu:2026-12-25",
+  "poll:2026-12-25"
  ],
  "titles": [
   "athlet ban court deny request school sport supreme teen tran washington",
