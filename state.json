@@ -502,7 +502,6 @@
   "open5:طوكيو:2026-12-25"
  ],
  "titles": [
-  "against allegation ceo huang jensen nvidia spoke trump",
   "gradual hope market normalization oil steady supply",
   "athlet ban court deny request school sport supreme teen tran washington",
   "asian fall inflation jitter stock worry",
@@ -701,7 +700,8 @@
   "christma futur gain gold pre thin trade",
   "below diesel easing fall fear first gallon inflation since summer time",
   "east ends higher little middle oil risk simmer week",
-  "2026 cpi data dec due japan open tokyo"
+  "2026 cpi data dec due japan open tokyo",
+  "core dec fall forecast inflation just short tokyo tops"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-22": 26,
   "2026-12-23": 25,
   "2026-12-24": 16,
-  "2026-12-25": 1
+  "2026-12-25": 2
  },
  "day_news": {
   "2026-12-21": [
@@ -1080,6 +1080,10 @@
   "2026-12-25": [
    {
     "ar": "ستفتح اليابان أبوابها في 25 ديسمبر 2026، ومن المقرر صدور بيانات مؤشر أسعار المستهلك في طوكيو",
+    "score": 1
+   },
+   {
+    "ar": "تجاوز التضخم الأساسي في طوكيو 3% في ديسمبر ولكنه لم يصل إلى مستوى التوقعات",
     "score": 1
    }
   ]
