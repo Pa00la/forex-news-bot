@@ -1,6 +1,5 @@
 {
  "sent": [
-  "pre1:2026-12-02T02:30:00-05:00|CHF|CPI m/m",
   "now:2026-12-02T02:30:00-05:00|CHF|CPI m/m",
   "open5:لندن:2026-12-02",
   "morning:2026-12-02",
@@ -499,7 +498,8 @@
   "open5:لندن:2026-12-25",
   "morning:2026-12-25",
   "tip:2026-12-25",
-  "snap:2026-12-25:12"
+  "snap:2026-12-25:12",
+  "open5:الأمريكي:2026-12-25"
  ],
  "titles": [
   "athlet ban court deny request school sport supreme teen tran washington",
