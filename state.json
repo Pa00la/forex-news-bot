@@ -502,7 +502,6 @@
   "tip:2026-12-26"
  ],
  "titles": [
-  "agreed china chip cooperate detail miss trump",
   "deal does end likely make moscow putin trump urge want war zelenskyy",
   "3.6% inflation rate remain",
   "changed concern inflation little prevail risk tech treasury u.s yield",
@@ -701,7 +700,8 @@
   "democrat eisenkot israeli jeffry reset schumer speak ties top",
   "2028 await daylight midterm post show sliver trump vance",
   "cuba fear grow navy off spotted strike u.s warship",
-  "clash fire israeli netanyahu police pro protester set"
+  "clash fire israeli netanyahu police pro protester set",
+  "blast deadly election factory presidential serbia vote wake"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-24": 16,
   "2026-12-25": 3,
   "2026-12-26": 2,
-  "2026-12-27": 1
+  "2026-12-27": 2
  },
  "day_news": {
   "2026-12-23": [
@@ -913,6 +913,10 @@
    {
     "ar": "متظاهرون مؤيدون لنتنياهو يشتبكون مع الشرطة الإسرائيلية ويشعلون النيران",
     "score": 1
+   },
+   {
+    "ar": "صربيا تدلي بصوتها في الانتخابات الرئاسية في أعقاب انفجارات المصانع القاتلة",
+    "score": 3
    }
   ]
  },
