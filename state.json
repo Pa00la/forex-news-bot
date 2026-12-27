@@ -1,6 +1,5 @@
 {
  "sent": [
-  "poll:2026-12-02",
   "snap:2026-12-02:21",
   "top3:2026-12-02",
   "close:us:2026-12-02",
@@ -499,10 +498,10 @@
   "recap:2026-12-25",
   "top3:2026-12-25",
   "close:us:2026-12-25",
-  "tip:2026-12-26"
+  "tip:2026-12-26",
+  "tip:2026-12-27"
  ],
  "titles": [
-  "deal does end likely make moscow putin trump urge want war zelenskyy",
   "3.6% inflation rate remain",
   "changed concern inflation little prevail risk tech treasury u.s yield",
   "come expect fall inflation lower sterl u.k",
@@ -701,7 +700,8 @@
   "2028 await daylight midterm post show sliver trump vance",
   "cuba fear grow navy off spotted strike u.s warship",
   "clash fire israeli netanyahu police pro protester set",
-  "blast deadly election factory presidential serbia vote wake"
+  "blast deadly election factory presidential serbia vote wake",
+  "commander group hezbollah israeli kill military"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-24": 16,
   "2026-12-25": 3,
   "2026-12-26": 2,
-  "2026-12-27": 2
+  "2026-12-27": 3
  },
  "day_news": {
   "2026-12-23": [
@@ -917,6 +917,10 @@
    {
     "ar": "صربيا تدلي بصوتها في الانتخابات الرئاسية في أعقاب انفجارات المصانع القاتلة",
     "score": 3
+   },
+   {
+    "ar": "الجيش الإسرائيلي يقتل قائد حزب الله، بحسب الجماعة",
+    "score": 1
    }
   ]
  },
