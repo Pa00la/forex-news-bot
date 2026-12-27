@@ -502,7 +502,6 @@
   "tip:2026-12-27"
  ],
  "titles": [
-  "bullish early major may nasdaq play prop reversal today trad",
   "bund data dollar euro german hits low lower month pmi pull ten year yield",
   "52.1 54.6 dec expect flash germany manufactur pmi",
   "data eurozone fall pmi soft steady treasury u.s yield",
@@ -701,7 +700,8 @@
   "commander group hezbollah israeli kill military",
   "back barrier china complet finding hold prob trade u.s",
   "2027 32% below forecast gold leave price rally record still",
-  "affordable becom equity gold private rush sport youth"
+  "affordable becom equity gold private rush sport youth",
+  "generation open post presidential race see trump wide"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-24": 16,
   "2026-12-25": 3,
   "2026-12-26": 2,
-  "2026-12-27": 6
+  "2026-12-27": 7
  },
  "day_news": {
   "2026-12-23": [
@@ -932,6 +932,10 @@
    },
    {
     "ar": "أصبحت رياضة الشباب ذات الأسعار المعقولة بمثابة اندفاع نحو الذهب للأسهم الخاصة",
+    "score": 1
+   },
+   {
+    "ar": "بعد ترامب، يمكننا أن نشهد السباق الرئاسي الأكثر انفتاحًا منذ أكثر من جيل",
     "score": 1
    }
   ]
