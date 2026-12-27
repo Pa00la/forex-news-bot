@@ -502,8 +502,6 @@
   "tip:2026-12-27"
  ],
  "titles": [
-  "3.6% inflation rate remain",
-  "changed concern inflation little prevail risk tech treasury u.s yield",
   "come expect fall inflation lower sterl u.k",
   "bullish early major may nasdaq play prop reversal today trad",
   "bund data dollar euro german hits low lower month pmi pull ten year yield",
@@ -701,7 +699,9 @@
   "cuba fear grow navy off spotted strike u.s warship",
   "clash fire israeli netanyahu police pro protester set",
   "blast deadly election factory presidential serbia vote wake",
-  "commander group hezbollah israeli kill military"
+  "commander group hezbollah israeli kill military",
+  "back barrier china complet finding hold prob trade u.s",
+  "2027 32% below forecast gold leave price rally record still"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-24": 16,
   "2026-12-25": 3,
   "2026-12-26": 2,
-  "2026-12-27": 3
+  "2026-12-27": 5
  },
  "day_news": {
   "2026-12-23": [
@@ -920,6 +920,14 @@
    },
    {
     "ar": "الجيش الإسرائيلي يقتل قائد حزب الله، بحسب الجماعة",
+    "score": 1
+   },
+   {
+    "ar": "الصين تكمل تحقيقات الحاجز التجاري الأمريكي وتحجب النتائج",
+    "score": 1
+   },
+   {
+    "ar": "توقعات أسعار الذهب لعام 2027: ارتفاع بنسبة 32% سيظل الذهب أقل من الرقم القياسي الذي سجله",
     "score": 1
    }
   ]
