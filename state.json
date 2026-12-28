@@ -1,8 +1,5 @@
 {
  "sent": [
-  "snap:2026-12-03:12",
-  "open5:الأمريكي:2026-12-03",
-  "usidx:2026-12-03",
   "snap:2026-12-03:17",
   "asset:GC=F:2026-12-03",
   "asset:CL=F:2026-12-03",
@@ -499,10 +496,12 @@
   "tip:2026-12-28",
   "snap:2026-12-28:12",
   "open5:الأمريكي:2026-12-28",
-  "usidx:2026-12-28"
+  "usidx:2026-12-28",
+  "snap:2026-12-28:17",
+  "asset:GC=F:2026-12-28",
+  "asset:CL=F:2026-12-28"
  ],
  "titles": [
-  "agency center congres hear know lutnick may powerful you",
   "censure cuellar facing henry house may now pardoned rep trump who",
   "english federal form lawsuit led only order registration trump voter",
   "attack circa draw fear higher oil settl stock surplu tanker trump",
@@ -701,7 +700,8 @@
   "2026 chart expect oil shock six turbulent",
   "147.2b 162.7b advanced balance estimate good trade",
   "asset higher investor safer seek treasury u.s yield",
-  "adds cuba edge futur oil risk some strike u.s"
+  "adds cuba edge futur oil risk some strike u.s",
+  "against cuba strik there trump"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-25": 3,
   "2026-12-26": 2,
   "2026-12-27": 10,
-  "2026-12-28": 10
+  "2026-12-28": 11
  },
  "day_news": {
   "2026-12-24": [
@@ -888,6 +888,10 @@
    },
    {
     "ar": "العقود الآجلة للنفط ترتفع حيث تضيف الضربة الأمريكية على كوبا بعض المخاطر",
+    "score": 1
+   },
+   {
+    "ar": "ترامب يقول \"قد يكون هناك المزيد\" من الضربات ضد  كوبا",
     "score": 1
    }
   ]
