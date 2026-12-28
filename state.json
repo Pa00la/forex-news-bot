@@ -1,6 +1,5 @@
 {
  "sent": [
-  "snap:2026-12-03:17",
   "asset:GC=F:2026-12-03",
   "asset:CL=F:2026-12-03",
   "close:eu:2026-12-03",
@@ -499,7 +498,8 @@
   "usidx:2026-12-28",
   "snap:2026-12-28:17",
   "asset:GC=F:2026-12-28",
-  "asset:CL=F:2026-12-28"
+  "asset:CL=F:2026-12-28",
+  "close:eu:2026-12-28"
  ],
  "titles": [
   "english federal form lawsuit led only order registration trump voter",
