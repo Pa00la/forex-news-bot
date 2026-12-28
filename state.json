@@ -1,6 +1,5 @@
 {
  "sent": [
-  "asset:GC=F:2026-12-03",
   "asset:CL=F:2026-12-03",
   "close:eu:2026-12-03",
   "poll:2026-12-03",
@@ -499,10 +498,10 @@
   "snap:2026-12-28:17",
   "asset:GC=F:2026-12-28",
   "asset:CL=F:2026-12-28",
-  "close:eu:2026-12-28"
+  "close:eu:2026-12-28",
+  "poll:2026-12-28"
  ],
  "titles": [
-  "english federal form lawsuit led only order registration trump voter",
   "attack circa draw fear higher oil settl stock surplu tanker trump",
   "broken capital chase debank jpmorgan laws one pirro slam trump",
   "300 back china csi five moved started steady stock time where",
@@ -701,7 +700,8 @@
   "asset higher investor safer seek treasury u.s yield",
   "adds cuba edge futur oil risk some strike u.s",
   "against cuba strik there trump",
-  "1.9 6.8 busines dalla dec fed index manufactur prior"
+  "1.9 6.8 busines dalla dec fed index manufactur prior",
+  "lower oil pric turn"
  ],
  "daily": {},
  "news_count": {
