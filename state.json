@@ -502,7 +502,6 @@
   "open5:طوكيو:2026-12-28"
  ],
  "titles": [
-  "index linked stock treasury",
   "chip hope nasdaq rise",
   "0.1% expect industrial nov production",
   "0.7% busines expect inventory oct",
@@ -701,7 +700,8 @@
   "become china chip curb despite farm his law set trump veto warn",
   "fall holiday may mideast oil supported tension thinned trade",
   "0.2% factory forecast japan just lag miss nov output retail rise sale",
-  "consolidat differential dollar japan may rate u.s weigh wide yen"
+  "consolidat differential dollar japan may rate u.s weigh wide yen",
+  "call dangerou enemy federal lower rate reserve trump u.s"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-25": 3,
   "2026-12-26": 2,
   "2026-12-27": 10,
-  "2026-12-28": 4
+  "2026-12-28": 5
  },
  "day_news": {
   "2026-12-24": [
@@ -865,6 +865,10 @@
    {
     "ar": "الين يتماسك مقابل الدولار، ولكن فارق أسعار الفائدة الكبير بين الولايات المتحدة واليابان قد يشكل عبئًا",
     "score": 1
+   },
+   {
+    "ar": "يقول ترامب إن بنك الاحتياطي الفيدرالي هو \"العدو الأكثر خطورة\" للولايات المتحدة، ويدعو إلى خفض أسعار الفائدة",
+    "score": 1
    }
   ]
  },
@@ -943,6 +947,7 @@
   "Nolan Wells": "",
   "Christmas Trade": "",
   "Gold Rush": "",
-  "Private Equity": ""
+  "Private Equity": "",
+  "The Federal Reserve": ""
  }
 }
