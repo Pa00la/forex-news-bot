@@ -502,7 +502,6 @@
   "snap:2026-12-28:12"
  ],
  "titles": [
-  "0.1% expect industrial nov production",
   "0.7% busines expect inventory oct",
   "bill democrat jeffry laying plan regulate releas right technology",
   "bank big debank end jpmorgan official other prob signal trump",
@@ -701,7 +700,8 @@
   "0.2% factory forecast japan just lag miss nov output retail rise sale",
   "consolidat differential dollar japan may rate u.s weigh wide yen",
   "call dangerou enemy federal lower rate reserve trump u.s",
-  "2026 bank central dec decision fortrade insight"
+  "2026 bank central dec decision fortrade insight",
+  "dollar five hits japanese low month versu yen"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-25": 3,
   "2026-12-26": 2,
   "2026-12-27": 10,
-  "2026-12-28": 5
+  "2026-12-28": 6
  },
  "day_news": {
   "2026-12-24": [
@@ -868,6 +868,10 @@
    },
    {
     "ar": "يقول ترامب إن بنك الاحتياطي الفيدرالي هو \"العدو الأكثر خطورة\" للولايات المتحدة، ويدعو إلى خفض أسعار الفائدة",
+    "score": 1
+   },
+   {
+    "ar": "الين الياباني يسجل أدنى مستوى خلال خمسة أشهر مقابل الدولار",
     "score": 1
    }
   ]
