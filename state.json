@@ -1,6 +1,5 @@
 {
  "sent": [
-  "poll:2026-12-03",
   "snap:2026-12-03:21",
   "top3:2026-12-03",
   "close:us:2026-12-03",
@@ -499,7 +498,8 @@
   "close:eu:2026-12-28",
   "poll:2026-12-28",
   "snap:2026-12-28:21",
-  "top3:2026-12-28"
+  "top3:2026-12-28",
+  "close:us:2026-12-28"
  ],
  "titles": [
   "$5.25 11% anthropic billion bond centre data help interest near pay yield",
