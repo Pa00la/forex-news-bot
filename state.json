@@ -1,6 +1,5 @@
 {
  "sent": [
-  "close:eu:2026-12-03",
   "poll:2026-12-03",
   "snap:2026-12-03:21",
   "top3:2026-12-03",
@@ -499,7 +498,8 @@
   "asset:CL=F:2026-12-28",
   "close:eu:2026-12-28",
   "poll:2026-12-28",
-  "snap:2026-12-28:21"
+  "snap:2026-12-28:21",
+  "top3:2026-12-28"
  ],
  "titles": [
   "bank central end europe fed follow major poised raise rate year",
