@@ -1,6 +1,5 @@
 {
  "sent": [
-  "react:2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change",
   "open5:الأمريكي:2026-12-04",
   "usidx:2026-12-04",
   "snap:2026-12-04:17",
@@ -499,7 +498,8 @@
   "snap:2026-12-29:21",
   "top3:2026-12-29",
   "close:us:2026-12-29",
-  "open5:سيدني:2026-12-30"
+  "open5:سيدني:2026-12-30",
+  "open5:طوكيو:2026-12-30"
  ],
  "titles": [
   "2027 above averag brent cost goldman high oil sees shipp stay",
