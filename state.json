@@ -502,7 +502,6 @@
   "snap:2026-12-29:12"
  ],
  "titles": [
-  "bank central four navigate prop trader volatility ways",
   "2026 between chancellor cpi dec exchange governor inflation letter regard",
   "bill congres epstein overrid trump veto vote",
   "against bank england expect hold interest rate",
@@ -701,7 +700,8 @@
   "3.7 can contract cost fees futur micro mini much nasdaq one prop time trad why",
   "asia europe follow futur higher nasdaq",
   "american change congres delegat lack million their vote want",
-  "fall four futur high hit treasury u.s week yield"
+  "fall four futur high hit treasury u.s week yield",
+  "bond climb concern due european geopolitical treasury yield"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-26": 2,
   "2026-12-27": 10,
   "2026-12-28": 15,
-  "2026-12-29": 14
+  "2026-12-29": 15
  },
  "day_news": {
   "2026-12-25": [
@@ -900,6 +900,10 @@
    },
    {
     "ar": "انخفاض العقود الآجلة الأمريكية مع وصول عائدات سندات الخزانة إلى أعلى مستوى لها منذ أربعة أسابيع",
+    "score": 2
+   },
+   {
+    "ar": "ارتفاع عائدات سندات الخزانة والسندات الأوروبية بسبب المخاوف الجيوسياسية",
     "score": 2
    }
   ]
