@@ -502,7 +502,6 @@
   "open5:طوكيو:2026-12-29"
  ],
  "titles": [
-  "appear oil overdone recent rise sell",
   "gold likely rebound rise technical",
   "amazon join microsoft pact safety trump voluntary",
   "$1.2 billion cable china chip hardware reached smuggled warned",
@@ -701,7 +700,8 @@
   "chose come cuba limited next strike trump unclear what",
   "dollar futur gold lower settle tick u.s yield",
   "cuba fear gas glut mild natural outlook pric raise risk shipp supply tumble weather",
-  "china chip earth first january law rare real retaliation test vows"
+  "china chip earth first january law rare real retaliation test vows",
+  "fall goldman link recession sees spend stock weak"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-26": 2,
   "2026-12-27": 10,
   "2026-12-28": 15,
-  "2026-12-29": 1
+  "2026-12-29": 2
  },
  "day_news": {
   "2026-12-25": [
@@ -849,6 +849,10 @@
    {
     "ar": "تتعهد الصين بالانتقام من خلال قانون الرقائق، لكن يوم 10 يناير هو أول اختبار حقيقي للأتربة النادرة",
     "score": 1
+   },
+   {
+    "ar": "لا يتوقع جولدمان أي ركود في الولايات المتحدة إذا انخفض الإنفاق على الذكاء الاصطناعي، لكن الأسهم هي الحلقة الضعيفة",
+    "score": 2
    }
   ]
  },
