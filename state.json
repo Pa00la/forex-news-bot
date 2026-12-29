@@ -502,8 +502,6 @@
   "open5:طوكيو:2026-12-29"
  ],
  "titles": [
-  "amazon join microsoft pact safety trump voluntary",
-  "$1.2 billion cable china chip hardware reached smuggled warned",
   "break encryption fear gold may renewed source support",
   "boe ecb europe focus fund german meeting plan rise treasury u.s yield",
   "await dip gold holiday lull pmi post rangebound remain revers",
@@ -701,7 +699,9 @@
   "cuba fear gas glut mild natural outlook pric raise risk shipp supply tumble weather",
   "china chip earth first january law rare real retaliation test vows",
   "fall goldman link recession sees spend stock weak",
-  "2027 bond cut defy expect fed goldman market nov one raise sees then"
+  "2027 bond cut defy expect fed goldman market nov one raise sees then",
+  "conflict diminished end iran oil prospect rise talk u.s",
+  "attack edge emergency fall hormuz lowest oil record"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-26": 2,
   "2026-12-27": 10,
   "2026-12-28": 15,
-  "2026-12-29": 3
+  "2026-12-29": 5
  },
  "day_news": {
   "2026-12-25": [
@@ -857,6 +857,14 @@
    {
     "ar": "يرى بنك جولدمان ساكس زيادة أخرى في أسعار الفائدة من بنك الاحتياطي الفيدرالي، ثم تخفيضًا في نوفمبر، متحديًا رهانات سوق السندات لعام 2027",
     "score": 2
+   },
+   {
+    "ar": "ارتفاع أسعار النفط وسط تراجع احتمالات إجراء محادثات بين الولايات المتحدة وإيران لإنهاء النزاع",
+    "score": 2
+   },
+   {
+    "ar": "ارتفاع أسعار النفط بسبب هجمات مضيق هرمز (ممر شحن النفط الرئيسي في الخليج) بينما انخفض النفط الخام الأمريكي الطارئ إلى أدنى مستوى له على الإطلاق",
+    "score": 1
    }
   ]
  },
