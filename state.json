@@ -502,7 +502,6 @@
   "open5:طوكيو:2026-12-29"
  ],
  "titles": [
-  "break encryption fear gold may renewed source support",
   "boe ecb europe focus fund german meeting plan rise treasury u.s yield",
   "await dip gold holiday lull pmi post rangebound remain revers",
   "commerce lutnick secretary senate testify u.s",
@@ -701,7 +700,8 @@
   "fall goldman link recession sees spend stock weak",
   "2027 bond cut defy expect fed goldman market nov one raise sees then",
   "conflict diminished end iran oil prospect rise talk u.s",
-  "attack edge emergency fall hormuz lowest oil record"
+  "attack edge emergency fall hormuz lowest oil record",
+  "$4.2 buyer days gold million mystery put three token"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-26": 2,
   "2026-12-27": 10,
   "2026-12-28": 15,
-  "2026-12-29": 5
+  "2026-12-29": 6
  },
  "day_news": {
   "2026-12-25": [
@@ -864,6 +864,10 @@
    },
    {
     "ar": "ارتفاع أسعار النفط بسبب هجمات مضيق هرمز (ممر شحن النفط الرئيسي في الخليج) بينما انخفض النفط الخام الأمريكي الطارئ إلى أدنى مستوى له على الإطلاق",
+    "score": 1
+   },
+   {
+    "ar": "قام مشتري غامض بوضع 4.2 مليون دولار في العملات الذهبية في ثلاثة أيام",
     "score": 1
    }
   ]
