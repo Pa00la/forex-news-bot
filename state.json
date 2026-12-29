@@ -502,7 +502,6 @@
   "tip:2026-12-29"
  ],
  "titles": [
-  "await boe ecb european market open pick rally risk sentiment stock",
   "bill college face senate sport u.s",
   "bargain fail fed inflation investment think those who",
   "boe focus guidance hold market preview remain risk split surprise vote",
@@ -701,7 +700,8 @@
   "commitment control hormuz iran question talk total trump u.s washington",
   "2027 500 averag chartered early gold headwind remain sees standard",
   "bias bullish chart comex daily futur gold retain",
-  "action call hous man sofa surfed two who year"
+  "action call hous man sofa surfed two who year",
+  "3.7 can contract cost fees futur micro mini much nasdaq one prop time trad why"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-26": 2,
   "2026-12-27": 10,
   "2026-12-28": 15,
-  "2026-12-29": 10
+  "2026-12-29": 11
  },
  "day_news": {
   "2026-12-25": [
@@ -884,6 +884,10 @@
    },
    {
     "ar": "الرجل الذي ركب الأمواج على الأريكة لمدة عامين يدعو إلى اتخاذ إجراءات بشأن الإسكان",
+    "score": 1
+   },
+   {
+    "ar": "رسوم تداول الأموال الخاصة: لماذا قد تكلف 10 عقود آجلة مصغرة لناسداك 3.7 أضعاف تكلفة عقد E-mini واحد",
     "score": 1
    }
   ]
