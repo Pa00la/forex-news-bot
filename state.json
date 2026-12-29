@@ -502,7 +502,6 @@
   "tip:2026-12-29"
  ],
  "titles": [
-  "bargain fail fed inflation investment think those who",
   "boe focus guidance hold market preview remain risk split surprise vote",
   "bank central four navigate prop trader volatility ways",
   "2026 between chancellor cpi dec exchange governor inflation letter regard",
@@ -701,7 +700,8 @@
   "bias bullish chart comex daily futur gold retain",
   "action call hous man sofa surfed two who year",
   "3.7 can contract cost fees futur micro mini much nasdaq one prop time trad why",
-  "asia europe follow futur higher nasdaq"
+  "asia europe follow futur higher nasdaq",
+  "american change congres delegat lack million their vote want"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-26": 2,
   "2026-12-27": 10,
   "2026-12-28": 15,
-  "2026-12-29": 12
+  "2026-12-29": 13
  },
  "day_news": {
   "2026-12-25": [
@@ -893,6 +893,10 @@
    {
     "ar": "العقود الآجلة لناسداك تتبع آسيا وأوروبا في الارتفاع",
     "score": 1
+   },
+   {
+    "ar": "4 ملايين أمريكي ليس لديهم حق التصويت في الكونجرس. ومندوبوهم يريدون التغيير",
+    "score": 2
    }
   ]
  },
