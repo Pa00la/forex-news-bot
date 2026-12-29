@@ -502,9 +502,6 @@
   "close:us:2026-12-29"
  ],
  "titles": [
-  "defense going howard lutnick nice panel senate six takeaway",
-  "optimism rekindl stock surge u.s",
-  "3.2% deficit food halv inflation nov rise trade zealand",
   "congres held how member much nvidia see stock",
   "boj brace core decision highest inflation japan market rise year",
   "asian optimism renewed rise stock tech",
@@ -701,11 +698,13 @@
   "altman amodei call democrat february house musk testify zuckerberg",
   "confound day fall fourth oil wind year",
   "decline east extend focu futur market middle oil",
-  "abroad congres cuba eroded example intervention latest military role"
+  "abroad congres cuba eroded example intervention latest military role",
+  "bet fed january market minut preview raise rate thing three watch",
+  "$90 below combat fall iran major oil return trump weigh",
+  "build draw expect headline huge inventory oil private show survey"
  ],
  "daily": {},
  "news_count": {
-  "2026-12-20": 9,
   "2026-12-21": 21,
   "2026-12-22": 26,
   "2026-12-23": 25,
@@ -714,23 +713,10 @@
   "2026-12-26": 2,
   "2026-12-27": 10,
   "2026-12-28": 15,
-  "2026-12-29": 22
+  "2026-12-29": 22,
+  "2026-12-30": 3
  },
  "day_news": {
-  "2026-12-25": [
-   {
-    "ar": "ستفتح اليابان أبوابها في 25 ديسمبر 2026، ومن المقرر صدور بيانات مؤشر أسعار المستهلك في طوكيو",
-    "score": 1
-   },
-   {
-    "ar": "تجاوز التضخم الأساسي في طوكيو 3% في ديسمبر ولكنه لم يصل إلى مستوى التوقعات",
-    "score": 1
-   },
-   {
-    "ar": "رئيس الوزراء الإسرائيلي آيزنكوت يتحدث مع كبار الديمقراطيين. حكيم جيفريز، شومر (زعيم الديمقراطيين في مجلس الشيوخ) لإعادة ضبط العلاقات",
-    "score": 1
-   }
-  ],
   "2026-12-26": [
    {
     "ar": "بعد الانتخابات النصفية، يُظهر جي دي فانس بعضًا من ضوء النهار مع ترامب قبل عام 2028",
@@ -933,6 +919,20 @@
    {
     "ar": "لقد تآكل دور الكونجرس في التدخل العسكري في الخارج. وكوبا هي المثال الأحدث",
     "score": 2
+   }
+  ],
+  "2026-12-30": [
+   {
+    "ar": "معاينة محضر اجتماع بنك الاحتياطي الفيدرالي: ثلاثة أشياء يجب مراقبتها بينما تراهن الأسواق على رفع أسعار الفائدة في يناير",
+    "score": 2
+   },
+   {
+    "ar": "يفكر ترامب في العودة إلى القتال الرئيسي مع إيران، لكن النفط ينخفض ​​إلى أقل من 90 دولارًا",
+    "score": 3
+   },
+   {
+    "ar": "يُظهر مسح مخزون النفط الخاص زيادة كبيرة في العناوين الرئيسية مقابل السحب المتوقع",
+    "score": 1
    }
   ]
  },
