@@ -1,6 +1,5 @@
 {
  "sent": [
-  "pre60:2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change",
   "pre5:2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change",
   "pre60:2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change",
   "pre5:2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change",
@@ -499,10 +498,10 @@
   "usidx:2026-12-29",
   "snap:2026-12-29:17",
   "asset:GC=F:2026-12-29",
-  "asset:CL=F:2026-12-29"
+  "asset:CL=F:2026-12-29",
+  "close:eu:2026-12-29"
  ],
  "titles": [
-  "advanced chip defend handl hear his lutnick much nvidia rule senate strong tout",
   "bank divided ecb england fed key official one paus question raise split they too",
   "ecb euro firm forecast inflation rais raise rate",
   "ambassador bruce deputy fire follow his official tammy trump turmoil",
@@ -701,7 +700,8 @@
   "already bottom fed gold hasn rais rate stop well",
   "dow flat open rise treasury yield",
   "0.1% 0.2% 2.4% 2.6% case estimate home index last month price schiller yoy",
-  "barack bigger election mississippi obama race reflect scholar senate"
+  "barack bigger election mississippi obama race reflect scholar senate",
+  "altman amodei call democrat february house musk testify zuckerberg"
  ],
  "daily": {},
  "news_count": {
