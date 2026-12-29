@@ -502,7 +502,6 @@
   "close:us:2026-12-29"
  ],
  "titles": [
-  "congres held how member much nvidia see stock",
   "boj brace core decision highest inflation japan market rise year",
   "asian optimism renewed rise stock tech",
   "2027 above averag brent cost goldman high oil sees shipp stay",
@@ -701,7 +700,8 @@
   "abroad congres cuba eroded example intervention latest military role",
   "bet fed january market minut preview raise rate thing three watch",
   "$90 below combat fall iran major oil return trump weigh",
-  "build draw expect headline huge inventory oil private show survey"
+  "build draw expect headline huge inventory oil private show survey",
+  "global scholar sourc strong trump u.s undermin unique"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-27": 10,
   "2026-12-28": 15,
   "2026-12-29": 22,
-  "2026-12-30": 3
+  "2026-12-30": 4
  },
  "day_news": {
   "2026-12-26": [
@@ -932,6 +932,10 @@
    },
    {
     "ar": "يُظهر مسح مخزون النفط الخاص زيادة كبيرة في العناوين الرئيسية مقابل السحب المتوقع",
+    "score": 1
+   },
+   {
+    "ar": "يقول الباحثون إن ترامب فريد من نوعه في تقويض مصادر القوة العالمية للولايات المتحدة",
     "score": 1
    }
   ]
