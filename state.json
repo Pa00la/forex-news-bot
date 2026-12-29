@@ -502,7 +502,6 @@
   "open5:سيدني:2026-12-30"
  ],
  "titles": [
-  "boj brace core decision highest inflation japan market rise year",
   "asian optimism renewed rise stock tech",
   "2027 above averag brent cost goldman high oil sees shipp stay",
   "boj conviction decision dollar lack rise seem yen",
@@ -701,7 +700,8 @@
   "bet fed january market minut preview raise rate thing three watch",
   "$90 below combat fall iran major oil return trump weigh",
   "build draw expect headline huge inventory oil private show survey",
-  "global scholar sourc strong trump u.s undermin unique"
+  "global scholar sourc strong trump u.s undermin unique",
+  "assert briefed cuba drone intelligence israeli reuter threat trump"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-27": 10,
   "2026-12-28": 15,
   "2026-12-29": 22,
-  "2026-12-30": 4
+  "2026-12-30": 5
  },
  "day_news": {
   "2026-12-26": [
@@ -937,6 +937,10 @@
    {
     "ar": "يقول الباحثون إن ترامب فريد من نوعه في تقويض مصادر القوة العالمية للولايات المتحدة",
     "score": 1
+   },
+   {
+    "ar": "تم إطلاع ترامب على معلومات استخباراتية إسرائيلية تؤكد وجود تهديد بطائرات بدون طيار في كوبا: رويترز",
+    "score": 3
    }
   ]
  },
