@@ -1,8 +1,5 @@
 {
  "sent": [
-  "tip:2026-12-04",
-  "snap:2026-12-04:12",
-  "pre60:2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change",
   "pre60:2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change",
   "pre5:2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change",
   "pre60:2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change",
@@ -499,10 +496,12 @@
   "tip:2026-12-29",
   "snap:2026-12-29:12",
   "open5:الأمريكي:2026-12-29",
-  "usidx:2026-12-29"
+  "usidx:2026-12-29",
+  "snap:2026-12-29:17",
+  "asset:GC=F:2026-12-29",
+  "asset:CL=F:2026-12-29"
  ],
  "titles": [
-  "against bank england expect hold interest rate",
   "181k 195k claim current estimate initial week",
   "1.191m 1.254m expect hous nov start",
   "advanced chip defend handl hear his lutnick much nvidia rule senate strong tout",
@@ -701,7 +700,8 @@
   "fall four futur high hit treasury u.s week yield",
   "bond climb concern due european geopolitical treasury yield",
   "face grow higher kickstart market move session wall worry yield",
-  "already bottom fed gold hasn rais rate stop well"
+  "already bottom fed gold hasn rais rate stop well",
+  "dow flat open rise treasury yield"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-26": 2,
   "2026-12-27": 10,
   "2026-12-28": 15,
-  "2026-12-29": 17
+  "2026-12-29": 18
  },
  "day_news": {
   "2026-12-25": [
@@ -912,6 +912,10 @@
    },
    {
     "ar": "قد يصل الذهب إلى أدنى مستوياته قبل أن يتوقف بنك الاحتياطي الفيدرالي عن رفع أسعار الفائدة — إذا لم يكن قد وصل بالفعل",
+    "score": 2
+   },
+   {
+    "ar": "مؤشر داو جونز يفتح دون تغيير مع ارتفاع عوائد سندات الخزانة",
     "score": 2
    }
   ]
