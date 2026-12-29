@@ -502,8 +502,6 @@
   "open5:طوكيو:2026-12-29"
  ],
  "titles": [
-  "boe ecb europe focus fund german meeting plan rise treasury u.s yield",
-  "await dip gold holiday lull pmi post rangebound remain revers",
   "commerce lutnick secretary senate testify u.s",
   "air bill congres pass safety",
   "await boe ecb european market open pick rally risk sentiment stock",
@@ -701,7 +699,9 @@
   "2027 bond cut defy expect fed goldman market nov one raise sees then",
   "conflict diminished end iran oil prospect rise talk u.s",
   "attack edge emergency fall hormuz lowest oil record",
-  "$4.2 buyer days gold million mystery put three token"
+  "$4.2 buyer days gold million mystery put three token",
+  "commitment control hormuz iran question talk total trump u.s washington",
+  "2027 500 averag chartered early gold headwind remain sees standard"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-26": 2,
   "2026-12-27": 10,
   "2026-12-28": 15,
-  "2026-12-29": 6
+  "2026-12-29": 8
  },
  "day_news": {
   "2026-12-25": [
@@ -868,6 +868,14 @@
    },
    {
     "ar": "قام مشتري غامض بوضع 4.2 مليون دولار في العملات الذهبية في ثلاثة أيام",
+    "score": 1
+   },
+   {
+    "ar": "يقول ترامب إن الولايات المتحدة لديها \"سيطرة كاملة\" على هرمز بينما تشكك إيران في التزام واشنطن بالمحادثات",
+    "score": 2
+   },
+   {
+    "ar": "يتوقع بنك ستاندرد تشارترد أن يبلغ متوسط ​​سعر الذهب 4500 دولار في أوائل عام 2027، ولكن لا تزال هناك رياح معاكسة",
     "score": 1
    }
   ]
