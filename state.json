@@ -1,6 +1,5 @@
 {
  "sent": [
-  "close:us:2026-12-04",
   "tip:2026-12-05",
   "tip:2026-12-06",
   "open5:سيدني:2026-12-07",
@@ -499,7 +498,8 @@
   "snap:2026-12-30:17",
   "asset:GC=F:2026-12-30",
   "asset:CL=F:2026-12-30",
-  "close:eu:2026-12-30"
+  "close:eu:2026-12-30",
+  "poll:2026-12-30"
  ],
  "titles": [
   "driven fed higher inflation interest likely president rate require william york",
