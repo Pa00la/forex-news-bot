@@ -1,7 +1,5 @@
 {
  "sent": [
-  "tip:2026-12-05",
-  "tip:2026-12-06",
   "open5:سيدني:2026-12-07",
   "open5:طوكيو:2026-12-07",
   "open5:لندن:2026-12-07",
@@ -499,10 +497,11 @@
   "pre5:2026-12-30T14:00:00-05:00|USD|FOMC Meeting Minutes",
   "pre60:2026-12-30T14:00:00-05:00|USD|FOMC Meeting Minutes",
   "pre5:2026-12-30T14:00:00-05:00|USD|FOMC Meeting Minutes",
-  "pre1:2026-12-30T14:00:00-05:00|USD|FOMC Meeting Minutes"
+  "pre1:2026-12-30T14:00:00-05:00|USD|FOMC Meeting Minutes",
+  "now:2026-12-30T14:00:00-05:00|USD|FOMC Meeting Minutes",
+  "snap:2026-12-30:21"
  ],
  "titles": [
-  "55.7 56.4 consumer dec expect final sentiment umich",
   "bill bipartisan desk farm legislation pass senate send trump",
   "addres brian court family kid mangione narcissistic spoiled tearful thompson",
   "america change lake lawsuit name ontario seek trump undo",
@@ -701,7 +700,8 @@
   "consolidation dollar look overbought possible",
   "coming dovish fed finished hiking market may pivot sees sooner strategist think why",
   "ally american cuba free latin meet promis trump",
-  "2001 above finish first here how performed since stock time track treasury typically year yield"
+  "2001 above finish first here how performed since stock time track treasury typically year yield",
+  "await day fomc lows meet minut near pressure stock"
  ],
  "daily": {},
  "news_count": {
