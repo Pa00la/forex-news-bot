@@ -1,6 +1,5 @@
 {
  "sent": [
-  "asset:CL=F:2026-12-04",
   "close:eu:2026-12-04",
   "poll:2026-12-04",
   "snap:2026-12-04:21",
@@ -499,7 +498,8 @@
   "open5:لندن:2026-12-30",
   "morning:2026-12-30",
   "tip:2026-12-30",
-  "snap:2026-12-30:12"
+  "snap:2026-12-30:12",
+  "open5:الأمريكي:2026-12-30"
  ],
  "titles": [
   "addition council decision ecb govern interest rate sett taken",
