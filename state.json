@@ -502,10 +502,6 @@
   "tip:2026-12-30"
  ],
  "titles": [
-  "correction dollar see significant unlikely",
-  "earning futur lower micron nasdaq pull slip stock u.s",
-  "bet dollar further higher market rate rise turn u.s",
-  "2027 boj disappoint ecb european hawk investinglive keep news policymaker raise table ueda wrap",
   "charlie founded future kirk look organization post trump",
   "boj dollar kickstart mixed morn raise rate stock too",
   "1.0% 1.5% canada expect oct retail sale",
@@ -701,7 +697,11 @@
   "analyst here impact iran nailed next oil she think war what",
   "capped dollar rise year yen",
   "american condemn cuban dictatorship patience strik trump unlimited",
-  "3.5% 3.7% cpi dec expect preliminary spain"
+  "3.5% 3.7% cpi dec expect preliminary spain",
+  "campaign colorado congressional future gop insight lone offer win",
+  "bring congres conservative democrat progressive southern valu view",
+  "administration approve deny group judge mine motion plan stop trump",
+  "000 ask business congres democrat led relief small tariff"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-27": 10,
   "2026-12-28": 15,
   "2026-12-29": 22,
-  "2026-12-30": 13
+  "2026-12-30": 17
  },
  "day_news": {
   "2026-12-26": [
@@ -973,6 +973,22 @@
    {
     "ar": "مؤشر أسعار المستهلكين الأولي في إسبانيا لشهر ديسمبر +3.5% مقابل +3.7% على أساس سنوي متوقع",
     "score": 1
+   },
+   {
+    "ar": "يمكن أن يقدم فوز الحزب الجمهوري الوحيد في الكونغرس في كولورادو نظرة ثاقبة للحملات المستقبلية",
+    "score": 2
+   },
+   {
+    "ar": "الديمقراطيون الجنوبيون يجلبون وجهات نظر تقدمية وقيم محافظة إلى الكونجرس الجديد",
+    "score": 2
+   },
+   {
+    "ar": "القاضي يرفض طلب المجموعة بإيقاف خطة إدارة ترامب للموافقة على مناجم جديدة",
+    "score": 1
+   },
+   {
+    "ar": "تطلب أكثر من 1000 شركة صغيرة من الكونجرس الجديد الذي يقوده الديمقراطيون تخفيف الرسوم الجمركية",
+    "score": 3
    }
   ]
  },
@@ -1058,6 +1074,7 @@
   "Mississippi Senate": "",
   "Big Tech": "",
   "Iran War": "",
-  "This Year": ""
+  "This Year": "",
+  "Southern Democrats": ""
  }
 }
