@@ -1,6 +1,5 @@
 {
  "sent": [
-  "tip:2026-12-05",
   "tip:2026-12-06",
   "open5:سيدني:2026-12-07",
   "open5:طوكيو:2026-12-07",
@@ -499,7 +498,8 @@
   "asset:GC=F:2026-12-30",
   "asset:CL=F:2026-12-30",
   "close:eu:2026-12-30",
-  "poll:2026-12-30"
+  "poll:2026-12-30",
+  "pre60:2026-12-30T14:00:00-05:00|USD|FOMC Meeting Minutes"
  ],
  "titles": [
   "driven fed higher inflation interest likely president rate require william york",
