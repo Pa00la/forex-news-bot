@@ -502,7 +502,6 @@
   "open5:طوكيو:2026-12-30"
  ],
  "titles": [
-  "2027 above averag brent cost goldman high oil sees shipp stay",
   "boj conviction decision dollar lack rise seem yen",
   "boj familiar focu governor script stick talk turn ueda upcom wage",
   "dollar paus rally recent strong",
@@ -701,7 +700,8 @@
   "build draw expect headline huge inventory oil private show survey",
   "global scholar sourc strong trump u.s undermin unique",
   "assert briefed cuba drone intelligence israeli reuter threat trump",
-  "benefit big ceos congres democratic face led off rule safety tech top why"
+  "benefit big ceos congres democratic face led off rule safety tech top why",
+  "appear cuba gold market muted strike u.s unmoved"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-27": 10,
   "2026-12-28": 15,
   "2026-12-29": 22,
-  "2026-12-30": 6
+  "2026-12-30": 7
  },
  "day_news": {
   "2026-12-26": [
@@ -945,6 +945,10 @@
    {
     "ar": "كبار المديرين التنفيذيين لمنظمة العفو الدولية يواجهون الكونجرس الجديد بقيادة الديمقراطيين. لماذا المزيد من قواعد السلامة يمكن أن تفيد شركات التكنولوجيا الكبرى",
     "score": 2
+   },
+   {
+    "ar": "الذهب صامت؛ يبدو أن السوق غير متأثر بالضربة الأمريكية على كوبا",
+    "score": 1
    }
   ]
  },
