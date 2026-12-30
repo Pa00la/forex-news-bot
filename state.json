@@ -502,7 +502,6 @@
   "tip:2026-12-30"
  ],
  "titles": [
-  "caps gold pric range remain stuck support thing tight upside very",
   "correction dollar see significant unlikely",
   "earning futur lower micron nasdaq pull slip stock u.s",
   "bet dollar further higher market rate rise turn u.s",
@@ -701,7 +700,8 @@
   "asian await fed light minut mixed stock trad",
   "analyst here impact iran nailed next oil she think war what",
   "capped dollar rise year yen",
-  "american condemn cuban dictatorship patience strik trump unlimited"
+  "american condemn cuban dictatorship patience strik trump unlimited",
+  "3.5% 3.7% cpi dec expect preliminary spain"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-27": 10,
   "2026-12-28": 15,
   "2026-12-29": 22,
-  "2026-12-30": 12
+  "2026-12-30": 13
  },
  "day_news": {
   "2026-12-26": [
@@ -968,6 +968,10 @@
    },
    {
     "ar": "يقول ترامب إن الصبر على \"الديكتاتورية الكوبية ليس بلا حدود\" بينما تدين الأمم المتحدة الضربات الأمريكية",
+    "score": 1
+   },
+   {
+    "ar": "مؤشر أسعار المستهلكين الأولي في إسبانيا لشهر ديسمبر +3.5% مقابل +3.7% على أساس سنوي متوقع",
     "score": 1
    }
   ]
