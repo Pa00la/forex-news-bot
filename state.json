@@ -502,6 +502,8 @@
   "snap:2026-12-30:12"
  ],
  "titles": [
+  "1.0% 1.5% canada expect oct retail sale",
+  "addition council decision ecb govern interest rate sett taken",
   "driven fed higher inflation interest likely president rate require william york",
   "55.7 56.4 consumer dec expect final sentiment umich",
   "bill bipartisan desk farm legislation pass senate send trump",
@@ -699,8 +701,6 @@
   "administration approve deny group judge mine motion plan stop trump",
   "000 ask business congres democrat led relief small tariff",
   "eve friendly greenlight his panel plann project trump want year",
-  "consolidation dollar look overbought possible",
-  "coming dovish fed finished hiking market may pivot sees sooner strategist think why",
   "ally american cuba free latin meet promis trump"
  ],
  "daily": {},
@@ -714,7 +714,7 @@
   "2026-12-27": 10,
   "2026-12-28": 15,
   "2026-12-29": 22,
-  "2026-12-30": 20
+  "2026-12-30": 19
  },
  "day_news": {
   "2026-12-26": [
@@ -995,11 +995,7 @@
     "score": 1
    },
    {
-    "ar": "ربما ينتهي بنك الاحتياطي الفيدرالي من رفع أسعار الفائدة في وقت أقرب مما تعتقد الأسواق. لماذا يرى هذا الاستراتيجي أن المحور الحمائم قادم؟",
-    "score": 1
-   },
-   {
-    "ar": "ترامب يعد بـ \"كوبا حرة\" في اجتماع مع حلفاء من أمريكا اللاتينية",
+    "ar": "ترامب يعد بـ \"كوبا حرة\" في اجتماع مع حلفاء أمريكا اللاتينية",
     "score": 1
    }
   ]
