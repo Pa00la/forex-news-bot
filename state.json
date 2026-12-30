@@ -1,6 +1,5 @@
 {
  "sent": [
-  "asset:GC=F:2026-12-04",
   "asset:CL=F:2026-12-04",
   "close:eu:2026-12-04",
   "poll:2026-12-04",
@@ -499,10 +498,10 @@
   "open5:طوكيو:2026-12-30",
   "open5:لندن:2026-12-30",
   "morning:2026-12-30",
-  "tip:2026-12-30"
+  "tip:2026-12-30",
+  "snap:2026-12-30:12"
  ],
  "titles": [
-  "charlie founded future kirk look organization post trump",
   "boj dollar kickstart mixed morn raise rate stock too",
   "1.0% 1.5% canada expect oct retail sale",
   "addition council decision ecb govern interest rate sett taken",
@@ -701,7 +700,8 @@
   "campaign colorado congressional future gop insight lone offer win",
   "bring congres conservative democrat progressive southern valu view",
   "administration approve deny group judge mine motion plan stop trump",
-  "000 ask business congres democrat led relief small tariff"
+  "000 ask business congres democrat led relief small tariff",
+  "eve friendly greenlight his panel plann project trump want year"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-27": 10,
   "2026-12-28": 15,
   "2026-12-29": 22,
-  "2026-12-30": 17
+  "2026-12-30": 18
  },
  "day_news": {
   "2026-12-26": [
@@ -989,6 +989,10 @@
    {
     "ar": "تطلب أكثر من 1000 شركة صغيرة من الكونجرس الجديد الذي يقوده الديمقراطيون تخفيف الرسوم الجمركية",
     "score": 3
+   },
+   {
+    "ar": "تريد لجنة تخطيط مؤيدة لترامب إعطاء الضوء الأخضر لمشاريعه في ليلة رأس السنة",
+    "score": 1
    }
   ]
  },
@@ -1075,6 +1079,7 @@
   "Big Tech": "",
   "Iran War": "",
   "This Year": "",
-  "Southern Democrats": ""
+  "Southern Democrats": "",
+  "New Year": ""
  }
 }
