@@ -1,6 +1,5 @@
 {
  "sent": [
-  "open5:طوكيو:2026-12-07",
   "open5:لندن:2026-12-07",
   "morning:2026-12-07",
   "tip:2026-12-07",
@@ -499,7 +498,8 @@
   "pre1:2026-12-30T14:00:00-05:00|USD|FOMC Meeting Minutes",
   "now:2026-12-30T14:00:00-05:00|USD|FOMC Meeting Minutes",
   "snap:2026-12-30:21",
-  "top3:2026-12-30"
+  "top3:2026-12-30",
+  "close:us:2026-12-30"
  ],
  "titles": [
   "addres brian court family kid mangione narcissistic spoiled tearful thompson",
