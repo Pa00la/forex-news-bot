@@ -502,7 +502,6 @@
   "open5:سيدني:2026-12-31"
  ],
  "titles": [
-  "addres brian court family kid mangione narcissistic spoiled tearful thompson",
   "america change lake lawsuit name ontario seek trump undo",
   "broaden buying extend lead nasdaq rally stock way",
   "0.69% 100.65 dollar index rise week wsj",
@@ -701,7 +700,8 @@
   "ally american cuba free latin meet promis trump",
   "2001 above finish first here how performed since stock time track treasury typically year yield",
   "await day fomc lows meet minut near pressure stock",
-  "backed dec fed future increas inflation minut official raise rate show signaled stalled support"
+  "backed dec fed future increas inflation minut official raise rate show signaled stalled support",
+  "2027 clue cycl fed hiking led recession three too whether"
  ],
  "daily": {},
  "news_count": {
@@ -714,19 +714,9 @@
   "2026-12-28": 15,
   "2026-12-29": 22,
   "2026-12-30": 22,
-  "2026-12-31": 0
+  "2026-12-31": 1
  },
  "day_news": {
-  "2026-12-26": [
-   {
-    "ar": "بعد الانتخابات النصفية، يُظهر جي دي فانس بعضًا من ضوء النهار مع ترامب قبل عام 2028",
-    "score": 3
-   },
-   {
-    "ar": "رصدت سفينة حربية تابعة للبحرية الأمريكية قبالة كوبا مع تزايد المخاوف من الضربة",
-    "score": 2
-   }
-  ],
   "2026-12-27": [
    {
     "ar": "متظاهرون مؤيدون لنتنياهو يشتبكون مع الشرطة الإسرائيلية ويشعلون النيران",
@@ -1009,6 +999,12 @@
    {
     "ar": "أظهر محضر الاجتماع أن مسؤولي بنك الاحتياطي الفيدرالي أيدوا رفع أسعار الفائدة في ديسمبر وأشاروا إلى دعم الزيادات المستقبلية بعد \"توقف\" التضخم",
     "score": 3
+   }
+  ],
+  "2026-12-31": [
+   {
+    "ar": "أدت 12 من أصل 16 دورة رفع للفائدة من قبل بنك الاحتياطي الفيدرالي إلى الركود. ثلاثة مؤشرات لمعرفة ما إذا كان عام 2027 سيؤدي إلى ذلك أيضًا",
+    "score": 2
    }
   ]
  },
