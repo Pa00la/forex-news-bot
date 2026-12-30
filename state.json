@@ -502,7 +502,6 @@
   "poll:2026-12-30"
  ],
  "titles": [
-  "driven fed higher inflation interest likely president rate require william york",
   "55.7 56.4 consumer dec expect final sentiment umich",
   "bill bipartisan desk farm legislation pass senate send trump",
   "addres brian court family kid mangione narcissistic spoiled tearful thompson",
@@ -699,9 +698,10 @@
   "administration approve deny group judge mine motion plan stop trump",
   "000 ask business congres democrat led relief small tariff",
   "eve friendly greenlight his panel plann project trump want year",
+  "consolidation dollar look overbought possible",
+  "coming dovish fed finished hiking market may pivot sees sooner strategist think why",
   "ally american cuba free latin meet promis trump",
-  "await dollar fed higher kickstart market minut morn mostly",
-  "increase large oil post stockpil u.s weekly"
+  "2001 above finish first here how performed since stock time track treasury typically year yield"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-27": 10,
   "2026-12-28": 15,
   "2026-12-29": 22,
-  "2026-12-30": 20
+  "2026-12-30": 21
  },
  "day_news": {
   "2026-12-26": [
@@ -995,12 +995,16 @@
     "score": 1
    },
    {
-    "ar": "ترامب يعد بـ \"كوبا حرة\" في اجتماع مع حلفاء أمريكا اللاتينية",
+    "ar": "ربما ينتهي بنك الاحتياطي الفيدرالي من رفع أسعار الفائدة في وقت أقرب مما تعتقد الأسواق. لماذا يرى هذا الاستراتيجي أن المحور الحمائم قادم؟",
     "score": 1
    },
    {
-    "ar": "ارتفاع كبير أسبوعي في مخزونات النفط الخام الأمريكية",
+    "ar": "ترامب يعد بـ \"كوبا حرة\" في اجتماع مع حلفاء من أمريكا اللاتينية",
     "score": 1
+   },
+   {
+    "ar": "إن عائد سندات الخزانة لأجل 10 سنوات في طريقه لإنهاء العام فوق 5٪ للمرة الأولى منذ عام 2001. وإليك كيفية أداء الأسهم عادة.",
+    "score": 2
    }
   ]
  },
