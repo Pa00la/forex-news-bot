@@ -1,10 +1,5 @@
 {
  "sent": [
-  "poll:2026-12-04",
-  "snap:2026-12-04:21",
-  "recap:2026-12-04",
-  "top3:2026-12-04",
-  "close:us:2026-12-04",
   "tip:2026-12-05",
   "tip:2026-12-06",
   "open5:سيدني:2026-12-07",
@@ -499,7 +494,12 @@
   "tip:2026-12-30",
   "snap:2026-12-30:12",
   "pre60:2026-12-30T14:00:00-05:00|USD|FOMC Meeting Minutes",
-  "poll:2026-12-30"
+  "poll:2026-12-30",
+  "pre60:2026-12-30T14:00:00-05:00|USD|FOMC Meeting Minutes",
+  "pre5:2026-12-30T14:00:00-05:00|USD|FOMC Meeting Minutes",
+  "pre60:2026-12-30T14:00:00-05:00|USD|FOMC Meeting Minutes",
+  "pre5:2026-12-30T14:00:00-05:00|USD|FOMC Meeting Minutes",
+  "pre1:2026-12-30T14:00:00-05:00|USD|FOMC Meeting Minutes"
  ],
  "titles": [
   "55.7 56.4 consumer dec expect final sentiment umich",
