@@ -502,7 +502,6 @@
   "open5:طوكيو:2026-12-31"
  ],
  "titles": [
-  "association christma essential late retail shopp surge",
   "administration coming nvidia scandal trump",
   "chipdollar dollar fatal flaw fuel one street theory wall",
   "again beginn camera comeback digital headphon just list retro tech topp why wired wish",
@@ -701,7 +700,8 @@
   "2027 clue cycl fed hiking led recession three too whether",
   "back bounce fresh oil pric strik u.s worry",
   "activity china contract factory month straight third",
-  "49.5 49.7 50.0 china expect manufactur pmi prior servic"
+  "49.5 49.7 50.0 china expect manufactur pmi prior servic",
+  "demand dollar end fed haven hawkish lift year"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-28": 15,
   "2026-12-29": 22,
   "2026-12-30": 22,
-  "2026-12-31": 4
+  "2026-12-31": 5
  },
  "day_news": {
   "2026-12-27": [
@@ -1017,6 +1017,10 @@
    {
     "ar": "مؤشر مديري المشتريات الصيني: التصنيع 49.5 (49.5 المتوقع) الخدمات 50.0 (49.7 سابقًا)",
     "score": 2
+   },
+   {
+    "ar": "بنك الاحتياطي الفيدرالي المتشدد والطلب على الملاذ الآمن يرفعان الدولار حتى نهاية العام",
+    "score": 1
    }
   ]
  },
