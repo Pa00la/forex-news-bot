@@ -1,6 +1,5 @@
 {
  "sent": [
-  "pre5:2026-12-07T08:30:00-05:00|EUR|ECB President-Designate Hernandez de Cos Speaks",
   "pre1:2026-12-07T08:30:00-05:00|EUR|ECB President-Designate Hernandez de Cos Speaks",
   "now:2026-12-07T08:30:00-05:00|EUR|ECB President-Designate Hernandez de Cos Speaks",
   "open5:الأمريكي:2026-12-07",
@@ -499,11 +498,10 @@
   "tip:2026-12-31",
   "snap:2026-12-31:12",
   "open5:الأمريكي:2026-12-31",
-  "usidx:2026-12-31"
+  "usidx:2026-12-31",
+  "snap:2026-12-31:17"
  ],
  "titles": [
-  "approv bill chip control export house nvidia scandal senate send",
-  "china chip clear curb face house monday package senate third two vote",
   "2027 bigger china fiscal give gradually nod push signal strong yuan",
   "control ends productivity republican senate surge unified washington",
   "election head leav lesson midterm monumental presidential question",
@@ -701,7 +699,9 @@
   "iran mull ready resum return strik trump war warn",
   "again east european flare investinglive middle oil rise session tension wrap",
   "alive boj expect intervention keep possible weaknes yen",
-  "188k 190k claim estimate initial jobles"
+  "188k 190k claim estimate initial jobles",
+  "copper driv jump market oil trump",
+  "2026 all broke defined market oil rule three trad year"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-28": 15,
   "2026-12-29": 22,
   "2026-12-30": 22,
-  "2026-12-31": 18
+  "2026-12-31": 20
  },
  "day_news": {
   "2026-12-27": [
@@ -1073,6 +1073,14 @@
    {
     "ar": "مطالبات البطالة الأولية في الولايات المتحدة تبلغ 188 ألفًا مقابل 190 ألفًا حسب التقديرات",
     "score": 0
+   },
+   {
+    "ar": "ترامب يقود الأسواق مع ارتفاع النفط والنحاس",
+    "score": 2
+   },
+   {
+    "ar": "ثلاث صفقات حددت عام 2026: #3 العام الذي كسرت فيه سوق النفط جميع القواعد",
+    "score": 1
    }
   ]
  },
