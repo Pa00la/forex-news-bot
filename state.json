@@ -502,8 +502,6 @@
   "open5:طوكيو:2026-12-31"
  ],
  "titles": [
-  "america change lake lawsuit name ontario seek trump undo",
-  "broaden buying extend lead nasdaq rally stock way",
   "0.69% 100.65 dollar index rise week wsj",
   "association christma essential late retail shopp surge",
   "administration coming nvidia scandal trump",
@@ -701,7 +699,9 @@
   "2001 above finish first here how performed since stock time track treasury typically year yield",
   "await day fomc lows meet minut near pressure stock",
   "backed dec fed future increas inflation minut official raise rate show signaled stalled support",
-  "2027 clue cycl fed hiking led recession three too whether"
+  "2027 clue cycl fed hiking led recession three too whether",
+  "back bounce fresh oil pric strik u.s worry",
+  "activity china contract factory month straight third"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-28": 15,
   "2026-12-29": 22,
   "2026-12-30": 22,
-  "2026-12-31": 1
+  "2026-12-31": 3
  },
  "day_news": {
   "2026-12-27": [
@@ -1005,6 +1005,14 @@
    {
     "ar": "أدت 12 من أصل 16 دورة رفع للفائدة من قبل بنك الاحتياطي الفيدرالي إلى الركود. ثلاثة مؤشرات لمعرفة ما إذا كان عام 2027 سيؤدي إلى ذلك أيضًا",
     "score": 2
+   },
+   {
+    "ar": "أسعار النفط تنتعش مرة أخرى وسط مخاوف بشأن ضربات أمريكية جديدة",
+    "score": 1
+   },
+   {
+    "ar": "ينكمش نشاط المصانع في الصين للشهر الثالث على التوالي",
+    "score": 1
    }
   ]
  },
