@@ -502,8 +502,6 @@
   "snap:2026-12-31:12"
  ],
  "titles": [
-  "break chat epstein file politic republican trump",
-  "backed coalition company gas houthi iran jeddah led saudi strike",
   "119th burn congres gasp last midnight oil senate",
   "approv bill chip control export house nvidia scandal senate send",
   "china chip clear curb face house monday package senate third two vote",
@@ -701,7 +699,9 @@
   "2026 climb day futur last oil pric stock treasury weaken",
   "action copper here latest loser pric surg tariff trump winner",
   "congres control critical democrat focu put street taking wall",
-  "iran mull ready resum return strik trump war warn"
+  "iran mull ready resum return strik trump war warn",
+  "again east european flare investinglive middle oil rise session tension wrap",
+  "alive boj expect intervention keep possible weaknes yen"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-28": 15,
   "2026-12-29": 22,
   "2026-12-30": 22,
-  "2026-12-31": 15
+  "2026-12-31": 17
  },
  "day_news": {
   "2026-12-27": [
@@ -1061,6 +1061,14 @@
    {
     "ar": "إيران تحذر من أنها مستعدة للعودة إلى الحرب بعد أن قال ترامب إنه يفكر في استئناف الضربات",
     "score": 3
+   },
+   {
+    "ar": "ملخص الجلسة الأوروبية: ارتفاع أسعار النفط مع تجدد التوترات في الشرق الأوسط",
+    "score": 1
+   },
+   {
+    "ar": "ضعف الين يبقي توقعات التدخل المحتمل من بنك اليابان حية",
+    "score": 1
    }
   ]
  },
