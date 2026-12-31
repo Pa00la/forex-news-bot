@@ -502,7 +502,6 @@
   "close:us:2026-12-31"
  ],
  "titles": [
-  "conservativ face future generation trump uncertain",
   "america can china drugmaker quit",
   "bank buffer build capital ecb focus macroprudential policy releasable sector strategy updat",
   "goldman market oil surplu uncertain whether",
@@ -701,7 +700,8 @@
   "2026 all broke defined market oil rule three trad year",
   "dramatic eve face latest plan reshape trump vote washington year",
   "acting ambassador boss epa lee taps trump zeldin",
-  "dour end iran note rising slide stock tension u.s year"
+  "dour end iran note rising slide stock tension u.s year",
+  "35% auto canada raise tariff trump"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-29": 22,
   "2026-12-30": 22,
   "2026-12-31": 22,
-  "2027-01-01": 1
+  "2027-01-01": 2
  },
  "day_news": {
   "2026-12-28": [
@@ -1053,6 +1053,10 @@
    {
     "ar": "الأسهم الأمريكية تنخفض مع تصاعد التوترات مع إيران بنهاية العام على نغمة حزينة",
     "score": 1
+   },
+   {
+    "ar": "ترامب يرفع الرسوم الجمركية على السيارات في كندا إلى 35%",
+    "score": 2
    }
   ]
  },
