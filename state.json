@@ -1,6 +1,5 @@
 {
  "sent": [
-  "now:2026-12-07T08:30:00-05:00|EUR|ECB President-Designate Hernandez de Cos Speaks",
   "open5:الأمريكي:2026-12-07",
   "usidx:2026-12-07",
   "snap:2026-12-07:17",
@@ -499,10 +498,10 @@
   "open5:الأمريكي:2026-12-31",
   "usidx:2026-12-31",
   "snap:2026-12-31:17",
-  "close:eu:2026-12-31"
+  "close:eu:2026-12-31",
+  "poll:2026-12-31"
  ],
  "titles": [
-  "2027 bigger china fiscal give gradually nod push signal strong yuan",
   "control ends productivity republican senate surge unified washington",
   "election head leav lesson midterm monumental presidential question",
   "conservativ face future generation trump uncertain",
@@ -701,7 +700,8 @@
   "alive boj expect intervention keep possible weaknes yen",
   "188k 190k claim estimate initial jobles",
   "copper driv jump market oil trump",
-  "2026 all broke defined market oil rule three trad year"
+  "2026 all broke defined market oil rule three trad year",
+  "dramatic eve face latest plan reshape trump vote washington year"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-28": 15,
   "2026-12-29": 22,
   "2026-12-30": 22,
-  "2026-12-31": 20
+  "2026-12-31": 21
  },
  "day_news": {
   "2026-12-27": [
@@ -1080,6 +1080,10 @@
    },
    {
     "ar": "ثلاث صفقات حددت عام 2026: #3 العام الذي كسرت فيه سوق النفط جميع القواعد",
+    "score": 1
+   },
+   {
+    "ar": "تواجه أحدث خطط ترامب لإعادة تشكيل واشنطن تصويتًا دراميًا في ليلة رأس السنة الجديدة",
     "score": 1
    }
   ]
