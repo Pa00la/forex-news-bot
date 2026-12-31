@@ -1,8 +1,6 @@
 {
  "sent": [
   "pre5:2026-12-07T08:30:00-05:00|EUR|ECB President-Designate Hernandez de Cos Speaks",
-  "pre60:2026-12-07T08:30:00-05:00|EUR|ECB President-Designate Hernandez de Cos Speaks",
-  "pre5:2026-12-07T08:30:00-05:00|EUR|ECB President-Designate Hernandez de Cos Speaks",
   "pre1:2026-12-07T08:30:00-05:00|EUR|ECB President-Designate Hernandez de Cos Speaks",
   "now:2026-12-07T08:30:00-05:00|EUR|ECB President-Designate Hernandez de Cos Speaks",
   "open5:الأمريكي:2026-12-07",
@@ -499,7 +497,9 @@
   "open5:لندن:2026-12-31",
   "morning:2026-12-31",
   "tip:2026-12-31",
-  "snap:2026-12-31:12"
+  "snap:2026-12-31:12",
+  "open5:الأمريكي:2026-12-31",
+  "usidx:2026-12-31"
  ],
  "titles": [
   "approv bill chip control export house nvidia scandal senate send",
