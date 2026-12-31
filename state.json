@@ -502,7 +502,6 @@
   "snap:2026-12-31:12"
  ],
  "titles": [
-  "fear gambit influence peace rais russian sphere trump",
   "break chat epstein file politic republican trump",
   "backed coalition company gas houthi iran jeddah led saudi strike",
   "119th burn congres gasp last midnight oil senate",
@@ -701,7 +700,8 @@
   "2027 dollar factor key outlook",
   "2026 climb day futur last oil pric stock treasury weaken",
   "action copper here latest loser pric surg tariff trump winner",
-  "congres control critical democrat focu put street taking wall"
+  "congres control critical democrat focu put street taking wall",
+  "iran mull ready resum return strik trump war warn"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-28": 15,
   "2026-12-29": 22,
   "2026-12-30": 22,
-  "2026-12-31": 14
+  "2026-12-31": 15
  },
  "day_news": {
   "2026-12-27": [
@@ -1057,6 +1057,10 @@
    {
     "ar": "الديمقراطيون يسيطرون على الكونجرس للتركيز بشكل حاسم على وول ستريت",
     "score": 2
+   },
+   {
+    "ar": "إيران تحذر من أنها مستعدة للعودة إلى الحرب بعد أن قال ترامب إنه يفكر في استئناف الضربات",
+    "score": 3
    }
   ]
  },
