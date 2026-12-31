@@ -502,7 +502,6 @@
   "open5:طوكيو:2026-12-31"
  ],
  "titles": [
-  "$6bn arms democrat israel outraged plan ship top",
   "biggest eisenkot gather israel minister office prime protest since thousand took yet",
   "again aviv call eisenkot government netanyahu protest tel toppl turn violent",
   "bans gta iran nudity sale violence",
@@ -701,7 +700,8 @@
   "demand dollar end fed haven hawkish lift year",
   "ban cars chinese legislation market sign trump",
   "2026 asian concern final iran mixed oil rise session stock",
-  "claim hit hormuz iran mine naval oil seven strait tanker"
+  "claim hit hormuz iran mine naval oil seven strait tanker",
+  "copper impos rise tariff u.s"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-28": 15,
   "2026-12-29": 22,
   "2026-12-30": 22,
-  "2026-12-31": 8
+  "2026-12-31": 9
  },
  "day_news": {
   "2026-12-27": [
@@ -1033,6 +1033,10 @@
    {
     "ar": "تزعم إيران أن سبع ناقلات نفط اصطدمت بألغام بحرية في مضيق هرمز (ممر شحن النفط الرئيسي في الخليج)",
     "score": 2
+   },
+   {
+    "ar": "النحاس يقفز بعد فرض الولايات المتحدة لتعريفة جمركية جديدة",
+    "score": 1
    }
   ]
  },
