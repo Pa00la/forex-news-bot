@@ -502,7 +502,6 @@
   "snap:2026-12-31:12"
  ],
  "titles": [
-  "119th burn congres gasp last midnight oil senate",
   "approv bill chip control export house nvidia scandal senate send",
   "china chip clear curb face house monday package senate third two vote",
   "2027 bigger china fiscal give gradually nod push signal strong yuan",
@@ -701,7 +700,8 @@
   "congres control critical democrat focu put street taking wall",
   "iran mull ready resum return strik trump war warn",
   "again east european flare investinglive middle oil rise session tension wrap",
-  "alive boj expect intervention keep possible weaknes yen"
+  "alive boj expect intervention keep possible weaknes yen",
+  "188k 190k claim estimate initial jobles"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-28": 15,
   "2026-12-29": 22,
   "2026-12-30": 22,
-  "2026-12-31": 17
+  "2026-12-31": 18
  },
  "day_news": {
   "2026-12-27": [
@@ -1069,6 +1069,10 @@
    {
     "ar": "ضعف الين يبقي توقعات التدخل المحتمل من بنك اليابان حية",
     "score": 1
+   },
+   {
+    "ar": "مطالبات البطالة الأولية في الولايات المتحدة تبلغ 188 ألفًا مقابل 190 ألفًا حسب التقديرات",
+    "score": 0
    }
   ]
  },
