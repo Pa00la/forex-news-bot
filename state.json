@@ -502,7 +502,6 @@
   "close:us:2026-12-31"
  ],
  "titles": [
-  "control ends productivity republican senate surge unified washington",
   "election head leav lesson midterm monumental presidential question",
   "conservativ face future generation trump uncertain",
   "america can china drugmaker quit",
@@ -701,7 +700,8 @@
   "188k 190k claim estimate initial jobles",
   "copper driv jump market oil trump",
   "2026 all broke defined market oil rule three trad year",
-  "dramatic eve face latest plan reshape trump vote washington year"
+  "dramatic eve face latest plan reshape trump vote washington year",
+  "acting ambassador boss epa lee taps trump zeldin"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-28": 15,
   "2026-12-29": 22,
   "2026-12-30": 22,
-  "2026-12-31": 21
+  "2026-12-31": 22
  },
  "day_news": {
   "2026-12-27": [
@@ -1085,6 +1085,10 @@
    {
     "ar": "تواجه أحدث خطط ترامب لإعادة تشكيل واشنطن تصويتًا دراميًا في ليلة رأس السنة الجديدة",
     "score": 1
+   },
+   {
+    "ar": "ترامب يعيّن رئيس وكالة حماية البيئة لي زيلدين سفيرًا بالوكالة لدى الأمم المتحدة",
+    "score": 1
    }
   ]
  },
@@ -1174,6 +1178,7 @@
   "Southern Democrats": "",
   "New Year": "",
   "Latin American": "",
-  "Last Day": ""
+  "Last Day": "",
+  "Lee Zeldin": "سياسي أمريكي"
  }
 }
