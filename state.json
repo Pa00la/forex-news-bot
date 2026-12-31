@@ -502,7 +502,6 @@
   "snap:2026-12-31:12"
  ],
  "titles": [
-  "approv college congres overhaul send sport sweep trump",
   "fear gambit influence peace rais russian sphere trump",
   "break chat epstein file politic republican trump",
   "backed coalition company gas houthi iran jeddah led saudi strike",
@@ -701,7 +700,8 @@
   "day gilt jump shortened trad treasury yield",
   "2027 dollar factor key outlook",
   "2026 climb day futur last oil pric stock treasury weaken",
-  "action copper here latest loser pric surg tariff trump winner"
+  "action copper here latest loser pric surg tariff trump winner",
+  "congres control critical democrat focu put street taking wall"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-28": 15,
   "2026-12-29": 22,
   "2026-12-30": 22,
-  "2026-12-31": 13
+  "2026-12-31": 14
  },
  "day_news": {
   "2026-12-27": [
@@ -1052,6 +1052,10 @@
    },
    {
     "ar": "أسعار النحاس ترتفع. فيما يلي الفائزون والخاسرون من أحدث إجراءات الرسوم الجمركية التي اتخذتها ترامب.",
+    "score": 2
+   },
+   {
+    "ar": "الديمقراطيون يسيطرون على الكونجرس للتركيز بشكل حاسم على وول ستريت",
     "score": 2
    }
   ]
