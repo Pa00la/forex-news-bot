@@ -1,6 +1,5 @@
 {
  "sent": [
-  "pre60:2026-12-07T08:30:00-05:00|EUR|ECB President-Designate Hernandez de Cos Speaks",
   "pre5:2026-12-07T08:30:00-05:00|EUR|ECB President-Designate Hernandez de Cos Speaks",
   "pre60:2026-12-07T08:30:00-05:00|EUR|ECB President-Designate Hernandez de Cos Speaks",
   "pre5:2026-12-07T08:30:00-05:00|EUR|ECB President-Designate Hernandez de Cos Speaks",
@@ -499,11 +498,10 @@
   "open5:طوكيو:2026-12-31",
   "open5:لندن:2026-12-31",
   "morning:2026-12-31",
-  "tip:2026-12-31"
+  "tip:2026-12-31",
+  "snap:2026-12-31:12"
  ],
  "titles": [
-  "bans gta iran nudity sale violence",
-  "approv bill block defense fisa policy renewal senate",
   "approv college congres overhaul send sport sweep trump",
   "fear gambit influence peace rais russian sphere trump",
   "break chat epstein file politic republican trump",
@@ -701,7 +699,9 @@
   "claim hit hormuz iran mine naval oil seven strait tanker",
   "copper impos rise tariff u.s",
   "day gilt jump shortened trad treasury yield",
-  "2027 dollar factor key outlook"
+  "2027 dollar factor key outlook",
+  "2026 climb day futur last oil pric stock treasury weaken",
+  "action copper here latest loser pric surg tariff trump winner"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-28": 15,
   "2026-12-29": 22,
   "2026-12-30": 22,
-  "2026-12-31": 11
+  "2026-12-31": 13
  },
  "day_news": {
   "2026-12-27": [
@@ -1045,6 +1045,14 @@
    {
     "ar": "الذكاء الاصطناعي عامل رئيسي في توقعات الدولار لعام 2027",
     "score": 1
+   },
+   {
+    "ar": "تضعف العقود الآجلة للأسهم وسندات الخزانة مع ارتفاع أسعار النفط في اليوم الأخير من عام 2026",
+    "score": 2
+   },
+   {
+    "ar": "أسعار النحاس ترتفع. فيما يلي الفائزون والخاسرون من أحدث إجراءات الرسوم الجمركية التي اتخذتها ترامب.",
+    "score": 2
    }
   ]
  },
@@ -1133,6 +1141,7 @@
   "This Year": "",
   "Southern Democrats": "",
   "New Year": "",
-  "Latin American": ""
+  "Latin American": "",
+  "Last Day": ""
  }
 }
