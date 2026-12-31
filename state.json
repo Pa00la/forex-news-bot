@@ -502,7 +502,6 @@
   "tip:2026-12-31"
  ],
  "titles": [
-  "biggest eisenkot gather israel minister office prime protest since thousand took yet",
   "again aviv call eisenkot government netanyahu protest tel toppl turn violent",
   "bans gta iran nudity sale violence",
   "approv bill block defense fisa policy renewal senate",
@@ -701,7 +700,8 @@
   "ban cars chinese legislation market sign trump",
   "2026 asian concern final iran mixed oil rise session stock",
   "claim hit hormuz iran mine naval oil seven strait tanker",
-  "copper impos rise tariff u.s"
+  "copper impos rise tariff u.s",
+  "day gilt jump shortened trad treasury yield"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-28": 15,
   "2026-12-29": 22,
   "2026-12-30": 22,
-  "2026-12-31": 9
+  "2026-12-31": 10
  },
  "day_news": {
   "2026-12-27": [
@@ -1037,6 +1037,10 @@
    {
     "ar": "النحاس يقفز بعد فرض الولايات المتحدة لتعريفة جمركية جديدة",
     "score": 1
+   },
+   {
+    "ar": "عوائد سندات الخزانة والذهب تقفز في يوم التداول المختصر",
+    "score": 2
    }
   ]
  },
