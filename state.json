@@ -1,6 +1,5 @@
 {
  "sent": [
-  "pre1:2026-12-07T08:30:00-05:00|EUR|ECB President-Designate Hernandez de Cos Speaks",
   "now:2026-12-07T08:30:00-05:00|EUR|ECB President-Designate Hernandez de Cos Speaks",
   "open5:الأمريكي:2026-12-07",
   "usidx:2026-12-07",
@@ -499,7 +498,8 @@
   "snap:2026-12-31:12",
   "open5:الأمريكي:2026-12-31",
   "usidx:2026-12-31",
-  "snap:2026-12-31:17"
+  "snap:2026-12-31:17",
+  "close:eu:2026-12-31"
  ],
  "titles": [
   "2027 bigger china fiscal give gradually nod push signal strong yuan",
