@@ -1,6 +1,5 @@
 {
  "sent": [
-  "snap:2026-12-07:17",
   "asset:GC=F:2026-12-07",
   "asset:CL=F:2026-12-07",
   "close:eu:2026-12-07",
@@ -499,7 +498,8 @@
   "close:eu:2026-12-31",
   "poll:2026-12-31",
   "snap:2026-12-31:21",
-  "top3:2026-12-31"
+  "top3:2026-12-31",
+  "close:us:2026-12-31"
  ],
  "titles": [
   "control ends productivity republican senate surge unified washington",
