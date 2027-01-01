@@ -1,6 +1,5 @@
 {
  "sent": [
-  "now:2026-12-07T22:30:00-05:00|AUD|RBA Rate Statement",
   "pre60:2026-12-07T23:30:00-05:00|AUD|RBA Press Conference",
   "pre60:2026-12-07T23:30:00-05:00|AUD|RBA Press Conference",
   "pre5:2026-12-07T23:30:00-05:00|AUD|RBA Press Conference",
@@ -499,7 +498,8 @@
   "poll:2027-01-01",
   "snap:2027-01-01:21",
   "recap:2027-01-01",
-  "top3:2027-01-01"
+  "top3:2027-01-01",
+  "close:us:2027-01-01"
  ],
  "titles": [
   "against china chip export laws measur restrict threaten",
