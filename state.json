@@ -1,6 +1,5 @@
 {
  "sent": [
-  "open5:طوكيو:2026-12-08",
   "pre60:2026-12-07T22:30:00-05:00|AUD|RBA Rate Statement",
   "pre60:2026-12-07T22:30:00-05:00|AUD|RBA Rate Statement",
   "pre5:2026-12-07T22:30:00-05:00|AUD|RBA Rate Statement",
@@ -499,7 +498,8 @@
   "morning:2027-01-01",
   "tip:2027-01-01",
   "snap:2027-01-01:12",
-  "open5:الأمريكي:2027-01-01"
+  "open5:الأمريكي:2027-01-01",
+  "usidx:2027-01-01"
  ],
  "titles": [
   "goldman market oil surplu uncertain whether",
