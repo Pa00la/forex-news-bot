@@ -502,7 +502,6 @@
   "snap:2027-01-01:12"
  ],
  "titles": [
-  "bank buffer build capital ecb focus macroprudential policy releasable sector strategy updat",
   "goldman market oil surplu uncertain whether",
   "against china chip export laws measur restrict threaten",
   "corporate dent dollar mighty profit",
@@ -701,7 +700,8 @@
   "acting ambassador boss epa lee taps trump zeldin",
   "dour end iran note rising slide stock tension u.s year",
   "35% auto canada raise tariff trump",
-  "approv course d.c federal golf hurdl legal panel plan plann remain trump"
+  "approv course d.c federal golf hurdl legal panel plan plann remain trump",
+  "castro country cuba leave obstacl overcome trump"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-29": 22,
   "2026-12-30": 22,
   "2026-12-31": 22,
-  "2027-01-01": 3
+  "2027-01-01": 4
  },
  "day_news": {
   "2026-12-28": [
@@ -1060,6 +1060,10 @@
    },
    {
     "ar": "لجنة التخطيط الفيدرالية توافق على خطط ملعب ترامب للجولف في واشنطن العاصمة، لكن العقبات القانونية لا تزال قائمة",
+    "score": 1
+   },
+   {
+    "ar": "يقول راؤول كاسترو إن كوبا \"سوف تتغلب على العقبات\" كما يقول ترامب إن كاسترو يمكن أن يغادر البلاد",
     "score": 1
    }
   ]
