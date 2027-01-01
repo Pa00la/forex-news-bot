@@ -1,6 +1,5 @@
 {
  "sent": [
-  "close:eu:2026-12-07",
   "poll:2026-12-07",
   "snap:2026-12-07:21",
   "top3:2026-12-07",
@@ -499,7 +498,8 @@
   "top3:2026-12-31",
   "close:us:2026-12-31",
   "open5:سيدني:2027-01-01",
-  "open5:طوكيو:2027-01-01"
+  "open5:طوكيو:2027-01-01",
+  "friday:2027-01-01"
  ],
  "titles": [
   "bank buffer build capital ecb focus macroprudential policy releasable sector strategy updat",
