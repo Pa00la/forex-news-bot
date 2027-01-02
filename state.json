@@ -502,7 +502,6 @@
   "tip:2027-01-02"
  ],
  "titles": [
-  "613 630 between floor gold key prop retest trad",
   "attack east fall futur gold high inflation keep middle risk",
   "100 anthropic day fail head inclusion ipo lift nasdaq provide since stock worst",
   "bmo near peak retest september term treasury year yield",
@@ -701,7 +700,8 @@
   "congres cost democratic high iran led politic strik tariff trump week",
   "conference coverage hold iran npr pres renewed special strik trump",
   "$100 briefly gulf iran oil terminal threaten touch trad weekend",
-  "iran israeli khamenei killed leader mojtaba strike supreme trump u.s"
+  "iran israeli khamenei killed leader mojtaba strike supreme trump u.s",
+  "already america fed harder inflation iran make problem solve strik"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-30": 22,
   "2026-12-31": 22,
   "2027-01-01": 5,
-  "2027-01-02": 6
+  "2027-01-02": 7
  },
  "day_news": {
   "2026-12-29": [
@@ -1032,6 +1032,10 @@
    },
    {
     "ar": "ترامب يقول إن المرشد الأعلى الإيراني مجتبى خامنئي قُتل في ضربة أمريكية إسرائيلية",
+    "score": 3
+   },
+   {
+    "ar": "وكانت أميركا تعاني بالفعل من مشكلة التضخم. إن الضربات الجديدة على إيران تجعل من الصعب على بنك الاحتياطي الفيدرالي حل المشكلة.",
     "score": 3
    }
   ]
