@@ -502,7 +502,6 @@
   "tip:2027-01-02"
  ],
  "titles": [
-  "corporate dent dollar mighty profit",
   "adjust congres control democrat gop how might strategist take trump",
   "face his issu major own party pushback trump",
   "congres gop israel last led priority protest tackl turn violent",
@@ -701,7 +700,8 @@
   "approv course d.c federal golf hurdl legal panel plan plann remain trump",
   "castro country cuba leave obstacl overcome trump",
   "approv board controversial four project renovation trump",
-  "city explosion iran iranian media other ratchet report state tehran tension"
+  "city explosion iran iranian media other ratchet report state tehran tension",
+  "acros disrupted east flight iran israel middle resume strik u.s"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-30": 22,
   "2026-12-31": 22,
   "2027-01-01": 5,
-  "2027-01-02": 1
+  "2027-01-02": 2
  },
  "day_news": {
   "2026-12-29": [
@@ -1013,6 +1013,10 @@
    {
     "ar": "أفادت وسائل الإعلام الرسمية الإيرانية عن وقوع انفجارات في طهران ومدن أخرى مع تصاعد التوترات بين الولايات المتحدة وإيران",
     "score": 1
+   },
+   {
+    "ar": "تعطلت الرحلات الجوية عبر الشرق الأوسط بعد استئناف الولايات المتحدة وإسرائيل الضربات الإيرانية",
+    "score": 2
    }
   ]
  },
