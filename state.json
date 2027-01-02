@@ -502,8 +502,6 @@
   "tip:2027-01-02"
  ],
  "titles": [
-  "adjust congres control democrat gop how might strategist take trump",
-  "face his issu major own party pushback trump",
   "congres gop israel last led priority protest tackl turn violent",
   "attack close confirm continue hormuz iran resolv rubio u.s war",
   "613 630 between floor gold key prop retest trad",
@@ -701,7 +699,9 @@
   "castro country cuba leave obstacl overcome trump",
   "approv board controversial four project renovation trump",
   "city explosion iran iranian media other ratchet report state tehran tension",
-  "acros disrupted east flight iran israel middle resume strik u.s"
+  "acros disrupted east flight iran israel middle resume strik u.s",
+  "congres cost democratic high iran led politic strik tariff trump week",
+  "conference coverage hold iran npr pres renewed special strik trump"
  ],
  "daily": {},
  "news_count": {
@@ -714,7 +714,7 @@
   "2026-12-30": 22,
   "2026-12-31": 22,
   "2027-01-01": 5,
-  "2027-01-02": 2
+  "2027-01-02": 4
  },
  "day_news": {
   "2026-12-29": [
@@ -1016,6 +1016,14 @@
    },
    {
     "ar": "تعطلت الرحلات الجوية عبر الشرق الأوسط بعد استئناف الولايات المتحدة وإسرائيل الضربات الإيرانية",
+    "score": 2
+   },
+   {
+    "ar": "أسبوع في السياسة: الكونجرس الذي يقوده الديمقراطيون؛ إيران تضرب؛ تعريفات ترامب؛ تكاليف عالية",
+    "score": 5
+   },
+   {
+    "ar": "تغطية خاصة لـ NPR: ترامب يعقد مؤتمرًا صحفيًا حول تجدد الضربات على إيران",
     "score": 2
    }
   ]
